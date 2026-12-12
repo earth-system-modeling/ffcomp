@@ -358,7 +358,8 @@ Both set `fix = false`, so fortitude never changes the code.
   re-indents code or breaks lines.
 - **Most rules are about code content, not layout**: missing real kinds,
   old-style array literals, missing `implicit none` or `intent`, too many
-  arguments, cyclomatic complexity, and so on. No formatter changes these.
+  arguments, cyclomatic complexity, and so on. No formatter changes these,
+  but Codee's static code analyzer takes care of many of them.
 - **Its layout rules are few**: line length (`S001`), trailing whitespace
   (`S101`), missing newline at end of file (`S002`), spaces around `::` (`S103`),
   spaces inside brackets (`S104`), compound keywords such as `endif`/`enddo`/`elseif`
