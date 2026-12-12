@@ -1,0 +1,48 @@
+# fprettify configuration approximating codee-ccpp-framework/.codee-format
+# (https://github.com/NCAR/ccpp-framework). See ../README.md for the mapping.
+# Requires fprettify from GitHub master (>= commit efac952) for whitespace-concat.
+
+# IndentSize: 2
+indent=2
+# ColumnLimit: 120
+line-length=120
+# Re-indent everything, including nested/labelled loops
+strict-indent=true
+
+# Whitespace (SpacesAroundOperators)
+whitespace=2
+# Comma: OnlyTrailing
+whitespace-comma=true
+# Assignment / Association / ControlFlowAssignment: Both
+whitespace-assignment=true
+# DoubleColon: Both
+enable-decl=true
+whitespace-decl=true
+# Relational / RelationalLegacy: Both
+whitespace-relational=true
+# LogicalBinary: Both
+whitespace-logical=true
+# BinaryArithmetic: Both (+, -)
+whitespace-plusminus=true
+# BinaryArithmetic: Both (*, /)
+whitespace-multdiv=true
+# Concat: Both
+whitespace-concat=true
+# print/read statements
+whitespace-print=true
+# no spaces around % (derived-type component selector)
+whitespace-type=false
+# LeftParenthesisKeyword: OnlyLeading, i.e. 'if (', 'where (' (fprettify also emits
+# 'write (', 'allocate (', ... where Codee emits 'write(', 'allocate(')
+whitespace-intrinsics=true
+
+# RelationalOperators: UseSymbols ('.lt.' -> '<', etc.)
+enable-replacements=true
+c-relations=true
+
+# RemoveConsecutiveWhitespace: collapse whitespace before inline comments to one space
+strip-comments=true
+comment-spacing=1
+
+# Casing: keywords, procedures/modules (intrinsics), operators, constants -> lowercase
+case=[1,1,1,1]

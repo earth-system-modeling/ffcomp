@@ -1,0 +1,2912 @@
+=== fortitude-errors.toml: statistics ===
+warning: Syntax errors detected in file: original/tempo_v3/module_mp_tempo_driver.F90. Discarding all fixes. Some violations from the AST may be unreliable.
+warning: Syntax errors detected in file: original/tempo_v3/module_mp_tempo_tables.F90. Discarding all fixes. Some violations from the AST may be unreliable.
+363	C021  	no-real-suffix
+ 43	MOD021	deprecated-relational-operator
+ 38	MOD011	old-style-array-literal
+ 12	C022  	implicit-real-kind
+  8	C183  	stat-without-message
+  5	S061  	unnamed-end-statement
+  5	S201  	superfluous-implicit-none
+  4	S221  	function-missing-result
+  3	C043  	missing-action-specifier
+  3	C142  	exit-or-cycle-in-unlabelled-loop
+  3	S071  	missing-double-colon
+  2	C032  	magic-io-unit
+  2	C081  	initialisation-in-declaration
+  2	C132  	default-public-accessibility
+  1	C152  	misleading-inline-if-continuation
+fortitude: 15 files scanned.
+Number of errors: 494
+
+For more information about specific rules, run:
+
+    fortitude explain X001,Y002,...
+
+
+=== fortitude-errors.toml: violations ===
+warning: Syntax errors detected in file: original/tempo_v3/module_mp_tempo_driver.F90. Discarding all fixes. Some violations from the AST may be unreliable.
+warning: Syntax errors detected in file: original/tempo_v3/module_mp_tempo_tables.F90. Discarding all fixes. Some violations from the AST may be unreliable.
+original/module_mp_tempo.F90:
+   139:56 C021 real literal 2. missing kind suffix
+   140:56 C021 real literal 2. missing kind suffix
+   143:24 C021 real literal 1. missing kind suffix
+   143:27 C021 real literal 3. missing kind suffix
+   146:33 C021 real literal 1. missing kind suffix
+   153:32 C021 real literal 1. missing kind suffix
+   154:39 C021 real literal 1. missing kind suffix
+   155:39 C021 real literal 4. missing kind suffix
+   156:39 C021 real literal 1. missing kind suffix
+   157:46 C021 real literal 1. missing kind suffix
+   163:27 C021 real literal 1.0 missing kind suffix
+   164:27 C021 real literal 1.0 missing kind suffix
+   167:29 C021 real literal 1. missing kind suffix
+   168:36 C021 real literal 1. missing kind suffix
+   169:43 C021 real literal 1. missing kind suffix
+   170:36 C021 real literal 1. missing kind suffix
+   171:29 C021 real literal 2. missing kind suffix
+   172:27 C021 real literal 0.5 missing kind suffix
+   172:47 C021 real literal 1. missing kind suffix
+   173:27 C021 real literal 0.5 missing kind suffix
+   173:40 C021 real literal 1. missing kind suffix
+   181:20 C021 real literal 1.0 missing kind suffix
+   182:20 C021 real literal 1.0 missing kind suffix
+   183:20 C021 real literal 1.0 missing kind suffix
+   185:29 C021 real literal 1. missing kind suffix
+   186:29 C021 real literal 1. missing kind suffix
+   187:36 C021 real literal 1. missing kind suffix
+   188:27 C021 real literal 2. missing kind suffix
+   188:39 C021 real literal 1. missing kind suffix
+   189:36 C021 real literal 1. missing kind suffix
+   190:43 C021 real literal 1. missing kind suffix
+   191:27 C021 real literal 0.5 missing kind suffix
+   191:47 C021 real literal 1. missing kind suffix
+   192:43 C021 real literal 3. missing kind suffix
+   193:36 C021 real literal 3. missing kind suffix
+   194:30 C021 real literal 2. missing kind suffix
+   195:23 C021 real literal 0.5 missing kind suffix
+   195:35 C021 real literal 5. missing kind suffix
+   195:40 C021 real literal 2. missing kind suffix
+   196:28 C021 real literal 0.5 missing kind suffix
+   196:41 C021 real literal 1. missing kind suffix
+   197:28 C021 real literal 2. missing kind suffix
+   197:47 C021 real literal 1. missing kind suffix
+   203:20 C021 real literal 1.0 missing kind suffix
+   204:20 C021 real literal 1.0 missing kind suffix
+   205:20 C021 real literal 1.0 missing kind suffix
+   206:20 C021 real literal 1.0 missing kind suffix
+   207:20 C021 real literal 1.0 missing kind suffix
+   209:29 C021 real literal 1. missing kind suffix
+   210:29 C021 real literal 2. missing kind suffix
+   211:27 C021 real literal 2. missing kind suffix
+   212:36 C021 real literal 1. missing kind suffix
+   213:27 C021 real literal 2. missing kind suffix
+   213:39 C021 real literal 1. missing kind suffix
+   214:27 C021 real literal 2. missing kind suffix
+   214:32 C021 real literal 1. missing kind suffix
+   215:36 C021 real literal 1. missing kind suffix
+   216:36 C021 real literal 2. missing kind suffix
+   217:36 C021 real literal 3. missing kind suffix
+   218:44 C021 real literal 1. missing kind suffix
+   219:28 C021 real literal 2. missing kind suffix
+   219:47 C021 real literal 1. missing kind suffix
+   220:28 C021 real literal 2. missing kind suffix
+   220:40 C021 real literal 1. missing kind suffix
+   221:30 C021 real literal 2. missing kind suffix
+   223:30 C021 real literal 1. missing kind suffix
+   224:23 C021 real literal 1.0 missing kind suffix
+   224:30 C021 real literal 1.0 missing kind suffix
+   224:42 C021 real literal 2. missing kind suffix
+   227:43 C021 real literal 1. missing kind suffix
+   228:40 C021 real literal 3. missing kind suffix
+   233:40 C021 real literal 2. missing kind suffix
+   239:20 C021 real literal 1.0 missing kind suffix
+   240:20 C021 real literal 1.0 missing kind suffix
+   243:31 C021 real literal 1. missing kind suffix
+   244:31 C021 real literal 1. missing kind suffix
+   245:38 C021 real literal 1. missing kind suffix
+   246:29 C021 real literal 2. missing kind suffix
+   246:41 C021 real literal 1. missing kind suffix
+   247:32 C021 real literal 2. missing kind suffix
+   248:30 C021 real literal 0.5 missing kind suffix
+   248:43 C021 real literal 1. missing kind suffix
+   251:33 C021 real literal 2. missing kind suffix
+   251:55 C021 real literal 1. missing kind suffix
+   252:52 C021 real literal 1. missing kind suffix
+   253:33 C021 real literal 0.5 missing kind suffix
+   253:56 C021 real literal 1. missing kind suffix
+   254:45 C021 real literal 1. missing kind suffix
+   255:45 C021 real literal 3. missing kind suffix
+   256:29 C021 real literal 0.5 missing kind suffix
+   256:44 C021 real literal 5. missing kind suffix
+   256:49 C021 real literal 2. missing kind suffix
+   265:20 C021 real literal 1.0 missing kind suffix
+   266:20 C021 real literal 1.0 missing kind suffix
+   269:27 C021 real literal 1.0 missing kind suffix
+   273:20 C021 real literal 1.0 missing kind suffix
+   274:20 C021 real literal 1.0 missing kind suffix
+   275:20 C021 real literal 1.0 missing kind suffix
+   276:20 C021 real literal 1.0 missing kind suffix
+   282:29 C021 real literal 0.25 missing kind suffix
+   283:29 C021 real literal 0.25 missing kind suffix
+   284:29 C021 real literal 0.25 missing kind suffix
+   290:29 C021 real literal 0.25 missing kind suffix
+   293:29 C021 real literal 0.25 missing kind suffix
+   296:24 C021 real literal 0.78 missing kind suffix
+   297:24 C021 real literal 0.308 missing kind suffix
+   300:24 C021 real literal 0.86 missing kind suffix
+   301:24 C021 real literal 0.28 missing kind suffix
+   304:29 C021 real literal 4. missing kind suffix
+   304:50 C021 real literal 0.86 missing kind suffix
+   305:29 C021 real literal 4. missing kind suffix
+   305:50 C021 real literal 0.28 missing kind suffix
+   308:24 C021 real literal 0.86 missing kind suffix
+   312:29 C021 real literal 4. missing kind suffix
+   312:51 C021 real literal 0.86 missing kind suffix
+   717:20 C081 'melti' is initialised in its declaration and has no explicit `save` or `parameter` attribute
+   889:18 MOD021 deprecated relational operator '.le.', prefer '<=' instead
+   894:29 MOD021 deprecated relational operator '.ne.', prefer '/=' instead
+   953:41 MOD021 deprecated relational operator '.ne.', prefer '/=' instead
+   954:52 MOD021 deprecated relational operator '.ne.', prefer '/=' instead
+   956:38 MOD021 deprecated relational operator '.ne.', prefer '/=' instead
+   956:69 C021 real literal 2. missing kind suffix
+   958:38 MOD021 deprecated relational operator '.ne.', prefer '/=' instead
+   958:54 C021 real literal 0.25 missing kind suffix
+  1072:51 C021 real literal 1.e-9 missing kind suffix
+  1073:41 C021 real literal 3.4 missing kind suffix
+  1073:47 C021 real literal 2.0 missing kind suffix
+  1073:51 C021 real literal 7.0 missing kind suffix
+  1073:62 C021 real literal 8.0 missing kind suffix
+  1075:60 C021 real literal 10.0 missing kind suffix
+  1135:75 C021 real literal 1.e-12 missing kind suffix
+  1192:37 MOD021 deprecated relational operator '.gt.', prefer '>' instead
+  1197:41 MOD021 deprecated relational operator '.lt.', prefer '<' instead
+  1197:46 C021 real literal 0.0 missing kind suffix
+  1201:37 MOD021 deprecated relational operator '.gt.', prefer '>' instead
+  1206:41 MOD021 deprecated relational operator '.lt.', prefer '<' instead
+  1206:46 C021 real literal 0.0 missing kind suffix
+  1210:37 MOD021 deprecated relational operator '.gt.', prefer '>' instead
+  1215:41 MOD021 deprecated relational operator '.lt.', prefer '<' instead
+  1215:46 C021 real literal 0.0 missing kind suffix
+  1219:37 MOD021 deprecated relational operator '.gt.', prefer '>' instead
+  1224:41 MOD021 deprecated relational operator '.lt.', prefer '<' instead
+  1224:46 C021 real literal 0.0 missing kind suffix
+  1228:37 MOD021 deprecated relational operator '.gt.', prefer '>' instead
+  1233:41 MOD021 deprecated relational operator '.lt.', prefer '<' instead
+  1233:46 C021 real literal 0.0 missing kind suffix
+  1237:37 MOD021 deprecated relational operator '.gt.', prefer '>' instead
+  1242:41 MOD021 deprecated relational operator '.lt.', prefer '<' instead
+  1242:46 C021 real literal 0.0 missing kind suffix
+  1246:37 MOD021 deprecated relational operator '.gt.', prefer '>' instead
+  1251:41 MOD021 deprecated relational operator '.lt.', prefer '<' instead
+  1251:46 C021 real literal 0.0 missing kind suffix
+  1255:37 MOD021 deprecated relational operator '.lt.', prefer '<' instead
+  1255:42 C021 real literal 0.0 missing kind suffix
+  1258:34 MOD021 deprecated relational operator '.lt.', prefer '<' instead
+  1258:51 MOD021 deprecated relational operator '.gt.', prefer '>' instead
+  1260:49 C021 real literal 1.e-7 missing kind suffix
+  1260:56 C021 real literal 0.5 missing kind suffix
+  1262:45 C021 real literal 1.e-7 missing kind suffix
+  1315:90 C021 real literal 1.e-12 missing kind suffix
+  1359:61 C021 real literal 35. missing kind suffix
+  1364:37 MOD021 deprecated relational operator '.ne.', prefer '/=' instead
+  1364:57 MOD021 deprecated relational operator '.ne.', prefer '/=' instead
+  1364:77 MOD021 deprecated relational operator '.ne.', prefer '/=' instead
+  1457:9  S201 'implicit none' set on the enclosing module
+
+original/module_mp_tempo_utils_v2.F90:
+   10:5  C132 module 'module_mp_tempo_utils_v2' has default `public` accessibility
+   19:5  S221 Function missing result() specifier
+   19:15 C022 real has implicit kind
+   22:9  C022 real has implicit kind
+   23:9  S071 variable declaration missing '::'
+   24:9  S071 variable declaration missing '::'
+   24:9  C022 real has implicit kind
+   25:9  S071 variable declaration missing '::'
+   34:9  C022 real has implicit kind
+   34:50 MOD011 Array literal uses old-style syntax: prefer `[...]`
+   35:13 C021 real literal 5.92779 missing kind suffix
+   35:22 C021 real literal 6.26422 missing kind suffix
+   35:31 C021 real literal 6.61973 missing kind suffix
+   35:40 C021 real literal 6.99539 missing kind suffix
+   35:49 C021 real literal 7.39234 missing kind suffix
+   36:13 C021 real literal 7.81177 missing kind suffix
+   36:22 C021 real literal 8.25496 missing kind suffix
+   36:31 C021 real literal 8.72323 missing kind suffix
+   36:40 C021 real literal 9.21800 missing kind suffix
+   36:49 C021 real literal 9.74075 missing kind suffix
+   36:58 C021 real literal 10.2930 missing kind suffix
+   37:13 C021 real literal 10.8765 missing kind suffix
+   37:22 C021 real literal 11.4929 missing kind suffix
+   37:31 C021 real literal 12.1440 missing kind suffix
+   37:40 C021 real literal 12.8317 missing kind suffix
+   37:49 C021 real literal 13.5581 missing kind suffix
+   37:58 C021 real literal 14.2319 missing kind suffix
+   38:13 C021 real literal 15.0351 missing kind suffix
+   38:22 C021 real literal 15.8799 missing kind suffix
+   38:31 C021 real literal 16.7674 missing kind suffix
+   38:40 C021 real literal 17.6986 missing kind suffix
+   38:49 C021 real literal 18.6744 missing kind suffix
+   38:58 C021 real literal 19.6955 missing kind suffix
+   39:13 C021 real literal 20.7623 missing kind suffix
+   39:22 C021 real literal 21.8757 missing kind suffix
+   39:31 C021 real literal 23.0364 missing kind suffix
+   39:40 C021 real literal 24.2452 missing kind suffix
+   39:49 C021 real literal 25.5034 missing kind suffix
+   39:58 C021 real literal 26.8125 missing kind suffix
+   40:13 C021 real literal 27.7895 missing kind suffix
+   40:22 C021 real literal 28.6450 missing kind suffix
+   40:31 C021 real literal 29.4167 missing kind suffix
+   40:40 C021 real literal 30.1088 missing kind suffix
+   40:49 C021 real literal 30.7306 missing kind suffix
+   40:58 C021 real literal 31.2943 missing kind suffix
+   41:13 C021 real literal 31.8151 missing kind suffix
+   41:22 C021 real literal 32.3077 missing kind suffix
+   41:31 C021 real literal 32.7870 missing kind suffix
+   41:40 C021 real literal 33.2657 missing kind suffix
+   41:49 C021 real literal 33.7540 missing kind suffix
+   41:58 C021 real literal 34.2601 missing kind suffix
+   42:13 C021 real literal 34.7892 missing kind suffix
+   42:22 C021 real literal 35.3442 missing kind suffix
+   42:31 C021 real literal 35.9255 missing kind suffix
+   42:40 C021 real literal 36.5316 missing kind suffix
+   42:49 C021 real literal 37.1602 missing kind suffix
+   42:58 C021 real literal 37.8078 missing kind suffix
+   43:13 C021 real literal 38.4720 missing kind suffix
+   43:22 C021 real literal 39.1508 missing kind suffix
+   43:31 C021 real literal 39.8442 missing kind suffix
+   43:40 C021 real literal 40.5552 missing kind suffix
+   43:49 C021 real literal 41.2912 missing kind suffix
+   43:58 C021 real literal 42.0635 missing kind suffix
+   44:13 C021 real literal 42.8876 missing kind suffix
+   44:22 C021 real literal 43.7863 missing kind suffix
+   44:31 C021 real literal 44.7853 missing kind suffix
+   44:40 C021 real literal 45.9170 missing kind suffix
+   44:49 C021 real literal 47.2165 missing kind suffix
+   44:58 C021 real literal 48.7221 missing kind suffix
+   45:13 C021 real literal 50.4710 missing kind suffix
+   45:22 C021 real literal 52.4980 missing kind suffix
+   45:31 C021 real literal 54.8315 missing kind suffix
+   45:40 C021 real literal 57.4898 missing kind suffix
+   45:49 C021 real literal 60.4785 missing kind suffix
+   45:58 C021 real literal 63.7898 missing kind suffix
+   46:13 C021 real literal 65.5604 missing kind suffix
+   46:22 C021 real literal 71.2885 missing kind suffix
+   46:31 C021 real literal 75.4113 missing kind suffix
+   46:40 C021 real literal 79.7368 missing kind suffix
+   46:49 C021 real literal 84.2351 missing kind suffix
+   46:58 C021 real literal 88.8833 missing kind suffix
+   47:13 C021 real literal 93.6658 missing kind suffix
+   47:22 C021 real literal 98.5739 missing kind suffix
+   47:31 C021 real literal 103.603 missing kind suffix
+   47:40 C021 real literal 108.752 missing kind suffix
+   47:49 C021 real literal 114.025 missing kind suffix
+   47:58 C021 real literal 119.424 missing kind suffix
+   48:13 C021 real literal 124.954 missing kind suffix
+   48:22 C021 real literal 130.630 missing kind suffix
+   48:31 C021 real literal 136.457 missing kind suffix
+   48:40 C021 real literal 142.446 missing kind suffix
+   48:49 C021 real literal 148.608 missing kind suffix
+   48:58 C021 real literal 154.956 missing kind suffix
+   49:13 C021 real literal 161.503 missing kind suffix
+   49:22 C021 real literal 168.262 missing kind suffix
+   49:31 C021 real literal 175.248 missing kind suffix
+   49:40 C021 real literal 182.473 missing kind suffix
+   49:49 C021 real literal 189.952 missing kind suffix
+   49:58 C021 real literal 197.699 missing kind suffix
+   50:13 C021 real literal 205.728 missing kind suffix
+   50:22 C021 real literal 214.055 missing kind suffix
+   50:31 C021 real literal 222.694 missing kind suffix
+   50:40 C021 real literal 231.661 missing kind suffix
+   50:49 C021 real literal 240.971 missing kind suffix
+   50:58 C021 real literal 250.639 missing kind suffix
+   63:28 C021 real literal 179. missing kind suffix
+   66:33 C021 real literal 1. missing kind suffix
+   67:17 C021 real literal 2. missing kind suffix
+   67:28 C021 real literal 1.E-6 missing kind suffix
+   79:18 C021 real literal 3.0 missing kind suffix
+   95:5  S221 Function missing result() specifier
+   95:15 C022 real has implicit kind
+   99:9  C022 real has implicit kind
+  101:9  C022 real has implicit kind
+  101:52 MOD011 Array literal uses old-style syntax: prefer `[...]`
+  104:9  C022 real has implicit kind
+  114:22 C021 real literal 99.E6 missing kind suffix
+  114:39 C021 real literal 5.E10 missing kind suffix
+  115:32 C021 real literal 2.5E10 missing kind suffix
+  117:18 C021 real literal 1. missing kind suffix
+  117:33 C021 real literal 1.E-9 missing kind suffix
+  117:40 C021 real literal 10. missing kind suffix
+  117:48 C021 real literal 1. missing kind suffix
+  118:16 C021 real literal 30. missing kind suffix
+  118:25 C021 real literal 20. missing kind suffix
+  118:29 C021 real literal 9. missing kind suffix
+  118:35 C021 real literal 1.E-6 missing kind suffix
+  128:5  S221 Function missing result() specifier
+  128:15 C022 real has implicit kind
+  130:9  S201 'implicit none' set on the enclosing module
+  132:9  C022 real has implicit kind
+  151:18 MOD021 deprecated relational operator '.le.', prefer '<=' instead
+  151:23 C021 real literal 271.15 missing kind suffix
+  153:22 MOD021 deprecated relational operator '.gt.', prefer '>' instead
+  153:27 C021 real literal 271.15 missing kind suffix
+  153:44 MOD021 deprecated relational operator '.lt.', prefer '<' instead
+  153:48 C021 real literal 273.15 missing kind suffix
+  154:18 C021 real literal 8. missing kind suffix
+  154:28 C021 real literal 279.15 missing kind suffix
+  157:36 C021 real literal 6.0 missing kind suffix
+  158:24 C021 real literal 6.0 missing kind suffix
+
+original/mp_tempo.F90:
+  138:37 C021 real literal 1.0e-10 missing kind suffix
+  152:17 C021 real literal 1.0 missing kind suffix
+  159:29 MOD021 deprecated relational operator '.lt.', prefer '<' instead
+  162:28 MOD021 deprecated relational operator '.le.', prefer '<=' instead
+  162:32 C021 real literal 1000.0 missing kind suffix
+  163:25 C021 real literal 0.8 missing kind suffix
+  164:32 MOD021 deprecated relational operator '.ge.', prefer '>=' instead
+  164:36 C021 real literal 2500.0 missing kind suffix
+  165:25 C021 real literal 0.01 missing kind suffix
+  167:25 C021 real literal 0.8 missing kind suffix
+  167:42 C021 real literal 0.001 missing kind suffix
+  167:50 C021 real literal 1.0 missing kind suffix
+  169:26 C021 real literal 1.0 missing kind suffix
+  170:68 C021 real literal 1000. missing kind suffix
+  172:40 C021 real literal 0.000196 missing kind suffix
+  172:52 C021 real literal 50. missing kind suffix
+  174:70 C021 real literal 1000. missing kind suffix
+  179:33 MOD021 deprecated relational operator '.lt.', prefer '<' instead
+  190:43 C021 real literal 0.000196 missing kind suffix
+  190:55 C021 real literal 5. missing kind suffix
+  198:29 MOD021 deprecated relational operator '.lt.', prefer '<' instead
+  201:28 MOD021 deprecated relational operator '.le.', prefer '<=' instead
+  201:32 C021 real literal 1000.0 missing kind suffix
+  202:26 C021 real literal 0.8 missing kind suffix
+  203:32 MOD021 deprecated relational operator '.ge.', prefer '>=' instead
+  203:36 C021 real literal 2500.0 missing kind suffix
+  204:26 C021 real literal 0.01 missing kind suffix
+  206:26 C021 real literal 0.8 missing kind suffix
+  206:43 C021 real literal 0.001 missing kind suffix
+  206:51 C021 real literal 1.0 missing kind suffix
+  208:25 C021 real literal 1.0 missing kind suffix
+  209:66 C021 real literal 1000. missing kind suffix
+  212:69 C021 real literal 1000. missing kind suffix
+  217:33 MOD021 deprecated relational operator '.lt.', prefer '<' instead
+  227:23 MOD021 deprecated relational operator '.le.', prefer '<=' instead
+  227:28 C021 real literal 0.0 missing kind suffix
+  228:23 MOD021 deprecated relational operator '.le.', prefer '<=' instead
+  228:28 C021 real literal 0.0 missing kind suffix
+  228:46 C021 real literal 0.01 missing kind suffix
+  365:21 C081 'itimestep' is initialised in its declaration and has no explicit `save` or `parameter` attribute
+  509:29 C021 real literal 0.0 missing kind suffix
+  510:32 C021 real literal 0.0 missing kind suffix
+  511:22 C021 real literal 0.0 missing kind suffix
+  512:37 C021 real literal 0.0 missing kind suffix
+  513:31 C021 real literal 0.0 missing kind suffix
+  514:32 C021 real literal 0.0 missing kind suffix
+  515:22 C021 real literal 0.0 missing kind suffix
+  516:22 C021 real literal 0.0 missing kind suffix
+  517:22 C021 real literal 0.0 missing kind suffix
+
+original/mp_tempo_condensation.F90:
+  100:40 C021 real literal 1.e-10 missing kind suffix
+  103:49 C021 real literal 0.608 missing kind suffix
+  103:75 C021 real literal 1. missing kind suffix
+  127:40 C021 real literal 1. missing kind suffix
+  129:29 C021 real literal 2.5e6 missing kind suffix
+  129:38 C021 real literal 2106.0 missing kind suffix
+  129:47 C021 real literal 4218.0 missing kind suffix
+  130:31 C021 real literal 5.69 missing kind suffix
+  130:38 C021 real literal 0.0168 missing kind suffix
+  130:63 C021 real literal 1.0e-5 missing kind suffix
+  130:72 C021 real literal 418.936 missing kind suffix
+  131:30 C021 real literal 2.11e-5 missing kind suffix
+  131:56 C021 real literal 1.94 missing kind suffix
+  131:64 C021 real literal 101325. missing kind suffix
+  132:28 C021 real literal 1. missing kind suffix
+  132:36 C021 real literal 1. missing kind suffix
+  132:39 C021 real literal 0.887 missing kind suffix
+  133:53 C021 real literal 1. missing kind suffix
+  133:61 C021 real literal 1. missing kind suffix
+  133:78 C021 real literal 1. missing kind suffix
+  136:29 C021 real literal 1. missing kind suffix
+  137:53 C021 real literal 1. missing kind suffix
+  140:71 C021 real literal 1. missing kind suffix
+  148:55 C021 real literal 1.e-6 missing kind suffix
+  149:61 C021 real literal 0.99 missing kind suffix
+  169:40 C021 real literal 1.e-10 missing kind suffix
+  169:79 C021 real literal 1. missing kind suffix
+  170:76 C021 real literal 1. missing kind suffix
+  171:47 C021 real literal 0.608 missing kind suffix
+  171:71 C021 real literal 1. missing kind suffix
+
+original/mp_tempo_post.F90:
+   22:7  S201 'implicit none' set on the enclosing module
+   57:7  S201 'implicit none' set on the enclosing module
+  105:41 MOD021 deprecated relational operator '.ne.', prefer '/=' instead
+  106:21 C032 Magic unit '0' in IO statement
+  117:15 C032 Magic unit '0' in IO statement
+  129:7  S201 'implicit none' set on the enclosing module
+
+original/tempo_v3/module_mp_tempo_aerosols.F90:
+  102:21 MOD021 deprecated relational operator '.eq.', prefer '==' instead
+
+original/tempo_v3/module_mp_tempo_cfgs.F90:
+  38:3  S061 end statement should be named.
+  46:3  S061 end statement should be named.
+  50:3  S221 Function missing result() specifier
+  50:3  C022 real has implicit kind
+  54:5  C022 real has implicit kind
+  64:42 C183 'iostat' used without 'iomsg'.
+
+original/tempo_v3/module_mp_tempo_diags.F90:
+   51:20 C021 real literal 0.1 missing kind suffix
+  410:45 C021 real literal 0.0005 missing kind suffix
+  425:40 C142 'exit' statement in unlabelled 'do' loop
+
+original/tempo_v3/module_mp_tempo_driver.F90:
+   34:3  S061 end statement should be named.
+  546:22 C183 'iostat' used without 'iomsg'.
+  576:22 C183 'iostat' used without 'iomsg'.
+  611:22 C183 'iostat' used without 'iomsg'.
+  642:22 C183 'iostat' used without 'iomsg'.
+  723:53 MOD011 Array literal uses old-style syntax: prefer `[...]`
+  724:53 MOD011 Array literal uses old-style syntax: prefer `[...]`
+
+original/tempo_v3/module_mp_tempo_main.F90:
+    45:3  S061 end statement should be named.
+    64:3  S061 end statement should be named.
+   355:20 C021 real literal 0.1 missing kind suffix
+   506:20 C021 real literal 0.1 missing kind suffix
+   772:20 C021 real literal 0.1 missing kind suffix
+  1456:14 C021 real literal 1. missing kind suffix
+  2107:22 C021 real literal 0.5 missing kind suffix
+  2116:44 C021 real literal 0.99 missing kind suffix
+  2257:30 C021 real literal 0.15 missing kind suffix
+  2259:30 C021 real literal 0.15 missing kind suffix
+  2408:57 C021 real literal 2. missing kind suffix
+  2545:12 C021 real literal 1. missing kind suffix
+  2573:58 MOD021 deprecated relational operator '.lt.', prefer '<' instead
+  2578:12 C021 real literal 1. missing kind suffix
+  2878:11 C021 real literal 2. missing kind suffix
+  2928:56 C021 real literal 1. missing kind suffix
+  2960:56 C021 real literal 1. missing kind suffix
+  2962:18 C021 real literal 1. missing kind suffix
+  2978:34 C021 real literal 0.1 missing kind suffix
+  3077:20 C021 real literal 1. missing kind suffix
+  3144:33 MOD021 deprecated relational operator '.gt.', prefer '>' instead
+
+original/tempo_v3/module_mp_tempo_params.F90:
+   18:3  C132 module 'module_mp_tempo_params' has default `public` accessibility
+   54:33 C021 real literal 1493.9 missing kind suffix
+  561:21 C021 real literal 2. missing kind suffix
+  809:5  C152 Line continuation in inline if-statement is misleading
+
+original/tempo_v3/module_mp_tempo_tables.F90:
+  116:5  C043 file opened without action specifier
+  117:7  C183 'iostat' used without 'iomsg'.
+  223:37 MOD011 Array literal uses old-style syntax: prefer `[...]`
+  224:37 MOD011 Array literal uses old-style syntax: prefer `[...]`
+  225:37 MOD011 Array literal uses old-style syntax: prefer `[...]`
+  226:37 MOD011 Array literal uses old-style syntax: prefer `[...]`
+  227:37 MOD011 Array literal uses old-style syntax: prefer `[...]`
+  228:37 MOD011 Array literal uses old-style syntax: prefer `[...]`
+  229:37 MOD011 Array literal uses old-style syntax: prefer `[...]`
+  230:37 MOD011 Array literal uses old-style syntax: prefer `[...]`
+  231:37 MOD011 Array literal uses old-style syntax: prefer `[...]`
+  232:37 MOD011 Array literal uses old-style syntax: prefer `[...]`
+  233:37 MOD011 Array literal uses old-style syntax: prefer `[...]`
+  234:37 MOD011 Array literal uses old-style syntax: prefer `[...]`
+  237:43 MOD011 Array literal uses old-style syntax: prefer `[...]`
+  238:43 MOD011 Array literal uses old-style syntax: prefer `[...]`
+  239:43 MOD011 Array literal uses old-style syntax: prefer `[...]`
+  240:43 MOD011 Array literal uses old-style syntax: prefer `[...]`
+  241:43 MOD011 Array literal uses old-style syntax: prefer `[...]`
+  242:43 MOD011 Array literal uses old-style syntax: prefer `[...]`
+  243:43 MOD011 Array literal uses old-style syntax: prefer `[...]`
+  244:43 MOD011 Array literal uses old-style syntax: prefer `[...]`
+  245:43 MOD011 Array literal uses old-style syntax: prefer `[...]`
+  246:43 MOD011 Array literal uses old-style syntax: prefer `[...]`
+  247:43 MOD011 Array literal uses old-style syntax: prefer `[...]`
+  248:43 MOD011 Array literal uses old-style syntax: prefer `[...]`
+  292:5  C043 file opened without action specifier
+  293:7  C183 'iostat' used without 'iomsg'.
+  385:36 MOD011 Array literal uses old-style syntax: prefer `[...]`
+  386:36 MOD011 Array literal uses old-style syntax: prefer `[...]`
+  387:36 MOD011 Array literal uses old-style syntax: prefer `[...]`
+  388:36 MOD011 Array literal uses old-style syntax: prefer `[...]`
+  389:36 MOD011 Array literal uses old-style syntax: prefer `[...]`
+  392:41 MOD011 Array literal uses old-style syntax: prefer `[...]`
+  393:41 MOD011 Array literal uses old-style syntax: prefer `[...]`
+  394:41 MOD011 Array literal uses old-style syntax: prefer `[...]`
+  395:41 MOD011 Array literal uses old-style syntax: prefer `[...]`
+  396:41 MOD011 Array literal uses old-style syntax: prefer `[...]`
+  432:5  C043 file opened without action specifier
+  433:7  C183 'iostat' used without 'iomsg'.
+  572:29 C021 real literal 1.5 missing kind suffix
+  775:42 C142 'exit' statement in unlabelled 'do' loop
+  797:35 C142 'exit' statement in unlabelled 'do' loop
+
+original/tempo_v3/module_mp_tempo_utils.F90:
+  204:10 C021 real literal 10.0 missing kind suffix
+  214:10 C021 real literal 10.0 missing kind suffix
+  236:10 C021 real literal 10.0 missing kind suffix
+  249:10 C021 real literal 10.0 missing kind suffix
+  262:10 C021 real literal 10.0 missing kind suffix
+  275:10 C021 real literal 10.0 missing kind suffix
+  302:22 C021 real literal 0.15 missing kind suffix
+  308:12 C021 real literal .622 missing kind suffix
+  329:22 C021 real literal 0.15 missing kind suffix
+  330:12 C021 real literal .622 missing kind suffix
+  394:39 C021 real literal 1. missing kind suffix
+  394:46 C021 real literal 1. missing kind suffix
+  425:51 C021 real literal 9. missing kind suffix
+  434:39 C021 real literal 1. missing kind suffix
+  434:46 C021 real literal 1. missing kind suffix
+  463:34 C021 real literal 1. missing kind suffix
+  467:38 C021 real literal 5. missing kind suffix
+  477:49 C021 real literal 2.0 missing kind suffix
+
+fortitude: 15 files scanned.
+Number of errors: 494
+
+For more information about specific rules, run:
+
+    fortitude explain X001,Y002,...
+
+
+=== fortitude.toml: statistics ===
+warning: Syntax errors detected in file: original/tempo_v3/module_mp_tempo_tables.F90. Discarding subsequent violations from the AST and all fixes.
+warning: Syntax errors detected in file: original/tempo_v3/module_mp_tempo_driver.F90. Discarding subsequent violations from the AST and all fixes.
+943	S263   	bad-array-declaration
+572	S231   	keywords-missing-space
+334	S101   	trailing-whitespace
+116	S104   	incorrect-space-between-brackets
+ 81	S233   	incorrect-keyword-case
+ 74	C101   	missing-default-pointer-initalisation
+ 38	S103   	incorrect-space-around-double-colon
+ 34	S001   	line-too-long
+ 13	C031   	magic-number-in-array-size
+ 12	C072   	assumed-size-character-intent
+ 12	S902   	too-many-arguments
+ 10	S901   	too-complex
+  6	S241   	bad-quote-string
+  5	C121   	use-all
+  3	MOD001 	double-precision
+  3	S251   	useless-return
+  3	S252   	superfluous-else-return
+  3	S254   	superfluous-else-exit
+  2	C181   	unchecked-stat
+  2	E001   	syntax-error
+  2	MOD002 	double-precision-literal
+  2	OB031  	specific-name
+  2	PORT001	non-portable-io-unit
+  1	C011   	missing-default-case
+  1	C122   	missing-intrinsic
+  1	C131   	missing-accessibility-statement
+  1	S002   	missing-newline-at-end-of-file
+fortitude: 15 files scanned.
+Number of errors: 2276
+
+For more information about specific rules, run:
+
+    fortitude explain X001,Y002,...
+
+
+=== fortitude.toml: violations ===
+warning: Syntax errors detected in file: original/tempo_v3/module_mp_tempo_tables.F90. Discarding subsequent violations from the AST and all fixes.
+warning: Syntax errors detected in file: original/tempo_v3/module_mp_tempo_driver.F90. Discarding subsequent violations from the AST and all fixes.
+original/module_mp_tempo.F90:
+     3:1   C131 module 'module_mp_tempo' missing default accessibility statement
+     6:5   C121 'use' statement missing 'only' clause
+    10:5   C121 'use' statement missing 'only' clause
+    18:5   S901 cyclomatic complexity of 141, exceeds maximum 20
+    27:23  C072 character 'errmsg' has assumed size but does not have `intent(in)`
+    34:1   S101 trailing whitespace
+    37:1   S101 trailing whitespace
+    45:9   S231 Missing space in 'endif'
+    70:9   S231 Missing space in 'endif'
+    75:9   S231 Missing space in 'endif'
+    76:1   S101 trailing whitespace
+    81:9   S231 Missing space in 'endif'
+   165:13  S231 Missing space in 'enddo'
+   201:13  S231 Missing space in 'enddo'
+   231:16  S231 Missing space in 'enddo'
+   236:16  S231 Missing space in 'enddo'
+   237:13  S231 Missing space in 'endif'
+   257:13  S231 Missing space in 'enddo'
+   262:17  S231 Missing space in 'enddo'
+   263:13  S231 Missing space in 'enddo'
+   271:13  S231 Missing space in 'enddo'
+   333:13  S231 Missing space in 'enddo'
+   386:33  S231 Missing space in 'enddo'
+   387:29  S231 Missing space in 'enddo'
+   388:25  S231 Missing space in 'enddo'
+   389:21  S231 Missing space in 'enddo'
+   390:17  S231 Missing space in 'enddo'
+   408:29  S231 Missing space in 'enddo'
+   409:25  S231 Missing space in 'enddo'
+   410:21  S231 Missing space in 'enddo'
+   411:17  S231 Missing space in 'enddo'
+   421:29  S231 Missing space in 'enddo'
+   422:25  S231 Missing space in 'enddo'
+   427:29  S231 Missing space in 'enddo'
+   428:25  S231 Missing space in 'enddo'
+   429:21  S231 Missing space in 'enddo'
+   430:17  S231 Missing space in 'enddo'
+   437:21  S231 Missing space in 'enddo'
+   438:17  S231 Missing space in 'enddo'
+   443:21  S231 Missing space in 'enddo'
+   446:21  S231 Missing space in 'enddo'
+   447:17  S231 Missing space in 'enddo'
+   453:25  S231 Missing space in 'enddo'
+   454:21  S231 Missing space in 'enddo'
+   455:17  S231 Missing space in 'enddo'
+   462:25  S231 Missing space in 'enddo'
+   463:21  S231 Missing space in 'enddo'
+   464:17  S231 Missing space in 'enddo'
+   472:33  S231 Missing space in 'enddo'
+   473:29  S231 Missing space in 'enddo'
+   474:25  S231 Missing space in 'enddo'
+   475:21  S231 Missing space in 'enddo'
+   476:17  S231 Missing space in 'enddo'
+   537:21  S231 Missing space in 'endif'
+   560:13  S231 Missing space in 'endif'
+   564:9   S231 Missing space in 'endif'
+   573:5   S901 cyclomatic complexity of 140, exceeds maximum 20
+   573:38  S902 Too many arguments in procedure `tempo_3d_to_1d_driver` (118 > 20)
+   616:29  S103 Missing space around `::`
+   619:71  S103 Missing space around `::`
+   620:13  S263 Bad declaration of array
+   620:17  S263 Bad declaration of array
+   620:21  S263 Bad declaration of array
+   620:25  S263 Bad declaration of array
+   620:29  S263 Bad declaration of array
+   620:33  S263 Bad declaration of array
+   620:37  S263 Bad declaration of array
+   620:41  S263 Bad declaration of array
+   621:81  S103 Missing space around `::`
+   622:13  S263 Bad declaration of array
+   622:17  S263 Bad declaration of array
+   623:78  S103 Missing space around `::`
+   624:13  S263 Bad declaration of array
+   625:81  S103 Missing space around `::`
+   626:28  S263 Bad declaration of array
+   626:32  S263 Bad declaration of array
+   626:38  S263 Bad declaration of array
+   626:44  S263 Bad declaration of array
+   626:48  S263 Bad declaration of array
+   627:69  S103 Missing space around `::`
+   627:72  S263 Bad declaration of array
+   627:80  S263 Bad declaration of array
+   628:58  S103 Missing space around `::`
+   628:61  S263 Bad declaration of array
+   629:81  S103 Missing space around `::`
+   630:13  S263 Bad declaration of array
+   630:23  S263 Bad declaration of array
+   630:31  S263 Bad declaration of array
+   631:71  S103 Missing space around `::`
+   631:74  S263 Bad declaration of array
+   631:81  S263 Bad declaration of array
+   633:60  S263 Bad declaration of array
+   634:58  S263 Bad declaration of array
+   635:58  S263 Bad declaration of array
+   636:67  S263 Bad declaration of array
+   637:29  S103 Missing space around `::`
+   638:1   S101 trailing whitespace
+   639:68  S103 Missing space around `::`
+   640:13  S263 Bad declaration of array
+   640:16  S263 Bad declaration of array
+   640:19  S263 Bad declaration of array
+   641:62  S103 Missing space around `::`
+   642:13  S263 Bad declaration of array
+   642:21  S263 Bad declaration of array
+   642:30  S263 Bad declaration of array
+   643:72  S103 Missing space around `::`
+   644:13  S263 Bad declaration of array
+   644:21  S263 Bad declaration of array
+   645:13  S263 Bad declaration of array
+   645:20  S263 Bad declaration of array
+   646:13  S263 Bad declaration of array
+   646:24  S263 Bad declaration of array
+   647:71  S103 Missing space around `::`
+   648:13  S263 Bad declaration of array
+   649:62  S103 Missing space around `::`
+   650:13  S263 Bad declaration of array
+   651:81  S103 Missing space around `::`
+   652:13  S263 Bad declaration of array
+   654:30  S103 Missing space around `::`
+   659:48  S101 trailing whitespace
+   662:39  S103 Missing space around `::`
+   663:61  S103 Missing space around `::`
+   665:13  S263 Bad declaration of array
+   666:13  S263 Bad declaration of array
+   666:23  S263 Bad declaration of array
+   666:33  S263 Bad declaration of array
+   667:13  S263 Bad declaration of array
+   667:25  S263 Bad declaration of array
+   668:13  S263 Bad declaration of array
+   668:25  S263 Bad declaration of array
+   668:37  S263 Bad declaration of array
+   669:13  S263 Bad declaration of array
+   669:25  S263 Bad declaration of array
+   669:35  S263 Bad declaration of array
+   670:13  S263 Bad declaration of array
+   670:23  S263 Bad declaration of array
+   670:33  S263 Bad declaration of array
+   670:43  S263 Bad declaration of array
+   671:13  S263 Bad declaration of array
+   671:23  S263 Bad declaration of array
+   672:13  S263 Bad declaration of array
+   672:23  S263 Bad declaration of array
+   673:13  S263 Bad declaration of array
+   673:25  S263 Bad declaration of array
+   673:37  S263 Bad declaration of array
+   674:13  S263 Bad declaration of array
+   674:23  S263 Bad declaration of array
+   675:13  S263 Bad declaration of array
+   675:23  S263 Bad declaration of array
+   675:33  S263 Bad declaration of array
+   675:40  S263 Bad declaration of array
+   676:13  S263 Bad declaration of array
+   676:21  S263 Bad declaration of array
+   676:29  S263 Bad declaration of array
+   676:37  S263 Bad declaration of array
+   676:45  S263 Bad declaration of array
+   677:13  S263 Bad declaration of array
+   677:21  S263 Bad declaration of array
+   677:29  S263 Bad declaration of array
+   680:38  S103 Missing space around `::`
+   681:28  S263 Bad declaration of array
+   681:34  S263 Bad declaration of array
+   681:40  S263 Bad declaration of array
+   681:46  S263 Bad declaration of array
+   681:52  S263 Bad declaration of array
+   681:58  S263 Bad declaration of array
+   681:64  S263 Bad declaration of array
+   682:28  S263 Bad declaration of array
+   682:34  S263 Bad declaration of array
+   682:40  S263 Bad declaration of array
+   682:46  S263 Bad declaration of array
+   682:52  S263 Bad declaration of array
+   682:60  S263 Bad declaration of array
+   683:13  S263 Bad declaration of array
+   683:18  S263 Bad declaration of array
+   683:23  S263 Bad declaration of array
+   683:28  S263 Bad declaration of array
+   683:34  S263 Bad declaration of array
+   683:39  S263 Bad declaration of array
+   683:44  S263 Bad declaration of array
+   683:51  S263 Bad declaration of array
+   685:45  S103 Missing space around `::`
+   687:13  S263 Bad declaration of array
+   688:13  S263 Bad declaration of array
+   688:24  S263 Bad declaration of array
+   688:35  S263 Bad declaration of array
+   689:13  S263 Bad declaration of array
+   689:26  S263 Bad declaration of array
+   690:13  S263 Bad declaration of array
+   690:26  S263 Bad declaration of array
+   690:39  S263 Bad declaration of array
+   691:13  S263 Bad declaration of array
+   691:26  S263 Bad declaration of array
+   691:37  S263 Bad declaration of array
+   692:13  S263 Bad declaration of array
+   692:24  S263 Bad declaration of array
+   692:35  S263 Bad declaration of array
+   692:46  S263 Bad declaration of array
+   693:13  S263 Bad declaration of array
+   693:24  S263 Bad declaration of array
+   694:13  S263 Bad declaration of array
+   694:24  S263 Bad declaration of array
+   695:13  S263 Bad declaration of array
+   695:26  S263 Bad declaration of array
+   695:39  S263 Bad declaration of array
+   696:13  S263 Bad declaration of array
+   696:24  S263 Bad declaration of array
+   697:13  S263 Bad declaration of array
+   697:24  S263 Bad declaration of array
+   697:36  S263 Bad declaration of array
+   697:43  S263 Bad declaration of array
+   698:13  S263 Bad declaration of array
+   698:21  S263 Bad declaration of array
+   698:29  S263 Bad declaration of array
+   698:37  S263 Bad declaration of array
+   698:45  S263 Bad declaration of array
+   699:13  S263 Bad declaration of array
+   699:21  S263 Bad declaration of array
+   699:29  S263 Bad declaration of array
+   701:38  S103 Missing space around `::`
+   701:41  S263 Bad declaration of array
+   701:50  S263 Bad declaration of array
+   701:59  S263 Bad declaration of array
+   703:47  S103 Missing space around `::`
+   703:50  S263 Bad declaration of array
+   703:58  S263 Bad declaration of array
+   703:66  S263 Bad declaration of array
+   703:74  S263 Bad declaration of array
+   708:17  S103 Missing space around `::`
+   710:17  S103 Missing space around `::`
+   711:17  S103 Missing space around `::`
+   712:17  S103 Missing space around `::`
+   713:17  S103 Missing space around `::`
+   714:17  S103 Missing space around `::`
+   721:23  C072 character 'errmsg' has assumed size but does not have `intent(in)`
+   721:44  S104 Should be 0 space after the opening bracket
+   722:35  S104 Should be 0 space after the opening bracket
+   732:17  S104 Should be 0 space after the opening bracket
+   733:79  S104 Should be 0 space before the closing bracket
+   737:21  S252 Unnecessary else after `return` statement
+   748:37  S104 Should be 0 space before the closing bracket
+   753:21  S252 Unnecessary else after `return` statement
+   761:35  S104 Should be 0 space before the closing bracket
+   766:21  S252 Unnecessary else after `return` statement
+   896:17  C011 Missing default case may not handle all values
+   900:13  S231 Missing space in 'enddo'
+   901:9   S231 Missing space in 'endif'
+   960:21  S231 Missing space in 'endif'
+   968:21  S233 Keyword 'IF' should be 'if'
+   968:25  S104 Should be 0 space after the opening bracket
+   968:43  S104 Should be 0 space before the closing bracket
+   968:46  S233 Keyword 'THEN' should be 'then'
+   970:21  S231 Missing space in 'endif'
+   970:21  S233 Keyword 'ENDIF' should be 'endif'
+   971:21  S233 Keyword 'IF' should be 'if'
+   971:25  S104 Should be 0 space after the opening bracket
+   971:42  S104 Should be 0 space before the closing bracket
+   971:45  S233 Keyword 'THEN' should be 'then'
+   973:21  S231 Missing space in 'endif'
+   973:21  S233 Keyword 'ENDIF' should be 'endif'
+   974:21  S233 Keyword 'IF' should be 'if'
+   974:25  S104 Should be 0 space after the opening bracket
+   974:46  S104 Should be 0 space before the closing bracket
+   974:49  S233 Keyword 'THEN' should be 'then'
+   976:21  S233 Keyword 'ENDIF' should be 'endif'
+   976:21  S231 Missing space in 'endif'
+  1040:25  S231 Missing space in 'endif'
+  1041:21  S231 Missing space in 'enddo'
+  1048:25  S231 Missing space in 'enddo'
+  1055:29  S231 Missing space in 'endif'
+  1058:25  S231 Missing space in 'enddo'
+  1059:21  S231 Missing space in 'endif'
+  1067:25  S231 Missing space in 'enddo'
+  1084:29  S231 Missing space in 'endif'
+  1085:25  S231 Missing space in 'enddo'
+  1086:21  S231 Missing space in 'endif'
+  1116:21  S233 Keyword 'IF' should be 'if'
+  1116:25  S104 Should be 0 space after the opening bracket
+  1116:64  S104 Should be 0 space before the closing bracket
+  1116:67  S233 Keyword 'THEN' should be 'then'
+  1118:25  S233 Keyword 'IF' should be 'if'
+  1118:29  S104 Should be 0 space after the opening bracket
+  1118:75  S104 Should be 0 space before the closing bracket
+  1118:78  S233 Keyword 'THEN' should be 'then'
+  1121:25  S233 Keyword 'ELSE' should be 'else'
+  1124:25  S233 Keyword 'ENDIF' should be 'endif'
+  1124:25  S231 Missing space in 'endif'
+  1125:21  S233 Keyword 'ENDIF' should be 'endif'
+  1125:21  S231 Missing space in 'endif'
+  1127:21  S233 Keyword 'IF' should be 'if'
+  1127:25  S104 Should be 0 space after the opening bracket
+  1127:62  S104 Should be 0 space before the closing bracket
+  1127:65  S233 Keyword 'THEN' should be 'then'
+  1130:21  S233 Keyword 'ENDIF' should be 'endif'
+  1130:21  S231 Missing space in 'endif'
+  1131:21  S233 Keyword 'IF' should be 'if'
+  1131:25  S104 Should be 0 space after the opening bracket
+  1131:70  S104 Should be 0 space before the closing bracket
+  1131:73  S233 Keyword 'THEN' should be 'then'
+  1134:21  S231 Missing space in 'endif'
+  1134:21  S233 Keyword 'ENDIF' should be 'endif'
+  1143:29  S104 Should be 0 space after the opening bracket
+  1143:52  S104 Should be 0 space before the closing bracket
+  1144:33  S104 Should be 0 space after the opening bracket
+  1147:29  S231 Missing space in 'endif'
+  1157:25  S231 Missing space in 'enddo'
+  1158:21  S231 Missing space in 'endif'
+  1165:25  S231 Missing space in 'enddo'
+  1166:21  S231 Missing space in 'endif'
+  1172:25  S231 Missing space in 'enddo'
+  1173:21  S231 Missing space in 'endif'
+  1190:25  S231 Missing space in 'endif'
+  1197:25  S231 Missing space in 'elseif'
+  1200:25  S231 Missing space in 'endif'
+  1206:25  S231 Missing space in 'elseif'
+  1209:25  S231 Missing space in 'endif'
+  1215:25  S231 Missing space in 'elseif'
+  1218:25  S231 Missing space in 'endif'
+  1224:25  S231 Missing space in 'elseif'
+  1227:25  S231 Missing space in 'endif'
+  1233:25  S231 Missing space in 'elseif'
+  1236:25  S231 Missing space in 'endif'
+  1242:25  S231 Missing space in 'elseif'
+  1245:25  S231 Missing space in 'endif'
+  1251:25  S231 Missing space in 'elseif'
+  1254:25  S231 Missing space in 'endif'
+  1263:29  S231 Missing space in 'endif'
+  1264:25  S231 Missing space in 'endif'
+  1265:21  S231 Missing space in 'enddo'
+  1310:25  S231 Missing space in 'enddo'
+  1311:21  S231 Missing space in 'endif'
+  1317:25  S233 Keyword 'IF' should be 'if'
+  1317:29  S104 Should be 0 space after the opening bracket
+  1317:47  S104 Should be 0 space before the closing bracket
+  1317:50  S233 Keyword 'THEN' should be 'then'
+  1319:25  S233 Keyword 'ENDIF' should be 'endif'
+  1319:25  S231 Missing space in 'endif'
+  1320:25  S233 Keyword 'IF' should be 'if'
+  1320:29  S104 Should be 0 space after the opening bracket
+  1320:46  S104 Should be 0 space before the closing bracket
+  1320:49  S233 Keyword 'THEN' should be 'then'
+  1322:25  S231 Missing space in 'endif'
+  1322:25  S233 Keyword 'ENDIF' should be 'endif'
+  1323:25  S233 Keyword 'IF' should be 'if'
+  1323:29  S104 Should be 0 space after the opening bracket
+  1323:50  S104 Should be 0 space before the closing bracket
+  1323:53  S233 Keyword 'THEN' should be 'then'
+  1325:25  S231 Missing space in 'endif'
+  1325:25  S233 Keyword 'ENDIF' should be 'endif'
+  1326:21  S231 Missing space in 'endif'
+  1330:37  S233 Keyword 'IF' should be 'if'
+  1332:51  S233 Keyword 'THEN' should be 'then'
+  1338:43  S233 Keyword 'IF' should be 'if'
+  1338:47  S104 Should be 0 space after the opening bracket
+  1338:66  S104 Should be 0 space before the closing bracket
+  1338:69  S233 Keyword 'THEN' should be 'then'
+  1346:33  S231 Missing space in 'endif'
+  1350:133 S001 line length of 133, exceeds maximum 132
+  1355:133 S001 line length of 133, exceeds maximum 132
+  1360:33  S231 Missing space in 'enddo'
+  1361:29  S231 Missing space in 'endif'
+  1362:25  S233 Keyword 'ENDIF' should be 'endif'
+  1362:25  S231 Missing space in 'endif'
+  1364:25  S233 Keyword 'IF' should be 'if'
+  1364:84  S233 Keyword 'THEN' should be 'then'
+  1369:29  S231 Missing space in 'enddo'
+  1379:29  S231 Missing space in 'enddo'
+  1380:25  S233 Keyword 'ENDIF' should be 'endif'
+  1380:25  S231 Missing space in 'endif'
+  1381:21  S233 Keyword 'ENDIF' should be 'endif'
+  1381:21  S231 Missing space in 'endif'
+  1383:17  S231 Missing space in 'enddo'
+  1384:13  S231 Missing space in 'enddo'
+  1396:9   S231 Missing space in 'enddo'
+  1403:17  S231 Missing space in 'enddo'
+  1404:13  S231 Missing space in 'enddo'
+  1405:9   S231 Missing space in 'enddo'
+  1451:5   S233 Keyword 'END' should be 'end'
+  1451:9   S233 Keyword 'SUBROUTINE' should be 'subroutine'
+  1455:5   S901 cyclomatic complexity of 33, exceeds maximum 20
+  1455:5   S233 Keyword 'SUBROUTINE' should be 'subroutine'
+  1457:9   S233 Keyword 'IMPLICIT' should be 'implicit'
+  1457:18  S233 Keyword 'NONE' should be 'none'
+  1459:34  S233 Keyword 'DEALLOCATE' should be 'deallocate'
+  1460:34  S233 Keyword 'DEALLOCATE' should be 'deallocate'
+  1461:34  S233 Keyword 'DEALLOCATE' should be 'deallocate'
+  1462:34  S233 Keyword 'DEALLOCATE' should be 'deallocate'
+  1463:34  S233 Keyword 'DEALLOCATE' should be 'deallocate'
+  1465:35  S233 Keyword 'DEALLOCATE' should be 'deallocate'
+  1466:35  S233 Keyword 'DEALLOCATE' should be 'deallocate'
+  1467:35  S233 Keyword 'DEALLOCATE' should be 'deallocate'
+  1468:35  S233 Keyword 'DEALLOCATE' should be 'deallocate'
+  1469:35  S233 Keyword 'DEALLOCATE' should be 'deallocate'
+  1470:35  S233 Keyword 'DEALLOCATE' should be 'deallocate'
+  1471:35  S233 Keyword 'DEALLOCATE' should be 'deallocate'
+  1472:35  S233 Keyword 'DEALLOCATE' should be 'deallocate'
+  1473:35  S233 Keyword 'DEALLOCATE' should be 'deallocate'
+  1474:35  S233 Keyword 'DEALLOCATE' should be 'deallocate'
+  1475:35  S233 Keyword 'DEALLOCATE' should be 'deallocate'
+  1476:35  S233 Keyword 'DEALLOCATE' should be 'deallocate'
+  1478:34  S233 Keyword 'DEALLOCATE' should be 'deallocate'
+  1479:34  S233 Keyword 'DEALLOCATE' should be 'deallocate'
+  1481:34  S233 Keyword 'DEALLOCATE' should be 'deallocate'
+  1482:34  S233 Keyword 'DEALLOCATE' should be 'deallocate'
+  1483:34  S233 Keyword 'DEALLOCATE' should be 'deallocate'
+  1484:34  S233 Keyword 'DEALLOCATE' should be 'deallocate'
+  1486:34  S233 Keyword 'DEALLOCATE' should be 'deallocate'
+  1487:34  S233 Keyword 'DEALLOCATE' should be 'deallocate'
+  1488:34  S233 Keyword 'DEALLOCATE' should be 'deallocate'
+  1490:32  S233 Keyword 'DEALLOCATE' should be 'deallocate'
+  1491:32  S233 Keyword 'DEALLOCATE' should be 'deallocate'
+  1493:33  S233 Keyword 'DEALLOCATE' should be 'deallocate'
+  1494:33  S233 Keyword 'DEALLOCATE' should be 'deallocate'
+  1495:33  S233 Keyword 'DEALLOCATE' should be 'deallocate'
+  1497:35  S233 Keyword 'DEALLOCATE' should be 'deallocate'
+  1499:5   S233 Keyword 'END' should be 'end'
+  1499:9   S233 Keyword 'SUBROUTINE' should be 'subroutine'
+
+original/module_mp_tempo_utils_v2.F90:
+   10:11 S101 trailing whitespace
+   22:25 S103 Missing space around `::`
+   25:9  MOD001 Use of 'double precision' is discouraged
+   34:25 C031 Magic number in array size, consider replacing 95 with named `parameter`
+   34:39 S103 Missing space around `::`
+   34:42 S263 Bad declaration of array
+   91:9  S251 useless `return` statement`
+   99:25 S103 Missing space around `::`
+  101:25 C031 Magic number in array size, consider replacing 15 with named `parameter`
+  101:39 S103 Missing space around `::`
+  101:42 S263 Bad declaration of array
+  103:9  MOD001 Use of 'double precision' is discouraged
+  103:25 S103 Missing space around `::`
+  104:13 S103 Missing space around `::`
+  105:16 S103 Missing space around `::`
+  120:19 MOD002 Use of 'd' exponentiation in '4.0D0' is discouraged
+  124:9  S251 useless `return` statement`
+  130:9  S233 Keyword 'IMPLICIT' should be 'implicit'
+  130:18 S233 Keyword 'NONE' should be 'none'
+  132:25 S103 Missing space around `::`
+  133:9  MOD001 Use of 'double precision' is discouraged
+  133:25 S103 Missing space around `::`
+  153:9  S231 Missing space in 'elseif'
+  155:9  S231 Missing space in 'endif'
+  161:9  S251 useless `return` statement`
+
+original/mp_tempo.F90:
+    9:7   C121 'use' statement missing 'only' clause
+   31:7   S901 cyclomatic complexity of 39, exceeds maximum 20
+   31:32  S902 Too many arguments in procedure `mp_tempo_init` (34 > 20)
+   41:1   S101 trailing whitespace
+   43:46  S104 Should be 0 space before the closing bracket
+   44:46  S104 Should be 0 space before the closing bracket
+   45:46  S104 Should be 0 space before the closing bracket
+   47:46  S104 Should be 0 space before the closing bracket
+   48:46  S104 Should be 0 space before the closing bracket
+   49:46  S104 Should be 0 space before the closing bracket
+   50:46  S104 Should be 0 space before the closing bracket
+   51:46  S104 Should be 0 space before the closing bracket
+   52:46  S104 Should be 0 space before the closing bracket
+   53:46  S104 Should be 0 space before the closing bracket
+   54:46  S104 Should be 0 space before the closing bracket
+   66:46  S104 Should be 0 space before the closing bracket
+   67:46  S104 Should be 0 space before the closing bracket
+   68:46  S104 Should be 0 space before the closing bracket
+   70:46  S104 Should be 0 space before the closing bracket
+   71:46  S104 Should be 0 space before the closing bracket
+   73:24  C072 character 'errmsg' has assumed size but does not have `intent(in)`
+   73:44  S104 Should be 0 space after the opening bracket
+   74:44  S104 Should be 0 space after the opening bracket
+   76:1   S101 trailing whitespace
+   81:1   S101 trailing whitespace
+   84:1   S101 trailing whitespace
+   94:13  S231 Missing space in 'endif'
+   98:1   S101 trailing whitespace
+  101:36  S241 String uses double quotes but single quotes preferred
+  115:133 S001 line length of 155, exceeds maximum 132
+  127:133 S001 line length of 192, exceeds maximum 132
+  139:46  S101 trailing whitespace
+  149:1   S101 trailing whitespace
+  164:16  S231 Missing space in 'elseif'
+  168:16  S231 Missing space in 'endif'
+  169:30  OB031 deprecated type-specific function 'ALOG'
+  175:16  S231 Missing space in 'enddo'
+  176:14  S231 Missing space in 'enddo'
+  187:133 S001 line length of 150, exceeds maximum 132
+  191:16  S231 Missing space in 'enddo'
+  194:14  S231 Missing space in 'endif'
+  195:12  S231 Missing space in 'endif'
+  203:16  S231 Missing space in 'elseif'
+  207:16  S231 Missing space in 'endif'
+  208:29  OB031 deprecated type-specific function 'ALOG'
+  213:16  S231 Missing space in 'enddo'
+  214:14  S231 Missing space in 'enddo'
+  218:133 S001 line length of 133, exceeds maximum 132
+  223:14  S231 Missing space in 'endif'
+  224:12  S231 Missing space in 'endif'
+  248:31  S902 Too many arguments in procedure `mp_tempo_run` (57 > 20)
+  263:46  S104 Should be 0 space before the closing bracket
+  264:46  S104 Should be 0 space before the closing bracket
+  265:46  S104 Should be 0 space before the closing bracket
+  267:46  S104 Should be 0 space before the closing bracket
+  268:46  S104 Should be 0 space before the closing bracket
+  269:46  S104 Should be 0 space before the closing bracket
+  282:46  S104 Should be 0 space before the closing bracket
+  283:46  S104 Should be 0 space before the closing bracket
+  294:44  S104 Should be 0 space after the opening bracket
+  296:68  S101 trailing whitespace
+  298:46  S104 Should be 0 space before the closing bracket
+  299:46  S104 Should be 0 space before the closing bracket
+  300:46  S104 Should be 0 space before the closing bracket
+  301:46  S104 Should be 0 space before the closing bracket
+  302:46  S104 Should be 0 space before the closing bracket
+  303:46  S104 Should be 0 space before the closing bracket
+  304:46  S104 Should be 0 space before the closing bracket
+  306:44  S104 Should be 0 space after the opening bracket
+  307:44  S104 Should be 0 space after the opening bracket
+  308:44  S104 Should be 0 space after the opening bracket
+  309:44  S104 Should be 0 space after the opening bracket
+  310:44  S104 Should be 0 space after the opening bracket
+  311:44  S104 Should be 0 space after the opening bracket
+  312:44  S104 Should be 0 space after the opening bracket
+  313:44  S104 Should be 0 space after the opening bracket
+  314:44  S104 Should be 0 space after the opening bracket
+  315:44  S104 Should be 0 space after the opening bracket
+  316:44  S104 Should be 0 space after the opening bracket
+  317:44  S104 Should be 0 space after the opening bracket
+  318:44  S104 Should be 0 space after the opening bracket
+  319:44  S104 Should be 0 space after the opening bracket
+  320:44  S104 Should be 0 space after the opening bracket
+  321:44  S104 Should be 0 space after the opening bracket
+  322:44  S104 Should be 0 space after the opening bracket
+  323:1   S101 trailing whitespace
+  325:24  C072 character 'errmsg' has assumed size but does not have `intent(in)`
+  325:44  S104 Should be 0 space after the opening bracket
+  326:44  S104 Should be 0 space after the opening bracket
+  343:1   S101 trailing whitespace
+  366:1   S101 trailing whitespace
+  378:1   S101 trailing whitespace
+  387:1   S101 trailing whitespace
+  402:1   S101 trailing whitespace
+  409:10  S231 Missing space in 'endif'
+  414:1   S101 trailing whitespace
+  419:10  S231 Missing space in 'endif'
+  428:10  S231 Missing space in 'endif'
+  429:1   S101 trailing whitespace
+  450:12  S231 Missing space in 'endif'
+  496:13  S231 Missing space in 'endif'
+  497:1   S101 trailing whitespace
+  508:1   S101 trailing whitespace
+  518:10  S231 Missing space in 'enddo'
+  525:10  S231 Missing space in 'endif'
+  528:1   S101 trailing whitespace
+  545:12  S231 Missing space in 'endif'
+  565:1   S101 trailing whitespace
+  572:1   S101 trailing whitespace
+  582:1   S101 trailing whitespace
+  584:24  C072 character 'errmsg' has assumed size but does not have `intent(in)`
+  584:44  S104 Should be 0 space after the opening bracket
+  585:44  S104 Should be 0 space after the opening bracket
+
+original/mp_tempo_condensation.F90:
+    9:7   C121 'use' statement missing 'only' clause
+   30:24  C072 character 'errmsg' has assumed size but does not have `intent(in)`
+   30:44  S104 Should be 0 space after the opening bracket
+   31:44  S104 Should be 0 space after the opening bracket
+   41:44  S902 Too many arguments in procedure `mp_tempo_condensation_run` (27 > 20)
+   46:46  S104 Should be 0 space before the closing bracket
+   47:46  S104 Should be 0 space before the closing bracket
+   48:46  S104 Should be 0 space before the closing bracket
+   49:46  S104 Should be 0 space before the closing bracket
+   50:46  S104 Should be 0 space before the closing bracket
+   51:46  S104 Should be 0 space before the closing bracket
+   55:46  S104 Should be 0 space before the closing bracket
+   59:53  S101 trailing whitespace
+   60:52  S101 trailing whitespace
+   69:39  S101 trailing whitespace
+   76:39  S101 trailing whitespace
+   77:61  S101 trailing whitespace
+   79:1   S101 trailing whitespace
+   81:24  C072 character 'errmsg' has assumed size but does not have `intent(in)`
+   81:44  S104 Should be 0 space after the opening bracket
+   82:44  S104 Should be 0 space after the opening bracket
+   85:1   S101 trailing whitespace
+   94:10  S231 Missing space in 'endif'
+  102:133 S001 line length of 158, exceeds maximum 132
+  105:133 S001 line length of 136, exceeds maximum 132
+  106:16  S231 Missing space in 'enddo'
+  107:13  S231 Missing space in 'enddo'
+  108:10  S231 Missing space in 'enddo'
+  110:27  S101 trailing whitespace
+  124:1   S101 trailing whitespace
+  132:56  S101 trailing whitespace
+  134:1   S101 trailing whitespace
+  142:22  S231 Missing space in 'enddo'
+  144:1   S101 trailing whitespace
+  147:1   S101 trailing whitespace
+  150:25  S231 Missing space in 'endif'
+  153:22  S231 Missing space in 'endif'
+  154:19  S231 Missing space in 'endif'
+  155:1   S101 trailing whitespace
+  159:16  S231 Missing space in 'enddo'
+  163:13  S231 Missing space in 'enddo'
+  164:10  S231 Missing space in 'enddo'
+  172:16  S231 Missing space in 'enddo'
+  173:13  S231 Missing space in 'enddo'
+  174:10  S231 Missing space in 'enddo'
+  175:1   S101 trailing whitespace
+  183:24  C072 character 'errmsg' has assumed size but does not have `intent(in)`
+  183:44  S104 Should be 0 space after the opening bracket
+  184:44  S104 Should be 0 space after the opening bracket
+
+original/mp_tempo_post.F90:
+   28:21 C072 character 'errmsg' has assumed size but does not have `intent(in)`
+   28:32 S104 Should be 0 space after the opening bracket
+   29:32 S104 Should be 0 space after the opening bracket
+   62:57 S263 Bad declaration of array
+   63:57 S263 Bad declaration of array
+   64:57 S263 Bad declaration of array
+   70:21 C072 character 'errmsg' has assumed size but does not have `intent(in)`
+   70:32 S104 Should be 0 space after the opening bracket
+   71:32 S104 Should be 0 space after the opening bracket
+   74:52 S263 Bad declaration of array
+  102:32 S104 Should be 0 space after the opening bracket
+  102:48 S104 Should be 0 space after the opening bracket
+  102:71 S104 Should be 0 space before the closing bracket
+  102:73 S104 Should be 0 space before the closing bracket
+  106:21 PORT001 Non-portable unit '0' in 'write' statement
+  106:41 S241 String uses double quotes but single quotes preferred
+  117:15 PORT001 Non-portable unit '0' in 'write' statement
+  117:37 S241 String uses double quotes but single quotes preferred
+  117:85 S241 String uses double quotes but single quotes preferred
+  118:37 S241 String uses double quotes but single quotes preferred
+  132:21 C072 character 'errmsg' has assumed size but does not have `intent(in)`
+  132:41 S104 Should be 0 space after the opening bracket
+  133:41 S104 Should be 0 space after the opening bracket
+  134:1  S101 trailing whitespace
+
+original/tempo_v3/machine.F90:
+  13:20 S101 trailing whitespace
+  20:19 S002 missing newline at end of file
+
+original/tempo_v3/module_mp_tempo_aerosols.F90:
+   18:43 S263 Bad declaration of array
+   19:46 S263 Bad declaration of array
+   23:1  S101 trailing whitespace
+   28:5  S231 Missing space in 'enddo'
+   32:5  S231 Missing space in 'elseif'
+   36:5  S231 Missing space in 'endif'
+   41:5  S231 Missing space in 'enddo'
+   49:43 S263 Bad declaration of array
+   50:46 S263 Bad declaration of array
+   51:44 S263 Bad declaration of array
+   54:1  S101 trailing whitespace
+   59:5  S231 Missing space in 'enddo'
+   63:5  S231 Missing space in 'elseif'
+   67:5  S231 Missing space in 'endif'
+   72:5  S231 Missing space in 'enddo'
+   98:5  S231 Missing space in 'elseif'
+  102:5  S231 Missing space in 'elseif'
+  105:5  S231 Missing space in 'endif'
+
+original/tempo_v3/module_mp_tempo_cfgs.F90:
+  12:1   S101 trailing whitespace
+  25:133 S001 line length of 261, exceeds maximum 132
+
+original/tempo_v3/module_mp_tempo_diags.F90:
+    5:1  S101 trailing whitespace
+    8:1  S101 trailing whitespace
+   11:11 S101 trailing whitespace
+   20:43 S263 Bad declaration of array
+   20:49 S263 Bad declaration of array
+   20:53 S263 Bad declaration of array
+   21:43 S263 Bad declaration of array
+   21:50 S263 Bad declaration of array
+   22:42 S263 Bad declaration of array
+   22:48 S263 Bad declaration of array
+   22:54 S263 Bad declaration of array
+   23:44 S263 Bad declaration of array
+   23:51 S263 Bad declaration of array
+   23:58 S263 Bad declaration of array
+   24:25 C031 Magic number in array size, consider replacing 15 with named `parameter`
+   24:43 S263 Bad declaration of array
+   45:7  S231 Missing space in 'endif'
+   49:7  S231 Missing space in 'endif'
+   54:7  S231 Missing space in 'endif'
+   54:12 S101 trailing whitespace
+   55:5  S231 Missing space in 'enddo'
+   55:10 S101 trailing whitespace
+   63:7  S101 trailing whitespace
+   70:42 S263 Bad declaration of array
+   70:48 S263 Bad declaration of array
+   70:54 S263 Bad declaration of array
+   71:43 S263 Bad declaration of array
+   71:49 S263 Bad declaration of array
+   71:53 S263 Bad declaration of array
+   71:57 S263 Bad declaration of array
+   71:61 S263 Bad declaration of array
+   71:65 S263 Bad declaration of array
+   72:43 S263 Bad declaration of array
+   72:50 S263 Bad declaration of array
+   72:56 S263 Bad declaration of array
+   72:62 S263 Bad declaration of array
+   72:68 S263 Bad declaration of array
+   73:42 S263 Bad declaration of array
+   74:44 S263 Bad declaration of array
+   86:5  S231 Missing space in 'endif'
+   90:1  S101 trailing whitespace
+   95:7  S231 Missing space in 'endif'
+  104:11 S231 Missing space in 'endif'
+  105:9  S231 Missing space in 'endif'
+  105:14 S101 trailing whitespace
+  106:7  S231 Missing space in 'endif'
+  116:11 S231 Missing space in 'endif'
+  117:9  S231 Missing space in 'endif'
+  117:14 S101 trailing whitespace
+  118:7  S231 Missing space in 'endif'
+  120:5  S231 Missing space in 'enddo'
+  128:43 S263 Bad declaration of array
+  129:42 S263 Bad declaration of array
+  129:48 S263 Bad declaration of array
+  129:54 S263 Bad declaration of array
+  139:7  S231 Missing space in 'endif'
+  140:5  S231 Missing space in 'enddo'
+  143:1  S101 trailing whitespace
+  157:27 MOD002 Use of 'd' exponentiation in '0.02164740d0' is discouraged
+  170:1  S101 trailing whitespace
+  193:61 S104 Should be 0 space before the closing bracket
+  199:83 S101 trailing whitespace
+  200:53 S101 trailing whitespace
+  211:39 S101 trailing whitespace
+  217:42 S263 Bad declaration of array
+  218:42 S263 Bad declaration of array
+  225:5  S231 Missing space in 'enddo'
+  230:5  S231 Missing space in 'enddo'
+  249:5  S231 Missing space in 'enddo'
+  262:35 S101 trailing whitespace
+  267:42 S263 Bad declaration of array
+  268:42 S263 Bad declaration of array
+  275:5  S231 Missing space in 'enddo'
+  280:5  S231 Missing space in 'enddo'
+  303:5  S231 Missing space in 'enddo'
+  328:1  S101 trailing whitespace
+  348:9  S231 Missing space in 'endif'
+  349:7  S231 Missing space in 'endif'
+  355:42 S101 trailing whitespace
+  392:9  S101 trailing whitespace
+  394:5  S231 Missing space in 'endif'
+  400:7  S101 trailing whitespace
+  404:43 S263 Bad declaration of array
+  404:48 S263 Bad declaration of array
+  404:52 S263 Bad declaration of array
+  405:43 S263 Bad declaration of array
+  406:42 S263 Bad declaration of array
+  407:44 S263 Bad declaration of array
+  427:9  S231 Missing space in 'enddo'
+  430:9  S231 Missing space in 'elseif'
+  434:9  S231 Missing space in 'endif'
+  436:7  S231 Missing space in 'endif'
+  437:5  S231 Missing space in 'enddo'
+  454:7  S231 Missing space in 'endif'
+  454:12 S101 trailing whitespace
+  455:5  S231 Missing space in 'endif'
+  455:10 S101 trailing whitespace
+
+original/tempo_v3/module_mp_tempo_driver.F90:
+   15:1   S101 trailing whitespace
+   19:46  S263 Bad declaration of array
+   20:46  S263 Bad declaration of array
+   21:46  S263 Bad declaration of array
+   22:46  S263 Bad declaration of array
+   23:46  S263 Bad declaration of array
+   24:46  S263 Bad declaration of array
+   25:46  S263 Bad declaration of array
+   26:46  S263 Bad declaration of array
+   27:48  S263 Bad declaration of array
+   28:48  S263 Bad declaration of array
+   29:48  S263 Bad declaration of array
+   30:48  S263 Bad declaration of array
+   31:48  S263 Bad declaration of array
+   32:48  S263 Bad declaration of array
+   33:48  S263 Bad declaration of array
+   42:3   S901 cyclomatic complexity of 30, exceeds maximum 20
+   89:7   S231 Missing space in 'endif'
+   89:12  S101 trailing whitespace
+   92:62  S101 trailing whitespace
+   95:7   S231 Missing space in 'endif'
+   95:12  S101 trailing whitespace
+   98:35  S101 trailing whitespace
+  100:1   S101 trailing whitespace
+  102:40  S101 trailing whitespace
+  110:7   S231 Missing space in 'endif'
+  110:12  S101 trailing whitespace
+  115:7   S231 Missing space in 'endif'
+  115:12  S101 trailing whitespace
+  138:7   S231 Missing space in 'endif'
+  138:12  S101 trailing whitespace
+  146:7   S231 Missing space in 'endif'
+  146:12  S101 trailing whitespace
+  154:7   S231 Missing space in 'endif'
+  154:12  S101 trailing whitespace
+  163:9   S231 Missing space in 'endif'
+  163:14  S101 trailing whitespace
+  164:7   S231 Missing space in 'endif'
+  173:9   S231 Missing space in 'endif'
+  174:7   S231 Missing space in 'endif'
+  180:7   S231 Missing space in 'endif'
+  180:12  S101 trailing whitespace
+  181:5   S231 Missing space in 'endif'
+  187:3   S901 cyclomatic complexity of 82, exceeds maximum 20
+  187:24  S902 Too many arguments in procedure `tempo_run` (52 > 20)
+  207:80  S263 Bad declaration of array
+  208:80  S263 Bad declaration of array
+  210:67  S263 Bad declaration of array
+  211:67  S263 Bad declaration of array
+  212:67  S263 Bad declaration of array
+  213:77  S263 Bad declaration of array
+  215:70  S263 Bad declaration of array
+  216:70  S263 Bad declaration of array
+  217:70  S263 Bad declaration of array
+  218:70  S263 Bad declaration of array
+  219:70  S263 Bad declaration of array
+  220:70  S263 Bad declaration of array
+  221:70  S263 Bad declaration of array
+  222:70  S263 Bad declaration of array
+  224:80  S263 Bad declaration of array
+  224:133 S001 line length of 149, exceeds maximum 132
+  225:80  S263 Bad declaration of array
+  225:133 S001 line length of 162, exceeds maximum 132
+  226:80  S263 Bad declaration of array
+  226:133 S001 line length of 160, exceeds maximum 132
+  227:80  S263 Bad declaration of array
+  227:133 S001 line length of 151, exceeds maximum 132
+  228:80  S263 Bad declaration of array
+  228:133 S001 line length of 142, exceeds maximum 132
+  229:67  S263 Bad declaration of array
+  230:1   S101 trailing whitespace
+  232:80  S263 Bad declaration of array
+  233:80  S263 Bad declaration of array
+  234:77  S263 Bad declaration of array
+  235:77  S263 Bad declaration of array
+  236:77  S263 Bad declaration of array
+  237:77  S263 Bad declaration of array
+  238:77  S263 Bad declaration of array
+  239:77  S263 Bad declaration of array
+  240:77  S263 Bad declaration of array
+  241:77  S263 Bad declaration of array
+  243:1   S101 trailing whitespace
+  244:37  S263 Bad declaration of array
+  245:37  S263 Bad declaration of array
+  246:37  S263 Bad declaration of array
+  247:37  S263 Bad declaration of array
+  248:37  S263 Bad declaration of array
+  249:37  S263 Bad declaration of array
+  250:37  S263 Bad declaration of array
+  251:37  S263 Bad declaration of array
+  252:37  S263 Bad declaration of array
+  253:37  S263 Bad declaration of array
+  254:37  S263 Bad declaration of array
+  255:37  S263 Bad declaration of array
+  257:44  S263 Bad declaration of array
+  258:44  S263 Bad declaration of array
+  259:44  S263 Bad declaration of array
+  260:44  S263 Bad declaration of array
+  261:44  S263 Bad declaration of array
+  264:44  S263 Bad declaration of array
+  265:44  S263 Bad declaration of array
+  266:44  S263 Bad declaration of array
+  267:44  S263 Bad declaration of array
+  268:44  S263 Bad declaration of array
+  269:44  S263 Bad declaration of array
+  270:44  S263 Bad declaration of array
+  271:44  S263 Bad declaration of array
+  272:44  S263 Bad declaration of array
+  273:44  S263 Bad declaration of array
+  296:66  S101 trailing whitespace
+  299:72  S101 trailing whitespace
+  309:7   S231 Missing space in 'endif'
+  310:5   S231 Missing space in 'endif'
+  317:7   S231 Missing space in 'endif'
+  318:5   S231 Missing space in 'endif'
+  325:7   S231 Missing space in 'endif'
+  326:5   S231 Missing space in 'endif'
+  333:7   S231 Missing space in 'endif'
+  334:5   S231 Missing space in 'endif'
+  341:7   S231 Missing space in 'endif'
+  342:5   S231 Missing space in 'endif'
+  349:7   S231 Missing space in 'endif'
+  350:5   S231 Missing space in 'endif'
+  357:7   S231 Missing space in 'endif'
+  358:5   S231 Missing space in 'endif'
+  368:7   S231 Missing space in 'endif'
+  369:5   S231 Missing space in 'endif'
+  386:5   S231 Missing space in 'endif'
+  391:5   S231 Missing space in 'elseif'
+  395:5   S231 Missing space in 'endif'
+  395:10  S101 trailing whitespace
+  405:15  S101 trailing whitespace
+  407:11  S231 Missing space in 'endif'
+  407:16  S101 trailing whitespace
+  429:11  S231 Missing space in 'endif'
+  429:16  S101 trailing whitespace
+  435:11  S231 Missing space in 'endif'
+  435:16  S101 trailing whitespace
+  436:9   S231 Missing space in 'enddo'
+  450:1   S101 trailing whitespace
+  462:9   S231 Missing space in 'endif'
+  462:14  S101 trailing whitespace
+  465:9   S231 Missing space in 'endif'
+  465:14  S101 trailing whitespace
+  468:9   S231 Missing space in 'endif'
+  468:14  S101 trailing whitespace
+  471:9   S231 Missing space in 'endif'
+  471:14  S101 trailing whitespace
+  474:9   S231 Missing space in 'endif'
+  474:14  S101 trailing whitespace
+  477:9   S231 Missing space in 'endif'
+  477:14  S101 trailing whitespace
+  480:9   S231 Missing space in 'endif'
+  481:133 S001 line length of 168, exceeds maximum 132
+  484:9   S231 Missing space in 'endif'
+  494:11  S231 Missing space in 'endif'
+  494:16  S101 trailing whitespace
+  503:1   S101 trailing whitespace
+  507:15  S101 trailing whitespace
+  509:11  S231 Missing space in 'endif'
+  509:16  S101 trailing whitespace
+  510:9   S231 Missing space in 'enddo'
+  511:7   S231 Missing space in 'enddo'
+  512:5   S231 Missing space in 'enddo'
+  520:70  S263 Bad declaration of array
+  520:74  S101 trailing whitespace
+  521:58  S263 Bad declaration of array
+  527:7   S231 Missing space in 'enddo'
+  528:5   S231 Missing space in 'enddo'
+  540:1   S101 trailing whitespace
+  546:22  C181 iostat argument 'istat' is not checked in this scope.
+  547:1   E001 Syntax error
+  570:1   S101 trailing whitespace
+  605:1   S101 trailing whitespace
+  635:1   S101 trailing whitespace
+  671:133 S001 line length of 143, exceeds maximum 132
+  675:88  S101 trailing whitespace
+  691:133 S001 line length of 144, exceeds maximum 132
+  695:88  S101 trailing whitespace
+  705:45  S263 Bad declaration of array
+
+original/tempo_v3/module_mp_tempo_main.F90:
+    22:1   S101 trailing whitespace
+    28:1   S101 trailing whitespace
+    37:44  S263 Bad declaration of array
+    38:44  S263 Bad declaration of array
+    39:44  S263 Bad declaration of array
+    40:44  S263 Bad declaration of array
+    41:44  S263 Bad declaration of array
+    42:44  S263 Bad declaration of array
+    43:44  S263 Bad declaration of array
+    44:44  S263 Bad declaration of array
+    49:7   C101 pointer component 'prr_wau' does not have a default initialiser
+    49:16  C101 pointer component 'pnr_wau' does not have a default initialiser
+    49:25  C101 pointer component 'pnc_wau' does not have a default initialiser
+    49:34  C101 pointer component 'prr_rcw' does not have a default initialiser
+    49:43  C101 pointer component 'pnc_rcw' does not have a default initialiser
+    49:52  C101 pointer component 'pnr_rcr' does not have a default initialiser
+    50:7   C101 pointer component 'prs_scw' does not have a default initialiser
+    50:16  C101 pointer component 'pnc_scw' does not have a default initialiser
+    50:25  C101 pointer component 'png_scw' does not have a default initialiser
+    50:34  C101 pointer component 'pbg_scw' does not have a default initialiser
+    50:43  C101 pointer component 'prg_gcw' does not have a default initialiser
+    50:52  C101 pointer component 'pnc_gcw' does not have a default initialiser
+    50:61  C101 pointer component 'pbg_gcw' does not have a default initialiser
+    51:7   C101 pointer component 'pri_ihm' does not have a default initialiser
+    51:16  C101 pointer component 'pni_ihm' does not have a default initialiser
+    51:25  C101 pointer component 'prs_ihm' does not have a default initialiser
+    51:34  C101 pointer component 'prg_ihm' does not have a default initialiser
+    51:43  C101 pointer component 'prg_scw' does not have a default initialiser
+    52:7   C101 pointer component 'prr_rcs' does not have a default initialiser
+    52:16  C101 pointer component 'pnr_rcs' does not have a default initialiser
+    52:25  C101 pointer component 'prg_rcs' does not have a default initialiser
+    52:34  C101 pointer component 'png_rcs' does not have a default initialiser
+    52:43  C101 pointer component 'prs_rcs' does not have a default initialiser
+    52:52  C101 pointer component 'pbg_rcs' does not have a default initialiser
+    53:7   C101 pointer component 'prr_rcg' does not have a default initialiser
+    53:16  C101 pointer component 'pnr_rcg' does not have a default initialiser
+    53:25  C101 pointer component 'prg_rcg' does not have a default initialiser
+    53:34  C101 pointer component 'png_rcg' does not have a default initialiser
+    53:43  C101 pointer component 'pbg_rcg' does not have a default initialiser
+    54:7   C101 pointer component 'pri_inu' does not have a default initialiser
+    54:16  C101 pointer component 'pni_inu' does not have a default initialiser
+    54:25  C101 pointer component 'pri_iha' does not have a default initialiser
+    54:34  C101 pointer component 'pni_iha' does not have a default initialiser
+    55:7   C101 pointer component 'pri_wfz' does not have a default initialiser
+    55:16  C101 pointer component 'pni_wfz' does not have a default initialiser
+    56:7   C101 pointer component 'prg_rfz' does not have a default initialiser
+    56:16  C101 pointer component 'png_rfz' does not have a default initialiser
+    56:25  C101 pointer component 'pnr_rfz' does not have a default initialiser
+    56:34  C101 pointer component 'pri_rfz' does not have a default initialiser
+    56:43  C101 pointer component 'pni_rfz' does not have a default initialiser
+    56:52  C101 pointer component 'pbg_rfz' does not have a default initialiser
+    57:7   C101 pointer component 'prs_sde' does not have a default initialiser
+    57:16  C101 pointer component 'pri_ide' does not have a default initialiser
+    57:25  C101 pointer component 'pni_ide' does not have a default initialiser
+    57:34  C101 pointer component 'prs_ide' does not have a default initialiser
+    57:43  C101 pointer component 'prg_gde' does not have a default initialiser
+    57:52  C101 pointer component 'png_gde' does not have a default initialiser
+    58:7   C101 pointer component 'pni_iau' does not have a default initialiser
+    58:16  C101 pointer component 'prs_iau' does not have a default initialiser
+    59:7   C101 pointer component 'prr_sml' does not have a default initialiser
+    59:16  C101 pointer component 'prr_gml' does not have a default initialiser
+    59:25  C101 pointer component 'pbg_sml' does not have a default initialiser
+    59:34  C101 pointer component 'pbg_gml' does not have a default initialiser
+    59:43  C101 pointer component 'pnr_sml' does not have a default initialiser
+    59:52  C101 pointer component 'pnr_gml' does not have a default initialiser
+    60:7   C101 pointer component 'prr_rci' does not have a default initialiser
+    60:16  C101 pointer component 'pnr_rci' does not have a default initialiser
+    60:25  C101 pointer component 'pri_rci' does not have a default initialiser
+    60:34  C101 pointer component 'pni_rci' does not have a default initialiser
+    60:43  C101 pointer component 'prg_rci' does not have a default initialiser
+    60:52  C101 pointer component 'png_rci' does not have a default initialiser
+    60:61  C101 pointer component 'pbg_rci' does not have a default initialiser
+    61:7   C101 pointer component 'pni_sci' does not have a default initialiser
+    61:16  C101 pointer component 'prs_sci' does not have a default initialiser
+    62:7   C101 pointer component 'prw_vcd' does not have a default initialiser
+    62:16  C101 pointer component 'pnc_wcd' does not have a default initialiser
+    62:25  C101 pointer component 'prv_rev' does not have a default initialiser
+    62:34  C101 pointer component 'pnr_rev' does not have a default initialiser
+    63:7   C101 pointer component 'pna_rca' does not have a default initialiser
+    63:16  C101 pointer component 'pna_sca' does not have a default initialiser
+    63:25  C101 pointer component 'pna_gca' does not have a default initialiser
+    63:34  C101 pointer component 'pnd_rcd' does not have a default initialiser
+    63:43  C101 pointer component 'pnd_scd' does not have a default initialiser
+    63:52  C101 pointer component 'pnd_gcd' does not have a default initialiser
+    73:3   S901 cyclomatic complexity of 115, exceeds maximum 20
+    73:25  S902 Too many arguments in procedure `tempo_main` (36 > 20)
+    89:52  S263 Bad declaration of array
+    90:49  S263 Bad declaration of array
+    91:52  S263 Bad declaration of array
+    92:52  S263 Bad declaration of array
+    93:52  S263 Bad declaration of array
+    94:52  S263 Bad declaration of array
+    95:52  S263 Bad declaration of array
+    96:52  S263 Bad declaration of array
+    97:52  S263 Bad declaration of array
+    98:52  S263 Bad declaration of array
+    99:56  S263 Bad declaration of array
+   100:56  S263 Bad declaration of array
+   101:56  S263 Bad declaration of array
+   102:56  S263 Bad declaration of array
+   103:56  S263 Bad declaration of array
+   104:49  S263 Bad declaration of array
+   105:49  S263 Bad declaration of array
+   109:56  S263 Bad declaration of array
+   110:56  S263 Bad declaration of array
+   111:53  S263 Bad declaration of array
+   112:53  S263 Bad declaration of array
+   113:53  S263 Bad declaration of array
+   114:53  S263 Bad declaration of array
+   115:53  S263 Bad declaration of array
+   116:53  S263 Bad declaration of array
+   117:53  S263 Bad declaration of array
+   118:53  S263 Bad declaration of array
+   119:1   S101 trailing whitespace
+   120:37  S263 Bad declaration of array
+   120:43  S263 Bad declaration of array
+   120:50  S263 Bad declaration of array
+   120:57  S263 Bad declaration of array
+   120:64  S263 Bad declaration of array
+   120:71  S263 Bad declaration of array
+   121:7   S263 Bad declaration of array
+   121:14  S263 Bad declaration of array
+   121:21  S263 Bad declaration of array
+   121:28  S263 Bad declaration of array
+   121:35  S263 Bad declaration of array
+   121:42  S263 Bad declaration of array
+   121:49  S263 Bad declaration of array
+   121:58  S263 Bad declaration of array
+   123:36  S263 Bad declaration of array
+   123:42  S263 Bad declaration of array
+   123:48  S263 Bad declaration of array
+   123:54  S263 Bad declaration of array
+   123:60  S263 Bad declaration of array
+   124:36  S263 Bad declaration of array
+   127:37  S263 Bad declaration of array
+   127:43  S263 Bad declaration of array
+   127:49  S263 Bad declaration of array
+   128:37  S263 Bad declaration of array
+   128:42  S263 Bad declaration of array
+   128:48  S263 Bad declaration of array
+   129:37  S263 Bad declaration of array
+   129:42  S263 Bad declaration of array
+   129:48  S263 Bad declaration of array
+   130:37  S263 Bad declaration of array
+   130:43  S263 Bad declaration of array
+   130:49  S263 Bad declaration of array
+   130:56  S263 Bad declaration of array
+   131:37  S263 Bad declaration of array
+   131:44  S263 Bad declaration of array
+   131:51  S263 Bad declaration of array
+   131:57  S263 Bad declaration of array
+   131:64  S263 Bad declaration of array
+   131:70  S263 Bad declaration of array
+   131:75  S263 Bad declaration of array
+   132:1   S101 trailing whitespace
+   133:37  S263 Bad declaration of array
+   133:41  S263 Bad declaration of array
+   133:45  S263 Bad declaration of array
+   133:49  S263 Bad declaration of array
+   133:53  S263 Bad declaration of array
+   133:57  S263 Bad declaration of array
+   134:37  S263 Bad declaration of array
+   134:41  S263 Bad declaration of array
+   134:45  S263 Bad declaration of array
+   134:49  S263 Bad declaration of array
+   134:53  S263 Bad declaration of array
+   134:59  S263 Bad declaration of array
+   136:37  S263 Bad declaration of array
+   136:44  S263 Bad declaration of array
+   136:51  S263 Bad declaration of array
+   136:58  S263 Bad declaration of array
+   137:37  S263 Bad declaration of array
+   137:44  S263 Bad declaration of array
+   137:51  S263 Bad declaration of array
+   138:37  S263 Bad declaration of array
+   138:43  S263 Bad declaration of array
+   138:49  S263 Bad declaration of array
+   138:55  S263 Bad declaration of array
+   138:61  S263 Bad declaration of array
+   138:67  S263 Bad declaration of array
+   138:73  S263 Bad declaration of array
+   138:79  S263 Bad declaration of array
+   138:85  S263 Bad declaration of array
+   138:89  S263 Bad declaration of array
+   139:1   S101 trailing whitespace
+   140:37  S263 Bad declaration of array
+   140:42  S263 Bad declaration of array
+   141:44  S263 Bad declaration of array
+   141:50  S263 Bad declaration of array
+   141:56  S263 Bad declaration of array
+   141:62  S263 Bad declaration of array
+   143:39  S263 Bad declaration of array
+   143:45  S263 Bad declaration of array
+   143:51  S263 Bad declaration of array
+   143:57  S263 Bad declaration of array
+   143:63  S263 Bad declaration of array
+   143:69  S263 Bad declaration of array
+   143:75  S263 Bad declaration of array
+   143:81  S263 Bad declaration of array
+   143:87  S263 Bad declaration of array
+   144:37  S263 Bad declaration of array
+   148:42  C031 Magic number in array size, consider replacing 74 with named `parameter`
+   148:49  S263 Bad declaration of array
+   149:1   S101 trailing whitespace
+   270:1   S101 trailing whitespace
+   298:5   S231 Missing space in 'enddo'
+   311:5   S231 Missing space in 'enddo'
+   319:1   S101 trailing whitespace
+   326:5   S231 Missing space in 'enddo'
+   331:7   S231 Missing space in 'endif'
+   334:5   S231 Missing space in 'endif'
+   335:1   S101 trailing whitespace
+   339:7   S231 Missing space in 'endif'
+   341:50  S101 trailing whitespace
+   342:5   S231 Missing space in 'endif'
+   348:1   S101 trailing whitespace
+   350:1   S101 trailing whitespace
+   360:7   S231 Missing space in 'endif'
+   360:12  S101 trailing whitespace
+   361:5   S231 Missing space in 'enddo'
+   377:9   S231 Missing space in 'endif'
+   378:7   S231 Missing space in 'endif'
+   380:5   S231 Missing space in 'endif'
+   391:9   S231 Missing space in 'endif'
+   391:14  S101 trailing whitespace
+   392:7   S231 Missing space in 'endif'
+   393:5   S231 Missing space in 'endif'
+   393:10  S101 trailing whitespace
+   410:5   S231 Missing space in 'enddo'
+   423:5   S231 Missing space in 'endif'
+   423:10  S101 trailing whitespace
+   427:5   S231 Missing space in 'endif'
+   427:10  S101 trailing whitespace
+   431:5   S231 Missing space in 'endif'
+   431:10  S101 trailing whitespace
+   436:5   S231 Missing space in 'endif'
+   440:5   S231 Missing space in 'endif'
+   440:10  S101 trailing whitespace
+   444:5   S231 Missing space in 'endif'
+   449:7   S231 Missing space in 'endif'
+   450:5   S231 Missing space in 'endif'
+   450:10  S101 trailing whitespace
+   468:5   S231 Missing space in 'enddo'
+   468:10  S101 trailing whitespace
+   469:1   S101 trailing whitespace
+   479:5   S231 Missing space in 'endif'
+   479:10  S101 trailing whitespace
+   510:7   S231 Missing space in 'endif'
+   510:12  S101 trailing whitespace
+   511:5   S231 Missing space in 'enddo'
+   519:5   S231 Missing space in 'endif'
+   519:10  S101 trailing whitespace
+   540:7   S231 Missing space in 'enddo'
+   540:12  S101 trailing whitespace
+   546:7   S231 Missing space in 'endif'
+   546:12  S101 trailing whitespace
+   555:7   S231 Missing space in 'enddo'
+   555:12  S101 trailing whitespace
+   556:1   S101 trailing whitespace
+   560:5   S231 Missing space in 'endif'
+   560:10  S101 trailing whitespace
+   573:7   S231 Missing space in 'enddo'
+   583:7   S231 Missing space in 'enddo'
+   583:12  S101 trailing whitespace
+   584:1   S101 trailing whitespace
+   588:5   S231 Missing space in 'endif'
+   588:10  S101 trailing whitespace
+   591:1   S101 trailing whitespace
+   611:103 S101 trailing whitespace
+   614:9   S231 Missing space in 'enddo'
+   614:14  S101 trailing whitespace
+   628:9   S231 Missing space in 'enddo'
+   629:7   S231 Missing space in 'endif'
+   629:12  S101 trailing whitespace
+   630:5   S231 Missing space in 'endif'
+   641:42  S101 trailing whitespace
+   659:11  S231 Missing space in 'endif'
+   659:16  S101 trailing whitespace
+   666:9   S231 Missing space in 'enddo'
+   666:14  S101 trailing whitespace
+   683:18  S101 trailing whitespace
+   690:9   S231 Missing space in 'enddo'
+   691:7   S231 Missing space in 'endif'
+   691:12  S101 trailing whitespace
+   692:5   S231 Missing space in 'endif'
+   703:7   S231 Missing space in 'enddo'
+   704:5   S231 Missing space in 'endif'
+   704:10  S101 trailing whitespace
+   716:5   S231 Missing space in 'endif'
+   716:10  S101 trailing whitespace
+   727:5   S231 Missing space in 'endif'
+   727:10  S101 trailing whitespace
+   735:5   S231 Missing space in 'endif'
+   735:10  S101 trailing whitespace
+   744:7   S231 Missing space in 'endif'
+   744:12  S101 trailing whitespace
+   747:7   S231 Missing space in 'endif'
+   747:12  S101 trailing whitespace
+   748:5   S231 Missing space in 'enddo'
+   749:1   S101 trailing whitespace
+   755:1   S101 trailing whitespace
+   757:1   S101 trailing whitespace
+   776:7   S231 Missing space in 'endif'
+   776:12  S101 trailing whitespace
+   777:5   S231 Missing space in 'enddo'
+   778:1   S101 trailing whitespace
+   798:5   S231 Missing space in 'endif'
+   798:10  S101 trailing whitespace
+   804:5   S231 Missing space in 'endif'
+   804:10  S101 trailing whitespace
+   808:5   S231 Missing space in 'endif'
+   808:10  S101 trailing whitespace
+   815:5   S231 Missing space in 'endif'
+   824:5   S231 Missing space in 'endif'
+   824:10  S101 trailing whitespace
+   832:75  S101 trailing whitespace
+   834:71  S101 trailing whitespace
+   837:73  S101 trailing whitespace
+   844:37  S101 trailing whitespace
+   847:11  S231 Missing space in 'endif'
+   847:16  S101 trailing whitespace
+   848:9   S231 Missing space in 'enddo'
+   848:14  S101 trailing whitespace
+   852:1   S101 trailing whitespace
+   853:92  S101 trailing whitespace
+   860:7   S231 Missing space in 'endif'
+   863:5   S231 Missing space in 'endif'
+   872:43  S263 Bad declaration of array
+   873:46  S263 Bad declaration of array
+   873:52  S263 Bad declaration of array
+   873:58  S263 Bad declaration of array
+   873:67  S263 Bad declaration of array
+   874:56  S263 Bad declaration of array
+   874:64  S263 Bad declaration of array
+   881:7   S231 Missing space in 'endif'
+   881:12  S101 trailing whitespace
+   884:7   S231 Missing space in 'endif'
+   887:5   S231 Missing space in 'enddo'
+   887:10  S101 trailing whitespace
+   898:43  S263 Bad declaration of array
+   899:46  S263 Bad declaration of array
+   899:52  S263 Bad declaration of array
+   899:59  S263 Bad declaration of array
+   899:66  S263 Bad declaration of array
+   899:70  S263 Bad declaration of array
+   900:44  S263 Bad declaration of array
+   901:44  S263 Bad declaration of array
+   902:56  S263 Bad declaration of array
+   902:62  S263 Bad declaration of array
+   903:45  S263 Bad declaration of array
+   920:1   S101 trailing whitespace
+   925:11  S231 Missing space in 'endif'
+   925:16  S101 trailing whitespace
+   929:11  S231 Missing space in 'endif'
+   929:16  S101 trailing whitespace
+   930:1   S101 trailing whitespace
+   938:11  S231 Missing space in 'elseif'
+   941:11  S231 Missing space in 'endif'
+   953:11  S231 Missing space in 'endif'
+   954:9   S231 Missing space in 'endif'
+   970:9   S231 Missing space in 'endif'
+   970:14  S101 trailing whitespace
+   971:7   S231 Missing space in 'endif'
+   972:5   S231 Missing space in 'enddo'
+   983:43  S263 Bad declaration of array
+   984:46  S263 Bad declaration of array
+   984:52  S263 Bad declaration of array
+   984:58  S263 Bad declaration of array
+   984:65  S263 Bad declaration of array
+   984:72  S263 Bad declaration of array
+   984:76  S263 Bad declaration of array
+   985:44  S263 Bad declaration of array
+   986:44  S263 Bad declaration of array
+   987:45  S263 Bad declaration of array
+  1010:9   S231 Missing space in 'endif'
+  1011:1   S101 trailing whitespace
+  1020:9   S231 Missing space in 'elseif'
+  1025:9   S231 Missing space in 'endif'
+  1040:7   S231 Missing space in 'endif'
+  1041:5   S231 Missing space in 'enddo'
+  1052:43  S263 Bad declaration of array
+  1053:46  S263 Bad declaration of array
+  1053:52  S263 Bad declaration of array
+  1053:58  S263 Bad declaration of array
+  1053:65  S263 Bad declaration of array
+  1053:72  S263 Bad declaration of array
+  1053:76  S263 Bad declaration of array
+  1054:44  S263 Bad declaration of array
+  1055:45  S263 Bad declaration of array
+  1061:17  S101 trailing whitespace
+  1071:1   S101 trailing whitespace
+  1077:9   S231 Missing space in 'endif'
+  1086:9   S231 Missing space in 'elseif'
+  1090:9   S231 Missing space in 'endif'
+  1091:1   S101 trailing whitespace
+  1105:7   S231 Missing space in 'endif'
+  1106:5   S231 Missing space in 'enddo'
+  1115:43  S263 Bad declaration of array
+  1116:46  S263 Bad declaration of array
+  1116:52  S263 Bad declaration of array
+  1116:56  S263 Bad declaration of array
+  1117:45  S263 Bad declaration of array
+  1132:7   S231 Missing space in 'endif'
+  1133:5   S231 Missing space in 'enddo'
+  1133:10  S101 trailing whitespace
+  1144:36  S101 trailing whitespace
+  1145:43  S263 Bad declaration of array
+  1146:46  S263 Bad declaration of array
+  1146:52  S263 Bad declaration of array
+  1146:59  S263 Bad declaration of array
+  1146:63  S263 Bad declaration of array
+  1146:67  S263 Bad declaration of array
+  1146:71  S263 Bad declaration of array
+  1146:78  S263 Bad declaration of array
+  1147:56  S263 Bad declaration of array
+  1147:62  S263 Bad declaration of array
+  1148:44  S263 Bad declaration of array
+  1149:44  S263 Bad declaration of array
+  1150:45  S263 Bad declaration of array
+  1151:45  S263 Bad declaration of array
+  1179:11  S231 Missing space in 'endif'
+  1189:11  S231 Missing space in 'elseif'
+  1194:11  S231 Missing space in 'endif'
+  1210:9   S231 Missing space in 'endif'
+  1228:9   S231 Missing space in 'endif'
+  1228:14  S101 trailing whitespace
+  1229:7   S231 Missing space in 'endif'
+  1230:5   S231 Missing space in 'enddo'
+  1230:10  S101 trailing whitespace
+  1240:43  S263 Bad declaration of array
+  1241:43  S263 Bad declaration of array
+  1242:46  S263 Bad declaration of array
+  1242:52  S263 Bad declaration of array
+  1258:7   S231 Missing space in 'endif'
+  1259:5   S231 Missing space in 'enddo'
+  1259:10  S101 trailing whitespace
+  1263:26  S902 Too many arguments in procedure `thermo_vars` (21 > 20)
+  1269:43  S263 Bad declaration of array
+  1269:47  S263 Bad declaration of array
+  1269:53  S263 Bad declaration of array
+  1269:59  S263 Bad declaration of array
+  1270:44  S263 Bad declaration of array
+  1270:50  S263 Bad declaration of array
+  1270:57  S263 Bad declaration of array
+  1271:7   S263 Bad declaration of array
+  1271:15  S263 Bad declaration of array
+  1271:21  S263 Bad declaration of array
+  1271:27  S263 Bad declaration of array
+  1271:33  S263 Bad declaration of array
+  1271:40  S263 Bad declaration of array
+  1271:47  S263 Bad declaration of array
+  1271:54  S263 Bad declaration of array
+  1271:61  S263 Bad declaration of array
+  1272:7   S263 Bad declaration of array
+  1272:12  S263 Bad declaration of array
+  1272:18  S263 Bad declaration of array
+  1272:25  S263 Bad declaration of array
+  1290:7   S231 Missing space in 'endif'
+  1303:7   S231 Missing space in 'endif'
+  1309:5   S231 Missing space in 'enddo'
+  1321:42  S263 Bad declaration of array
+  1321:48  S263 Bad declaration of array
+  1321:54  S263 Bad declaration of array
+  1321:60  S263 Bad declaration of array
+  1321:66  S263 Bad declaration of array
+  1322:43  S263 Bad declaration of array
+  1322:48  S263 Bad declaration of array
+  1322:54  S263 Bad declaration of array
+  1322:60  S263 Bad declaration of array
+  1322:64  S263 Bad declaration of array
+  1322:68  S263 Bad declaration of array
+  1322:72  S263 Bad declaration of array
+  1322:76  S263 Bad declaration of array
+  1322:80  S263 Bad declaration of array
+  1343:7   S231 Missing space in 'endif'
+  1359:9   S231 Missing space in 'endif'
+  1360:7   S231 Missing space in 'endif'
+  1360:12  S101 trailing whitespace
+  1373:9   S231 Missing space in 'endif'
+  1374:7   S231 Missing space in 'endif'
+  1374:12  S101 trailing whitespace
+  1390:9   S231 Missing space in 'endif'
+  1391:7   S231 Missing space in 'endif'
+  1393:73  S101 trailing whitespace
+  1398:24  S101 trailing whitespace
+  1405:9   S231 Missing space in 'endif'
+  1406:7   S231 Missing space in 'endif'
+  1408:74  S101 trailing whitespace
+  1420:9   S231 Missing space in 'endif'
+  1421:7   S231 Missing space in 'endif'
+  1421:12  S101 trailing whitespace
+  1436:7   S231 Missing space in 'endif'
+  1437:5   S231 Missing space in 'enddo'
+  1447:43  S263 Bad declaration of array
+  1447:48  S263 Bad declaration of array
+  1447:54  S263 Bad declaration of array
+  1447:60  S263 Bad declaration of array
+  1448:42  S263 Bad declaration of array
+  1449:46  S263 Bad declaration of array
+  1449:53  S263 Bad declaration of array
+  1449:60  S263 Bad declaration of array
+  1449:67  S263 Bad declaration of array
+  1449:74  S263 Bad declaration of array
+  1450:7   S263 Bad declaration of array
+  1450:14  S263 Bad declaration of array
+  1450:21  S263 Bad declaration of array
+  1450:28  S263 Bad declaration of array
+  1450:35  S263 Bad declaration of array
+  1450:42  S263 Bad declaration of array
+  1450:49  S263 Bad declaration of array
+  1511:7   S231 Missing space in 'endif'
+  1512:5   S231 Missing space in 'enddo'
+  1524:46  S263 Bad declaration of array
+  1524:50  S263 Bad declaration of array
+  1525:43  S263 Bad declaration of array
+  1525:49  S263 Bad declaration of array
+  1526:43  S263 Bad declaration of array
+  1530:44  S263 Bad declaration of array
+  1540:5   S231 Missing space in 'enddo'
+  1552:5   S231 Missing space in 'enddo'
+  1554:30  S101 trailing whitespace
+  1557:7   S231 Missing space in 'endif'
+  1557:12  S101 trailing whitespace
+  1558:5   S231 Missing space in 'endif'
+  1558:10  S101 trailing whitespace
+  1562:3   S901 cyclomatic complexity of 33, exceeds maximum 20
+  1563:49  S101 trailing whitespace
+  1572:43  S263 Bad declaration of array
+  1572:49  S263 Bad declaration of array
+  1573:46  S263 Bad declaration of array
+  1573:50  S263 Bad declaration of array
+  1574:43  S263 Bad declaration of array
+  1577:44  S263 Bad declaration of array
+  1577:48  S263 Bad declaration of array
+  1577:52  S263 Bad declaration of array
+  1577:56  S263 Bad declaration of array
+  1577:61  S263 Bad declaration of array
+  1577:65  S263 Bad declaration of array
+  1577:70  S263 Bad declaration of array
+  1577:75  S263 Bad declaration of array
+  1577:84  S263 Bad declaration of array
+  1577:96  S263 Bad declaration of array
+  1596:5   S231 Missing space in 'enddo'
+  1597:1   S101 trailing whitespace
+  1605:5   S231 Missing space in 'enddo'
+  1611:5   S231 Missing space in 'enddo'
+  1620:7   S231 Missing space in 'endif'
+  1621:5   S231 Missing space in 'enddo'
+  1626:5   S231 Missing space in 'enddo'
+  1630:5   S231 Missing space in 'enddo'
+  1635:5   S231 Missing space in 'enddo'
+  1651:9   S231 Missing space in 'endif'
+  1652:7   S231 Missing space in 'endif'
+  1653:5   S231 Missing space in 'enddo'
+  1667:9   S254 Unnecessary else after `exit` statement
+  1672:13  S254 Unnecessary else after `exit` statement
+  1675:11  S231 Missing space in 'endif'
+  1676:9   S231 Missing space in 'enddo'
+  1680:13  S254 Unnecessary else after `exit` statement
+  1681:15  S101 trailing whitespace
+  1683:11  S231 Missing space in 'endif'
+  1684:9   S231 Missing space in 'enddo'
+  1686:1   S101 trailing whitespace
+  1697:9   S231 Missing space in 'elseif'
+  1709:13  S231 Missing space in 'enddo'
+  1710:11  S231 Missing space in 'endif'
+  1718:9   S231 Missing space in 'endif'
+  1719:7   S231 Missing space in 'endif'
+  1724:5   S231 Missing space in 'enddo'
+  1730:7   S231 Missing space in 'elseif'
+  1738:7   S231 Missing space in 'endif'
+  1739:5   S231 Missing space in 'enddo'
+  1748:5   S231 Missing space in 'enddo'
+  1758:43  S263 Bad declaration of array
+  1758:49  S263 Bad declaration of array
+  1758:55  S263 Bad declaration of array
+  1759:43  S263 Bad declaration of array
+  1760:42  S263 Bad declaration of array
+  1761:46  S263 Bad declaration of array
+  1761:50  S263 Bad declaration of array
+  1778:7   S231 Missing space in 'endif'
+  1784:9   S231 Missing space in 'endif'
+  1784:14  S101 trailing whitespace
+  1785:7   S231 Missing space in 'endif'
+  1786:5   S231 Missing space in 'enddo'
+  1788:44  S101 trailing whitespace
+  1789:5   S231 Missing space in 'endif'
+  1789:10  S101 trailing whitespace
+  1800:31  S101 trailing whitespace
+  1801:43  S263 Bad declaration of array
+  1801:49  S263 Bad declaration of array
+  1801:54  S263 Bad declaration of array
+  1801:61  S263 Bad declaration of array
+  1801:67  S263 Bad declaration of array
+  1801:71  S263 Bad declaration of array
+  1802:53  S263 Bad declaration of array
+  1803:43  S263 Bad declaration of array
+  1804:42  S263 Bad declaration of array
+  1805:42  S263 Bad declaration of array
+  1806:46  S263 Bad declaration of array
+  1806:50  S263 Bad declaration of array
+  1824:9   S231 Missing space in 'endif'
+  1832:9   S231 Missing space in 'endif'
+  1836:7   S231 Missing space in 'endif'
+  1842:9   S231 Missing space in 'endif'
+  1842:14  S101 trailing whitespace
+  1843:7   S231 Missing space in 'endif'
+  1844:5   S231 Missing space in 'enddo'
+  1846:44  S101 trailing whitespace
+  1847:5   S231 Missing space in 'endif'
+  1847:10  S101 trailing whitespace
+  1859:43  S263 Bad declaration of array
+  1859:49  S263 Bad declaration of array
+  1859:55  S263 Bad declaration of array
+  1859:59  S263 Bad declaration of array
+  1859:63  S263 Bad declaration of array
+  1860:43  S263 Bad declaration of array
+  1861:42  S263 Bad declaration of array
+  1862:46  S263 Bad declaration of array
+  1863:43  S263 Bad declaration of array
+  1863:49  S263 Bad declaration of array
+  1863:55  S263 Bad declaration of array
+  1891:9   S231 Missing space in 'endif'
+  1894:7   S231 Missing space in 'endif'
+  1900:9   S231 Missing space in 'endif'
+  1900:14  S101 trailing whitespace
+  1901:7   S231 Missing space in 'endif'
+  1902:5   S231 Missing space in 'enddo'
+  1905:5   S231 Missing space in 'endif'
+  1905:10  S101 trailing whitespace
+  1915:31  S101 trailing whitespace
+  1916:43  S263 Bad declaration of array
+  1916:49  S263 Bad declaration of array
+  1916:55  S263 Bad declaration of array
+  1917:43  S263 Bad declaration of array
+  1918:42  S263 Bad declaration of array
+  1919:46  S263 Bad declaration of array
+  1919:50  S263 Bad declaration of array
+  1934:7   S231 Missing space in 'endif'
+  1939:7   S231 Missing space in 'endif'
+  1940:5   S231 Missing space in 'enddo'
+  1941:42  S101 trailing whitespace
+  1951:43  S263 Bad declaration of array
+  1951:49  S263 Bad declaration of array
+  1951:54  S263 Bad declaration of array
+  1951:60  S263 Bad declaration of array
+  1951:64  S263 Bad declaration of array
+  1952:43  S263 Bad declaration of array
+  1953:42  S263 Bad declaration of array
+  1954:46  S263 Bad declaration of array
+  1954:50  S263 Bad declaration of array
+  1968:5   S231 Missing space in 'enddo'
+  1975:7   S231 Missing space in 'endif'
+  1975:12  S101 trailing whitespace
+  1976:5   S231 Missing space in 'enddo'
+  1988:43  S263 Bad declaration of array
+  1988:48  S263 Bad declaration of array
+  1988:54  S263 Bad declaration of array
+  1988:59  S263 Bad declaration of array
+  1988:66  S263 Bad declaration of array
+  1988:72  S263 Bad declaration of array
+  1988:79  S263 Bad declaration of array
+  1988:86  S263 Bad declaration of array
+  1989:7   S263 Bad declaration of array
+  1989:13  S263 Bad declaration of array
+  1989:17  S263 Bad declaration of array
+  1989:22  S263 Bad declaration of array
+  1989:26  S263 Bad declaration of array
+  1990:53  S263 Bad declaration of array
+  1990:61  S263 Bad declaration of array
+  1991:42  S263 Bad declaration of array
+  2007:7   S231 Missing space in 'enddo'
+  2018:11  S231 Missing space in 'elseif'
+  2022:11  S231 Missing space in 'endif'
+  2024:9   S231 Missing space in 'elseif'
+  2050:9   S231 Missing space in 'endif'
+  2050:14  S101 trailing whitespace
+  2054:7   S231 Missing space in 'endif'
+  2054:12  S101 trailing whitespace
+  2055:5   S231 Missing space in 'enddo'
+  2055:10  S101 trailing whitespace
+  2068:43  S263 Bad declaration of array
+  2068:48  S263 Bad declaration of array
+  2068:54  S263 Bad declaration of array
+  2068:61  S263 Bad declaration of array
+  2068:67  S263 Bad declaration of array
+  2068:74  S263 Bad declaration of array
+  2068:81  S263 Bad declaration of array
+  2068:87  S263 Bad declaration of array
+  2069:7   S263 Bad declaration of array
+  2069:11  S263 Bad declaration of array
+  2069:16  S263 Bad declaration of array
+  2069:20  S263 Bad declaration of array
+  2070:42  S263 Bad declaration of array
+  2071:43  S263 Bad declaration of array
+  2114:13  S231 Missing space in 'endif'
+  2115:11  S231 Missing space in 'endif'
+  2118:10  S231 Missing space in 'endif'
+  2118:15  S101 trailing whitespace
+  2119:9   S231 Missing space in 'endif'
+  2119:14  S101 trailing whitespace
+  2120:5   S231 Missing space in 'enddo'
+  2120:10  S101 trailing whitespace
+  2130:43  S263 Bad declaration of array
+  2130:49  S263 Bad declaration of array
+  2130:54  S263 Bad declaration of array
+  2130:59  S263 Bad declaration of array
+  2130:65  S263 Bad declaration of array
+  2130:71  S263 Bad declaration of array
+  2130:77  S263 Bad declaration of array
+  2131:46  S263 Bad declaration of array
+  2131:53  S263 Bad declaration of array
+  2131:60  S263 Bad declaration of array
+  2131:67  S263 Bad declaration of array
+  2131:74  S263 Bad declaration of array
+  2132:53  S263 Bad declaration of array
+  2132:59  S263 Bad declaration of array
+  2146:7   S231 Missing space in 'endif'
+  2153:9   S231 Missing space in 'elseif'
+  2157:9   S231 Missing space in 'endif'
+  2163:7   S231 Missing space in 'endif'
+  2164:5   S231 Missing space in 'enddo'
+  2169:47  S101 trailing whitespace
+  2171:70  S101 trailing whitespace
+  2193:5   S231 Missing space in 'endif'
+  2215:5   S231 Missing space in 'elseif'
+  2217:5   S231 Missing space in 'endif'
+  2220:5   S231 Missing space in 'enddo'
+  2229:5   S231 Missing space in 'elseif'
+  2231:5   S231 Missing space in 'endif'
+  2234:5   S231 Missing space in 'enddo'
+  2242:48  S101 trailing whitespace
+  2256:7   S231 Missing space in 'elseif'
+  2260:7   S231 Missing space in 'endif'
+  2261:5   S231 Missing space in 'endif'
+  2262:1   S101 trailing whitespace
+  2286:43  S263 Bad declaration of array
+  2286:49  S263 Bad declaration of array
+  2286:56  S263 Bad declaration of array
+  2286:63  S263 Bad declaration of array
+  2286:67  S263 Bad declaration of array
+  2286:71  S263 Bad declaration of array
+  2286:75  S263 Bad declaration of array
+  2287:43  S263 Bad declaration of array
+  2288:42  S263 Bad declaration of array
+  2288:48  S263 Bad declaration of array
+  2306:9   S231 Missing space in 'endif'
+  2307:7   S231 Missing space in 'endif'
+  2310:32  S101 trailing whitespace
+  2316:34  S101 trailing whitespace
+  2329:88  S101 trailing whitespace
+  2332:9   S231 Missing space in 'endif'
+  2333:7   S231 Missing space in 'endif'
+  2338:38  S101 trailing whitespace
+  2352:9   S231 Missing space in 'endif'
+  2353:7   S231 Missing space in 'endif'
+  2353:12  S101 trailing whitespace
+  2354:5   S231 Missing space in 'enddo'
+  2358:3   S901 cyclomatic complexity of 28, exceeds maximum 20
+  2358:21  S902 Too many arguments in procedure `riming` (22 > 20)
+  2366:32  S101 trailing whitespace
+  2368:43  S263 Bad declaration of array
+  2368:49  S263 Bad declaration of array
+  2368:56  S263 Bad declaration of array
+  2368:62  S263 Bad declaration of array
+  2368:66  S263 Bad declaration of array
+  2368:70  S263 Bad declaration of array
+  2368:74  S263 Bad declaration of array
+  2368:78  S263 Bad declaration of array
+  2369:43  S263 Bad declaration of array
+  2370:43  S263 Bad declaration of array
+  2370:49  S263 Bad declaration of array
+  2370:55  S263 Bad declaration of array
+  2370:61  S263 Bad declaration of array
+  2370:67  S263 Bad declaration of array
+  2370:74  S263 Bad declaration of array
+  2371:42  S263 Bad declaration of array
+  2371:48  S263 Bad declaration of array
+  2371:54  S263 Bad declaration of array
+  2372:42  S263 Bad declaration of array
+  2373:44  S263 Bad declaration of array
+  2419:15  S231 Missing space in 'endif'
+  2427:13  S231 Missing space in 'endif'
+  2428:11  S231 Missing space in 'endif'
+  2428:16  S101 trailing whitespace
+  2429:9   S231 Missing space in 'endif'
+  2430:7   S231 Missing space in 'endif'
+  2430:12  S101 trailing whitespace
+  2440:42  S101 trailing whitespace
+  2448:13  S231 Missing space in 'elseif'
+  2450:13  S231 Missing space in 'elseif'
+  2452:13  S231 Missing space in 'endif'
+  2475:17  S231 Missing space in 'elseif'
+  2477:17  S231 Missing space in 'endif'
+  2484:15  S231 Missing space in 'endif'
+  2485:13  S231 Missing space in 'endif'
+  2486:11  S231 Missing space in 'endif'
+  2486:16  S101 trailing whitespace
+  2487:9   S231 Missing space in 'endif'
+  2488:7   S231 Missing space in 'endif'
+  2488:12  S101 trailing whitespace
+  2489:11  S101 trailing whitespace
+  2505:5   S231 Missing space in 'enddo'
+  2514:1   S101 trailing whitespace
+  2541:5   S231 Missing space in 'enddo'
+  2552:5   S231 Missing space in 'enddo'
+  2573:11  S104 Should be 0 space after the opening bracket
+  2574:5   S231 Missing space in 'enddo'
+  2584:11  S104 Should be 0 space after the opening bracket
+  2585:5   S231 Missing space in 'enddo'
+  2602:11  S104 Should be 0 space after the opening bracket
+  2603:5   S231 Missing space in 'enddo'
+  2606:1   S101 trailing whitespace
+  2623:11  S104 Should be 0 space after the opening bracket
+  2624:5   S231 Missing space in 'enddo'
+  2627:1   S101 trailing whitespace
+  2631:11  S104 Should be 0 space after the opening bracket
+  2632:5   S231 Missing space in 'enddo'
+  2646:32  S101 trailing whitespace
+  2648:43  S263 Bad declaration of array
+  2648:49  S263 Bad declaration of array
+  2648:53  S263 Bad declaration of array
+  2648:57  S263 Bad declaration of array
+  2648:61  S263 Bad declaration of array
+  2648:65  S263 Bad declaration of array
+  2649:43  S263 Bad declaration of array
+  2649:50  S263 Bad declaration of array
+  2650:42  S263 Bad declaration of array
+  2650:48  S263 Bad declaration of array
+  2650:54  S263 Bad declaration of array
+  2651:42  S263 Bad declaration of array
+  2693:11  S231 Missing space in 'endif'
+  2694:9   S231 Missing space in 'endif'
+  2695:7   S231 Missing space in 'endif'
+  2695:12  S101 trailing whitespace
+  2699:59  S101 trailing whitespace
+  2723:11  S231 Missing space in 'endif'
+  2724:9   S231 Missing space in 'endif'
+  2725:7   S231 Missing space in 'endif'
+  2725:12  S101 trailing whitespace
+  2726:5   S231 Missing space in 'enddo'
+  2726:10  S101 trailing whitespace
+  2730:29  S902 Too many arguments in procedure `ice_nucleation` (21 > 20)
+  2740:43  S263 Bad declaration of array
+  2740:47  S263 Bad declaration of array
+  2740:53  S263 Bad declaration of array
+  2740:58  S263 Bad declaration of array
+  2740:64  S263 Bad declaration of array
+  2740:68  S263 Bad declaration of array
+  2740:72  S263 Bad declaration of array
+  2740:76  S263 Bad declaration of array
+  2740:80  S263 Bad declaration of array
+  2741:7   S263 Bad declaration of array
+  2741:14  S263 Bad declaration of array
+  2741:21  S263 Bad declaration of array
+  2741:25  S263 Bad declaration of array
+  2741:31  S263 Bad declaration of array
+  2742:43  S263 Bad declaration of array
+  2742:50  S263 Bad declaration of array
+  2743:53  S263 Bad declaration of array
+  2743:61  S263 Bad declaration of array
+  2755:13  S101 trailing whitespace
+  2757:9   S231 Missing space in 'endif'
+  2757:14  S101 trailing whitespace
+  2761:76  S101 trailing whitespace
+  2775:9   S231 Missing space in 'elseif'
+  2778:9   S231 Missing space in 'endif'
+  2788:9   S231 Missing space in 'elseif'
+  2791:9   S231 Missing space in 'endif'
+  2801:11  S231 Missing space in 'endif'
+  2806:9   S231 Missing space in 'endif'
+  2816:11  S231 Missing space in 'endif'
+  2817:9   S231 Missing space in 'endif'
+  2817:14  S101 trailing whitespace
+  2818:7   S231 Missing space in 'endif'
+  2818:12  S101 trailing whitespace
+  2819:5   S231 Missing space in 'enddo'
+  2819:10  S101 trailing whitespace
+  2851:15  S104 Should be 0 space after the opening bracket
+  2852:9   S231 Missing space in 'enddo'
+  2857:5   S231 Missing space in 'endif'
+  2867:43  S263 Bad declaration of array
+  2867:48  S263 Bad declaration of array
+  2867:54  S263 Bad declaration of array
+  2867:60  S263 Bad declaration of array
+  2867:67  S263 Bad declaration of array
+  2867:74  S263 Bad declaration of array
+  2869:44  S263 Bad declaration of array
+  2887:11  S101 trailing whitespace
+  2891:28  S902 Too many arguments in procedure `ice_processes` (31 > 20)
+  2895:96  S101 trailing whitespace
+  2903:32  S101 trailing whitespace
+  2905:42  S263 Bad declaration of array
+  2905:48  S263 Bad declaration of array
+  2905:54  S263 Bad declaration of array
+  2906:43  S263 Bad declaration of array
+  2906:49  S263 Bad declaration of array
+  2906:56  S263 Bad declaration of array
+  2906:61  S263 Bad declaration of array
+  2906:66  S263 Bad declaration of array
+  2906:70  S263 Bad declaration of array
+  2906:74  S263 Bad declaration of array
+  2906:78  S263 Bad declaration of array
+  2906:82  S263 Bad declaration of array
+  2907:7   S263 Bad declaration of array
+  2907:13  S263 Bad declaration of array
+  2907:17  S263 Bad declaration of array
+  2907:23  S263 Bad declaration of array
+  2907:30  S263 Bad declaration of array
+  2907:37  S263 Bad declaration of array
+  2907:44  S263 Bad declaration of array
+  2907:50  S263 Bad declaration of array
+  2907:57  S263 Bad declaration of array
+  2907:61  S263 Bad declaration of array
+  2908:43  S263 Bad declaration of array
+  2908:50  S263 Bad declaration of array
+  2908:56  S263 Bad declaration of array
+  2908:62  S263 Bad declaration of array
+  2908:68  S263 Bad declaration of array
+  2908:75  S263 Bad declaration of array
+  2909:42  S263 Bad declaration of array
+  2913:44  S263 Bad declaration of array
+  2942:11  S231 Missing space in 'endif'
+  2948:11  S231 Missing space in 'elseif'
+  2956:11  S231 Missing space in 'endif'
+  2966:11  S231 Missing space in 'endif'
+  2985:11  S231 Missing space in 'endif'
+  2986:9   S231 Missing space in 'endif'
+  2998:11  S231 Missing space in 'endif'
+  2999:9   S231 Missing space in 'endif'
+  3013:13  S231 Missing space in 'endif'
+  3014:11  S231 Missing space in 'endif'
+  3014:16  S101 trailing whitespace
+  3015:9   S231 Missing space in 'endif'
+  3016:7   S231 Missing space in 'endif'
+  3016:12  S101 trailing whitespace
+  3017:5   S231 Missing space in 'enddo'
+  3021:22  S902 Too many arguments in procedure `melting` (22 > 20)
+  3023:35  S101 trailing whitespace
+  3031:42  S263 Bad declaration of array
+  3031:48  S263 Bad declaration of array
+  3032:43  S263 Bad declaration of array
+  3032:50  S263 Bad declaration of array
+  3032:55  S263 Bad declaration of array
+  3033:7   S263 Bad declaration of array
+  3033:13  S263 Bad declaration of array
+  3033:19  S263 Bad declaration of array
+  3033:26  S263 Bad declaration of array
+  3033:33  S263 Bad declaration of array
+  3033:40  S263 Bad declaration of array
+  3033:48  S263 Bad declaration of array
+  3033:54  S263 Bad declaration of array
+  3033:58  S263 Bad declaration of array
+  3034:43  S263 Bad declaration of array
+  3034:49  S263 Bad declaration of array
+  3034:55  S263 Bad declaration of array
+  3034:61  S263 Bad declaration of array
+  3035:42  S263 Bad declaration of array
+  3039:44  S263 Bad declaration of array
+  3051:25  S101 trailing whitespace
+  3060:88  S101 trailing whitespace
+  3069:13  S231 Missing space in 'endif'
+  3070:11  S231 Missing space in 'endif'
+  3071:9   S231 Missing space in 'endif'
+  3071:14  S101 trailing whitespace
+  3079:11  S231 Missing space in 'endif'
+  3103:13  S231 Missing space in 'endif'
+  3103:18  S101 trailing whitespace
+  3104:11  S231 Missing space in 'endif'
+  3104:16  S101 trailing whitespace
+  3105:9   S231 Missing space in 'endif'
+  3105:14  S101 trailing whitespace
+  3110:11  S101 trailing whitespace
+  3116:9   S231 Missing space in 'endif'
+  3117:7   S231 Missing space in 'endif'
+  3117:12  S101 trailing whitespace
+  3118:5   S231 Missing space in 'enddo'
+  3122:33  S902 Too many arguments in procedure `aerosol_scavenging` (22 > 20)
+  3129:32  S101 trailing whitespace
+  3130:43  S263 Bad declaration of array
+  3130:49  S263 Bad declaration of array
+  3130:53  S263 Bad declaration of array
+  3130:59  S263 Bad declaration of array
+  3130:66  S263 Bad declaration of array
+  3130:70  S263 Bad declaration of array
+  3131:7   S263 Bad declaration of array
+  3131:13  S263 Bad declaration of array
+  3131:19  S263 Bad declaration of array
+  3131:23  S263 Bad declaration of array
+  3131:27  S263 Bad declaration of array
+  3132:43  S263 Bad declaration of array
+  3132:49  S263 Bad declaration of array
+  3132:55  S263 Bad declaration of array
+  3132:61  S263 Bad declaration of array
+  3132:68  S263 Bad declaration of array
+  3133:42  S263 Bad declaration of array
+  3134:42  S263 Bad declaration of array
+  3134:48  S263 Bad declaration of array
+  3134:54  S263 Bad declaration of array
+  3136:46  S101 trailing whitespace
+  3159:7   S231 Missing space in 'endif'
+  3173:7   S231 Missing space in 'endif'
+  3191:7   S231 Missing space in 'endif'
+  3192:5   S231 Missing space in 'enddo'
+
+original/tempo_v3/module_mp_tempo_ml.F90:
+    2:86 S101 trailing whitespace
+    7:1  S101 trailing whitespace
+   10:1  S101 trailing whitespace
+   14:1  S101 trailing whitespace
+   19:44 S263 Bad declaration of array
+   20:44 S263 Bad declaration of array
+   21:46 S263 Bad declaration of array
+   22:44 S263 Bad declaration of array
+   23:46 S263 Bad declaration of array
+   24:44 S263 Bad declaration of array
+   33:5  S263 Bad declaration of array
+   37:5  S263 Bad declaration of array
+   42:5  S263 Bad declaration of array
+   71:5  S263 Bad declaration of array
+   76:5  S263 Bad declaration of array
+   81:5  S263 Bad declaration of array
+   89:67 S263 Bad declaration of array
+   90:68 S263 Bad declaration of array
+   91:51 S263 Bad declaration of array
+   96:5  S231 Missing space in 'endif'
+  100:5  S231 Missing space in 'endif'
+  108:43 S263 Bad declaration of array
+  108:47 S263 Bad declaration of array
+  108:51 S263 Bad declaration of array
+  108:55 S263 Bad declaration of array
+  108:59 S263 Bad declaration of array
+  108:65 S263 Bad declaration of array
+  108:71 S263 Bad declaration of array
+  109:46 S263 Bad declaration of array
+  111:45 S263 Bad declaration of array
+  150:5  S231 Missing space in 'enddo'
+  171:7  S231 Missing space in 'endif'
+  173:5  S231 Missing space in 'enddo'
+  179:1  S101 trailing whitespace
+  180:45 S263 Bad declaration of array
+  181:43 S263 Bad declaration of array
+  181:49 S263 Bad declaration of array
+  182:46 S263 Bad declaration of array
+  184:1  S101 trailing whitespace
+  194:45 S263 Bad declaration of array
+  195:46 S263 Bad declaration of array
+  197:1  S101 trailing whitespace
+  204:1  S101 trailing whitespace
+
+original/tempo_v3/module_mp_tempo_params.F90:
+   13:7   S101 trailing whitespace
+   14:3   C122 'use' for intrinsic module missing 'intrinsic' modifier
+   28:1   S101 trailing whitespace
+   36:133 S001 line length of 133, exceeds maximum 132
+   36:133 S101 trailing whitespace
+   48:133 S001 line length of 138, exceeds maximum 132
+   49:133 S001 line length of 139, exceeds maximum 132
+   64:41  S101 trailing whitespace
+   88:39  S101 trailing whitespace
+  110:133 S001 line length of 135, exceeds maximum 132
+  111:133 S001 line length of 137, exceeds maximum 132
+  114:133 S001 line length of 149, exceeds maximum 132
+  115:133 S001 line length of 141, exceeds maximum 132
+  124:133 S001 line length of 141, exceeds maximum 132
+  125:133 S001 line length of 164, exceeds maximum 132
+  135:86  S101 trailing whitespace
+  137:133 S001 line length of 139, exceeds maximum 132
+  143:43  S263 Bad declaration of array
+  168:1   S101 trailing whitespace
+  195:5   S263 Bad declaration of array
+  202:5   S263 Bad declaration of array
+  213:5   S263 Bad declaration of array
+  220:5   S263 Bad declaration of array
+  227:5   S263 Bad declaration of array
+  234:5   S263 Bad declaration of array
+  241:5   S263 Bad declaration of array
+  248:5   S263 Bad declaration of array
+  257:5   S263 Bad declaration of array
+  266:5   S263 Bad declaration of array
+  269:5   S263 Bad declaration of array
+  272:5   S263 Bad declaration of array
+  275:5   S263 Bad declaration of array
+  277:5   S263 Bad declaration of array
+  279:23  C031 Magic number in array size, consider replacing 10 with named `parameter`
+  280:5   S263 Bad declaration of array
+  282:23  C031 Magic number in array size, consider replacing 10 with named `parameter`
+  283:5   S263 Bad declaration of array
+  287:5   S263 Bad declaration of array
+  298:43  S263 Bad declaration of array
+  301:43  S263 Bad declaration of array
+  307:44  S263 Bad declaration of array
+  320:43  S263 Bad declaration of array
+  321:43  S263 Bad declaration of array
+  325:34  C031 Magic number in array size, consider replacing 5 with named `parameter`
+  325:36  C031 Magic number in array size, consider replacing 15 with named `parameter`
+  325:43  S263 Bad declaration of array
+  325:48  S263 Bad declaration of array
+  326:34  C031 Magic number in array size, consider replacing 15 with named `parameter`
+  326:41  S263 Bad declaration of array
+  326:47  S263 Bad declaration of array
+  327:34  C031 Magic number in array size, consider replacing 7 with named `parameter`
+  327:40  S263 Bad declaration of array
+  327:45  S263 Bad declaration of array
+  329:34  C031 Magic number in array size, consider replacing 13 with named `parameter`
+  329:41  S263 Bad declaration of array
+  329:46  S263 Bad declaration of array
+  331:34  C031 Magic number in array size, consider replacing 17 with named `parameter`
+  331:41  S263 Bad declaration of array
+  331:46  S263 Bad declaration of array
+  332:34  C031 Magic number in array size, consider replacing 12 with named `parameter`
+  332:46  S263 Bad declaration of array
+  332:51  S263 Bad declaration of array
+  352:42  S263 Bad declaration of array
+  352:46  S263 Bad declaration of array
+  353:42  S263 Bad declaration of array
+  353:46  S263 Bad declaration of array
+  354:42  S263 Bad declaration of array
+  354:46  S263 Bad declaration of array
+  355:42  S263 Bad declaration of array
+  355:46  S263 Bad declaration of array
+  356:42  S263 Bad declaration of array
+  356:46  S263 Bad declaration of array
+  357:42  S263 Bad declaration of array
+  360:53  S263 Bad declaration of array
+  360:60  S263 Bad declaration of array
+  363:53  S263 Bad declaration of array
+  363:66  S263 Bad declaration of array
+  363:133 S001 line length of 146, exceeds maximum 132
+  364:53  S263 Bad declaration of array
+  364:66  S263 Bad declaration of array
+  364:133 S001 line length of 149, exceeds maximum 132
+  367:44  S263 Bad declaration of array
+  367:52  S263 Bad declaration of array
+  368:46  S263 Bad declaration of array
+  368:55  S263 Bad declaration of array
+  369:56  S263 Bad declaration of array
+  370:56  S263 Bad declaration of array
+  370:66  S263 Bad declaration of array
+  370:76  S263 Bad declaration of array
+  371:5   S263 Bad declaration of array
+  371:15  S263 Bad declaration of array
+  372:54  S263 Bad declaration of array
+  372:65  S263 Bad declaration of array
+  372:76  S263 Bad declaration of array
+  373:5   S263 Bad declaration of array
+  373:16  S263 Bad declaration of array
+  373:27  S263 Bad declaration of array
+  373:38  S263 Bad declaration of array
+  373:49  S263 Bad declaration of array
+  374:5   S263 Bad declaration of array
+  374:16  S263 Bad declaration of array
+  374:27  S263 Bad declaration of array
+  374:38  S263 Bad declaration of array
+  375:54  S263 Bad declaration of array
+  375:64  S263 Bad declaration of array
+  376:54  S263 Bad declaration of array
+  376:64  S263 Bad declaration of array
+  376:74  S263 Bad declaration of array
+  376:84  S263 Bad declaration of array
+  377:44  S263 Bad declaration of array
+  377:54  S263 Bad declaration of array
+  377:64  S263 Bad declaration of array
+  377:133 S001 line length of 137, exceeds maximum 132
+  378:1   S101 trailing whitespace
+  386:1   S101 trailing whitespace
+  387:19  C072 character 'version' has assumed size but does not have `intent(in)`
+  399:5   S231 Missing space in 'endif'
+  400:1   S101 trailing whitespace
+  425:5   S231 Missing space in 'endif'
+  431:1   S101 trailing whitespace
+  474:5   S231 Missing space in 'enddo'
+  490:5   S231 Missing space in 'enddo'
+  527:5   S231 Missing space in 'enddo'
+  555:5   S231 Missing space in 'enddo'
+  572:5   S231 Missing space in 'enddo'
+  577:7   S231 Missing space in 'enddo'
+  578:5   S231 Missing space in 'enddo'
+  611:1   S101 trailing whitespace
+  635:5   S231 Missing space in 'enddo'
+  666:1   S101 trailing whitespace
+  680:1   S101 trailing whitespace
+  697:1   S101 trailing whitespace
+  701:44  S263 Bad declaration of array
+  702:54  S263 Bad declaration of array
+  703:1   S101 trailing whitespace
+  705:39  S263 Bad declaration of array
+  706:1   S101 trailing whitespace
+  711:5   S231 Missing space in 'enddo'
+  715:5   S231 Missing space in 'enddo'
+  720:7   S231 Missing space in 'enddo'
+  721:5   S231 Missing space in 'endif'
+  747:5   S231 Missing space in 'endif'
+  747:10  S101 trailing whitespace
+  751:3   S901 cyclomatic complexity of 26, exceeds maximum 20
+  775:5   S231 Missing space in 'endif'
+  775:10  S101 trailing whitespace
+  794:53  S101 trailing whitespace
+  797:5   S231 Missing space in 'endif'
+  797:10  S101 trailing whitespace
+  815:5   S231 Missing space in 'endif'
+  829:1   S101 trailing whitespace
+
+original/tempo_v3/module_mp_tempo_tables.F90:
+   10:3   C121 'use' statement missing 'only' clause
+   10:14  S101 trailing whitespace
+   36:83  S101 trailing whitespace
+   44:133 S001 line length of 138, exceeds maximum 132
+   50:58  S101 trailing whitespace
+   51:133 S001 line length of 146, exceeds maximum 132
+   54:35  S101 trailing whitespace
+   58:40  S101 trailing whitespace
+   92:133 S001 line length of 139, exceeds maximum 132
+   93:41  S101 trailing whitespace
+  112:7   S231 Missing space in 'endif'
+  113:5   S231 Missing space in 'endif'
+  117:7   C181 iostat argument 'istat' is not checked in this scope.
+  118:1   E001 Syntax error
+  138:1   S101 trailing whitespace
+  146:43  S263 Bad declaration of array
+  146:55  S263 Bad declaration of array
+  147:50  S263 Bad declaration of array
+  147:66  S263 Bad declaration of array
+  148:7   S263 Bad declaration of array
+  148:23  S263 Bad declaration of array
+  148:39  S263 Bad declaration of array
+  148:55  S263 Bad declaration of array
+  149:7   S263 Bad declaration of array
+  149:23  S263 Bad declaration of array
+  149:39  S263 Bad declaration of array
+  149:55  S263 Bad declaration of array
+  150:7   S263 Bad declaration of array
+  150:23  S263 Bad declaration of array
+  151:56  S263 Bad declaration of array
+  151:68  S263 Bad declaration of array
+  152:7   S263 Bad declaration of array
+  152:19  S263 Bad declaration of array
+  152:31  S263 Bad declaration of array
+  152:43  S263 Bad declaration of array
+  152:55  S263 Bad declaration of array
+  153:7   S263 Bad declaration of array
+  153:19  S263 Bad declaration of array
+  153:31  S263 Bad declaration of array
+  153:43  S263 Bad declaration of array
+  153:55  S263 Bad declaration of array
+  170:10  S101 trailing whitespace
+  173:71  S101 trailing whitespace
+  195:10  S101 trailing whitespace
+  249:10  S101 trailing whitespace
+  263:7   S101 trailing whitespace
+  319:1   S101 trailing whitespace
+  327:43  S263 Bad declaration of array
+  327:55  S263 Bad declaration of array
+  328:51  S263 Bad declaration of array
+  328:66  S263 Bad declaration of array
+  329:7   S263 Bad declaration of array
+  329:22  S263 Bad declaration of array
+  329:37  S263 Bad declaration of array
+  330:58  S263 Bad declaration of array
+  331:7   S263 Bad declaration of array
+  331:18  S263 Bad declaration of array
+  331:29  S263 Bad declaration of array
+  331:40  S263 Bad declaration of array
+  341:10  S101 trailing whitespace
+  344:71  S101 trailing whitespace
+  359:10  S101 trailing whitespace
+  364:133 S001 line length of 133, exceeds maximum 132
+  397:10  S101 trailing whitespace
+  404:7   S101 trailing whitespace
+  451:49  S263 Bad declaration of array
+  452:50  S263 Bad declaration of array
+  454:42  S263 Bad declaration of array
+  454:54  S263 Bad declaration of array
+  467:1   S101 trailing whitespace
+  506:7   S263 Bad declaration of array
+  506:19  S263 Bad declaration of array
+  506:31  S263 Bad declaration of array
+  506:43  S263 Bad declaration of array
+  507:7   S263 Bad declaration of array
+  507:19  S263 Bad declaration of array
+  507:31  S263 Bad declaration of array
+  507:43  S263 Bad declaration of array
+  508:7   S263 Bad declaration of array
+  508:19  S263 Bad declaration of array
+  508:31  S263 Bad declaration of array
+  508:43  S263 Bad declaration of array
+  511:33  S263 Bad declaration of array
+  511:37  S263 Bad declaration of array
+  511:41  S263 Bad declaration of array
+  512:33  S263 Bad declaration of array
+  512:37  S263 Bad declaration of array
+  528:1   S101 trailing whitespace
+  635:7   S263 Bad declaration of array
+  635:18  S263 Bad declaration of array
+  635:29  S263 Bad declaration of array
+  635:40  S263 Bad declaration of array
+  635:51  S263 Bad declaration of array
+  638:33  S263 Bad declaration of array
+  639:39  S263 Bad declaration of array
+  640:32  S263 Bad declaration of array
+  640:36  S263 Bad declaration of array
+  713:10  S101 trailing whitespace
+  729:32  S263 Bad declaration of array
+  730:32  S263 Bad declaration of array
+  766:51  S101 trailing whitespace
+
+original/tempo_v3/module_mp_tempo_utils.F90:
+    6:1  S101 trailing whitespace
+   16:1  S101 trailing whitespace
+   18:44 S263 Bad declaration of array
+   23:5  S231 Missing space in 'endif'
+   23:10 S101 trailing whitespace
+   28:64 S101 trailing whitespace
+   38:18 S241 String uses double quotes but single quotes preferred
+   40:5  S231 Missing space in 'endif'
+   50:5  S231 Missing space in 'endif'
+   89:5  S231 Missing space in 'enddo'
+   93:1  S101 trailing whitespace
+  142:5  S231 Missing space in 'enddo'
+  145:29 S101 trailing whitespace
+  163:1  S101 trailing whitespace
+  186:5  S231 Missing space in 'endif'
+  228:5  S231 Missing space in 'endif'
+  228:10 S101 trailing whitespace
+  302:27 S101 trailing whitespace
+  304:64 S101 trailing whitespace
+  345:5  S231 Missing space in 'endif'
+  345:10 S101 trailing whitespace
+  366:9  S231 Missing space in 'elseif'
+  370:11 S231 Missing space in 'elseif'
+  372:11 S231 Missing space in 'elseif'
+  375:11 S231 Missing space in 'elseif'
+  377:11 S231 Missing space in 'elseif'
+  381:11 S231 Missing space in 'endif'
+  395:9  S231 Missing space in 'endif'
+  398:7  S231 Missing space in 'enddo'
+  399:5  S231 Missing space in 'enddo'
+  437:9  S231 Missing space in 'endif'
+  438:7  S231 Missing space in 'enddo'
+  439:5  S231 Missing space in 'enddo'
+  445:70 S101 trailing whitespace
+  446:81 S101 trailing whitespace
+  447:72 S101 trailing whitespace
+  456:33 S263 Bad declaration of array
+  471:9  S231 Missing space in 'elseif'
+  483:13 S231 Missing space in 'endif'
+  484:11 S231 Missing space in 'enddo'
+  485:9  S231 Missing space in 'endif'
+  488:7  S231 Missing space in 'enddo'
+  489:5  S231 Missing space in 'enddo'
+  501:33 S263 Bad declaration of array
+  501:38 S263 Bad declaration of array
+  507:5  S231 Missing space in 'enddo'
+  521:11 S231 Missing space in 'enddo'
+  524:9  S231 Missing space in 'enddo'
+  525:7  S231 Missing space in 'enddo'
+  526:5  S231 Missing space in 'enddo'
+
+fortitude: 15 files scanned.
+Number of errors: 2276
+
+For more information about specific rules, run:
+
+    fortitude explain X001,Y002,...
+
+

@@ -1,0 +1,1726 @@
+=== fortitude-errors.toml: statistics ===
+warning: Syntax errors detected in file: fprettify-ccpp-framework/tempo_v3/module_mp_tempo_tables.F90. Discarding all fixes. Some violations from the AST may be unreliable.
+warning: Syntax errors detected in file: fprettify-ccpp-framework/tempo_v3/module_mp_tempo_driver.F90. Discarding all fixes. Some violations from the AST may be unreliable.
+363	C021  	no-real-suffix
+ 38	MOD011	old-style-array-literal
+ 12	C022  	implicit-real-kind
+  8	C183  	stat-without-message
+  5	S061  	unnamed-end-statement
+  5	S201  	superfluous-implicit-none
+  4	S221  	function-missing-result
+  3	C043  	missing-action-specifier
+  3	C142  	exit-or-cycle-in-unlabelled-loop
+  3	S071  	missing-double-colon
+  2	C032  	magic-io-unit
+  2	C081  	initialisation-in-declaration
+  2	C132  	default-public-accessibility
+  1	C152  	misleading-inline-if-continuation
+fortitude: 15 files scanned.
+Number of errors: 451
+
+For more information about specific rules, run:
+
+    fortitude explain X001,Y002,...
+
+
+=== fortitude-errors.toml: violations ===
+warning: Syntax errors detected in file: fprettify-ccpp-framework/tempo_v3/module_mp_tempo_tables.F90. Discarding all fixes. Some violations from the AST may be unreliable.
+warning: Syntax errors detected in file: fprettify-ccpp-framework/tempo_v3/module_mp_tempo_driver.F90. Discarding all fixes. Some violations from the AST may be unreliable.
+fprettify-ccpp-framework/module_mp_tempo.F90:
+   140:52 C021 real literal 2. missing kind suffix
+   141:52 C021 real literal 2. missing kind suffix
+   144:18 C021 real literal 1. missing kind suffix
+   144:21 C021 real literal 3. missing kind suffix
+   147:29 C021 real literal 1. missing kind suffix
+   154:25 C021 real literal 1. missing kind suffix
+   155:32 C021 real literal 1. missing kind suffix
+   156:32 C021 real literal 4. missing kind suffix
+   157:32 C021 real literal 1. missing kind suffix
+   158:39 C021 real literal 1. missing kind suffix
+   164:19 C021 real literal 1.0 missing kind suffix
+   165:19 C021 real literal 1.0 missing kind suffix
+   168:23 C021 real literal 1. missing kind suffix
+   169:30 C021 real literal 1. missing kind suffix
+   170:37 C021 real literal 1. missing kind suffix
+   171:30 C021 real literal 1. missing kind suffix
+   172:23 C021 real literal 2. missing kind suffix
+   173:23 C021 real literal 0.5 missing kind suffix
+   173:43 C021 real literal 1. missing kind suffix
+   174:23 C021 real literal 0.5 missing kind suffix
+   174:36 C021 real literal 1. missing kind suffix
+   182:14 C021 real literal 1.0 missing kind suffix
+   183:14 C021 real literal 1.0 missing kind suffix
+   184:14 C021 real literal 1.0 missing kind suffix
+   186:23 C021 real literal 1. missing kind suffix
+   187:23 C021 real literal 1. missing kind suffix
+   188:30 C021 real literal 1. missing kind suffix
+   189:23 C021 real literal 2. missing kind suffix
+   189:33 C021 real literal 1. missing kind suffix
+   190:30 C021 real literal 1. missing kind suffix
+   191:37 C021 real literal 1. missing kind suffix
+   192:23 C021 real literal 0.5 missing kind suffix
+   192:43 C021 real literal 1. missing kind suffix
+   193:37 C021 real literal 3. missing kind suffix
+   194:30 C021 real literal 3. missing kind suffix
+   195:24 C021 real literal 2. missing kind suffix
+   196:17 C021 real literal 0.5 missing kind suffix
+   196:31 C021 real literal 5. missing kind suffix
+   196:34 C021 real literal 2. missing kind suffix
+   197:24 C021 real literal 0.5 missing kind suffix
+   197:37 C021 real literal 1. missing kind suffix
+   198:24 C021 real literal 2. missing kind suffix
+   198:41 C021 real literal 1. missing kind suffix
+   204:14 C021 real literal 1.0 missing kind suffix
+   205:14 C021 real literal 1.0 missing kind suffix
+   206:14 C021 real literal 1.0 missing kind suffix
+   207:14 C021 real literal 1.0 missing kind suffix
+   208:14 C021 real literal 1.0 missing kind suffix
+   210:23 C021 real literal 1. missing kind suffix
+   211:23 C021 real literal 2. missing kind suffix
+   212:23 C021 real literal 2. missing kind suffix
+   213:30 C021 real literal 1. missing kind suffix
+   214:23 C021 real literal 2. missing kind suffix
+   214:33 C021 real literal 1. missing kind suffix
+   215:23 C021 real literal 2. missing kind suffix
+   215:26 C021 real literal 1. missing kind suffix
+   216:30 C021 real literal 1. missing kind suffix
+   217:30 C021 real literal 2. missing kind suffix
+   218:30 C021 real literal 3. missing kind suffix
+   219:38 C021 real literal 1. missing kind suffix
+   220:24 C021 real literal 2. missing kind suffix
+   220:41 C021 real literal 1. missing kind suffix
+   221:24 C021 real literal 2. missing kind suffix
+   221:34 C021 real literal 1. missing kind suffix
+   222:24 C021 real literal 2. missing kind suffix
+   224:24 C021 real literal 1. missing kind suffix
+   225:17 C021 real literal 1.0 missing kind suffix
+   225:24 C021 real literal 1.0 missing kind suffix
+   225:38 C021 real literal 2. missing kind suffix
+   228:36 C021 real literal 1. missing kind suffix
+   229:33 C021 real literal 3. missing kind suffix
+   234:33 C021 real literal 2. missing kind suffix
+   240:14 C021 real literal 1.0 missing kind suffix
+   241:14 C021 real literal 1.0 missing kind suffix
+   244:26 C021 real literal 1. missing kind suffix
+   245:26 C021 real literal 1. missing kind suffix
+   246:33 C021 real literal 1. missing kind suffix
+   247:26 C021 real literal 2. missing kind suffix
+   247:36 C021 real literal 1. missing kind suffix
+   248:27 C021 real literal 2. missing kind suffix
+   249:27 C021 real literal 0.5 missing kind suffix
+   249:40 C021 real literal 1. missing kind suffix
+   252:28 C021 real literal 2. missing kind suffix
+   252:48 C021 real literal 1. missing kind suffix
+   253:45 C021 real literal 1. missing kind suffix
+   254:28 C021 real literal 0.5 missing kind suffix
+   254:51 C021 real literal 1. missing kind suffix
+   255:38 C021 real literal 1. missing kind suffix
+   256:38 C021 real literal 3. missing kind suffix
+   257:22 C021 real literal 0.5 missing kind suffix
+   257:39 C021 real literal 5. missing kind suffix
+   257:42 C021 real literal 2. missing kind suffix
+   266:14 C021 real literal 1.0 missing kind suffix
+   267:14 C021 real literal 1.0 missing kind suffix
+   270:19 C021 real literal 1.0 missing kind suffix
+   274:14 C021 real literal 1.0 missing kind suffix
+   275:14 C021 real literal 1.0 missing kind suffix
+   276:14 C021 real literal 1.0 missing kind suffix
+   277:14 C021 real literal 1.0 missing kind suffix
+   283:23 C021 real literal 0.25 missing kind suffix
+   284:23 C021 real literal 0.25 missing kind suffix
+   285:23 C021 real literal 0.25 missing kind suffix
+   291:23 C021 real literal 0.25 missing kind suffix
+   294:23 C021 real literal 0.25 missing kind suffix
+   297:18 C021 real literal 0.78 missing kind suffix
+   298:18 C021 real literal 0.308 missing kind suffix
+   301:18 C021 real literal 0.86 missing kind suffix
+   302:18 C021 real literal 0.28 missing kind suffix
+   305:23 C021 real literal 4. missing kind suffix
+   305:43 C021 real literal 0.86 missing kind suffix
+   306:23 C021 real literal 4. missing kind suffix
+   306:43 C021 real literal 0.28 missing kind suffix
+   309:18 C021 real literal 0.86 missing kind suffix
+   313:23 C021 real literal 4. missing kind suffix
+   313:43 C021 real literal 0.86 missing kind suffix
+   722:16 C081 'melti' is initialised in its declaration and has no explicit `save` or `parameter` attribute
+   962:59 C021 real literal 2. missing kind suffix
+   964:41 C021 real literal 0.25 missing kind suffix
+  1078:35 C021 real literal 1.e-9 missing kind suffix
+  1079:25 C021 real literal 3.4 missing kind suffix
+  1079:31 C021 real literal 2.0 missing kind suffix
+  1079:37 C021 real literal 7.0 missing kind suffix
+  1079:52 C021 real literal 8.0 missing kind suffix
+  1081:44 C021 real literal 10.0 missing kind suffix
+  1143:71 C021 real literal 1.e-12 missing kind suffix
+  1203:31 C021 real literal 0.0 missing kind suffix
+  1212:31 C021 real literal 0.0 missing kind suffix
+  1221:31 C021 real literal 0.0 missing kind suffix
+  1230:31 C021 real literal 0.0 missing kind suffix
+  1239:31 C021 real literal 0.0 missing kind suffix
+  1248:31 C021 real literal 0.0 missing kind suffix
+  1257:31 C021 real literal 0.0 missing kind suffix
+  1261:27 C021 real literal 0.0 missing kind suffix
+  1266:35 C021 real literal 1.e-7 missing kind suffix
+  1266:42 C021 real literal 0.5 missing kind suffix
+  1268:31 C021 real literal 1.e-7 missing kind suffix
+  1321:87 C021 real literal 1.e-12 missing kind suffix
+  1369:45 C021 real literal 35. missing kind suffix
+  1467:5  S201 'implicit none' set on the enclosing module
+
+fprettify-ccpp-framework/module_mp_tempo_utils_v2.F90:
+   10:3  C132 module 'module_mp_tempo_utils_v2' has default `public` accessibility
+   19:3  S221 Function missing result() specifier
+   19:13 C022 real has implicit kind
+   22:5  C022 real has implicit kind
+   23:5  S071 variable declaration missing '::'
+   24:5  S071 variable declaration missing '::'
+   24:5  C022 real has implicit kind
+   25:5  S071 variable declaration missing '::'
+   34:5  C022 real has implicit kind
+   34:47 MOD011 Array literal uses old-style syntax: prefer `[...]`
+   35:39 C021 real literal 5.92779 missing kind suffix
+   35:48 C021 real literal 6.26422 missing kind suffix
+   35:57 C021 real literal 6.61973 missing kind suffix
+   35:66 C021 real literal 6.99539 missing kind suffix
+   35:75 C021 real literal 7.39234 missing kind suffix
+   36:39 C021 real literal 7.81177 missing kind suffix
+   36:48 C021 real literal 8.25496 missing kind suffix
+   36:57 C021 real literal 8.72323 missing kind suffix
+   36:66 C021 real literal 9.21800 missing kind suffix
+   36:75 C021 real literal 9.74075 missing kind suffix
+   36:84 C021 real literal 10.2930 missing kind suffix
+   37:39 C021 real literal 10.8765 missing kind suffix
+   37:48 C021 real literal 11.4929 missing kind suffix
+   37:57 C021 real literal 12.1440 missing kind suffix
+   37:66 C021 real literal 12.8317 missing kind suffix
+   37:75 C021 real literal 13.5581 missing kind suffix
+   37:84 C021 real literal 14.2319 missing kind suffix
+   38:39 C021 real literal 15.0351 missing kind suffix
+   38:48 C021 real literal 15.8799 missing kind suffix
+   38:57 C021 real literal 16.7674 missing kind suffix
+   38:66 C021 real literal 17.6986 missing kind suffix
+   38:75 C021 real literal 18.6744 missing kind suffix
+   38:84 C021 real literal 19.6955 missing kind suffix
+   39:39 C021 real literal 20.7623 missing kind suffix
+   39:48 C021 real literal 21.8757 missing kind suffix
+   39:57 C021 real literal 23.0364 missing kind suffix
+   39:66 C021 real literal 24.2452 missing kind suffix
+   39:75 C021 real literal 25.5034 missing kind suffix
+   39:84 C021 real literal 26.8125 missing kind suffix
+   40:39 C021 real literal 27.7895 missing kind suffix
+   40:48 C021 real literal 28.6450 missing kind suffix
+   40:57 C021 real literal 29.4167 missing kind suffix
+   40:66 C021 real literal 30.1088 missing kind suffix
+   40:75 C021 real literal 30.7306 missing kind suffix
+   40:84 C021 real literal 31.2943 missing kind suffix
+   41:39 C021 real literal 31.8151 missing kind suffix
+   41:48 C021 real literal 32.3077 missing kind suffix
+   41:57 C021 real literal 32.7870 missing kind suffix
+   41:66 C021 real literal 33.2657 missing kind suffix
+   41:75 C021 real literal 33.7540 missing kind suffix
+   41:84 C021 real literal 34.2601 missing kind suffix
+   42:39 C021 real literal 34.7892 missing kind suffix
+   42:48 C021 real literal 35.3442 missing kind suffix
+   42:57 C021 real literal 35.9255 missing kind suffix
+   42:66 C021 real literal 36.5316 missing kind suffix
+   42:75 C021 real literal 37.1602 missing kind suffix
+   42:84 C021 real literal 37.8078 missing kind suffix
+   43:39 C021 real literal 38.4720 missing kind suffix
+   43:48 C021 real literal 39.1508 missing kind suffix
+   43:57 C021 real literal 39.8442 missing kind suffix
+   43:66 C021 real literal 40.5552 missing kind suffix
+   43:75 C021 real literal 41.2912 missing kind suffix
+   43:84 C021 real literal 42.0635 missing kind suffix
+   44:39 C021 real literal 42.8876 missing kind suffix
+   44:48 C021 real literal 43.7863 missing kind suffix
+   44:57 C021 real literal 44.7853 missing kind suffix
+   44:66 C021 real literal 45.9170 missing kind suffix
+   44:75 C021 real literal 47.2165 missing kind suffix
+   44:84 C021 real literal 48.7221 missing kind suffix
+   45:39 C021 real literal 50.4710 missing kind suffix
+   45:48 C021 real literal 52.4980 missing kind suffix
+   45:57 C021 real literal 54.8315 missing kind suffix
+   45:66 C021 real literal 57.4898 missing kind suffix
+   45:75 C021 real literal 60.4785 missing kind suffix
+   45:84 C021 real literal 63.7898 missing kind suffix
+   46:39 C021 real literal 65.5604 missing kind suffix
+   46:48 C021 real literal 71.2885 missing kind suffix
+   46:57 C021 real literal 75.4113 missing kind suffix
+   46:66 C021 real literal 79.7368 missing kind suffix
+   46:75 C021 real literal 84.2351 missing kind suffix
+   46:84 C021 real literal 88.8833 missing kind suffix
+   47:39 C021 real literal 93.6658 missing kind suffix
+   47:48 C021 real literal 98.5739 missing kind suffix
+   47:57 C021 real literal 103.603 missing kind suffix
+   47:66 C021 real literal 108.752 missing kind suffix
+   47:75 C021 real literal 114.025 missing kind suffix
+   47:84 C021 real literal 119.424 missing kind suffix
+   48:39 C021 real literal 124.954 missing kind suffix
+   48:48 C021 real literal 130.630 missing kind suffix
+   48:57 C021 real literal 136.457 missing kind suffix
+   48:66 C021 real literal 142.446 missing kind suffix
+   48:75 C021 real literal 148.608 missing kind suffix
+   48:84 C021 real literal 154.956 missing kind suffix
+   49:39 C021 real literal 161.503 missing kind suffix
+   49:48 C021 real literal 168.262 missing kind suffix
+   49:57 C021 real literal 175.248 missing kind suffix
+   49:66 C021 real literal 182.473 missing kind suffix
+   49:75 C021 real literal 189.952 missing kind suffix
+   49:84 C021 real literal 197.699 missing kind suffix
+   50:39 C021 real literal 205.728 missing kind suffix
+   50:48 C021 real literal 214.055 missing kind suffix
+   50:57 C021 real literal 222.694 missing kind suffix
+   50:66 C021 real literal 231.661 missing kind suffix
+   50:75 C021 real literal 240.971 missing kind suffix
+   50:84 C021 real literal 250.639 missing kind suffix
+   63:26 C021 real literal 179. missing kind suffix
+   66:31 C021 real literal 1. missing kind suffix
+   67:13 C021 real literal 2. missing kind suffix
+   67:24 C021 real literal 1.e-6 missing kind suffix
+   79:14 C021 real literal 3.0 missing kind suffix
+   95:3  S221 Function missing result() specifier
+   95:13 C022 real has implicit kind
+   99:5  C022 real has implicit kind
+  101:5  C022 real has implicit kind
+  101:49 MOD011 Array literal uses old-style syntax: prefer `[...]`
+  104:5  C022 real has implicit kind
+  114:18 C021 real literal 99.e6 missing kind suffix
+  114:36 C021 real literal 5.e10 missing kind suffix
+  115:28 C021 real literal 2.5e10 missing kind suffix
+  117:14 C021 real literal 1. missing kind suffix
+  117:31 C021 real literal 1.e-9 missing kind suffix
+  117:38 C021 real literal 10. missing kind suffix
+  117:46 C021 real literal 1. missing kind suffix
+  118:12 C021 real literal 30. missing kind suffix
+  118:21 C021 real literal 20. missing kind suffix
+  118:25 C021 real literal 9. missing kind suffix
+  118:31 C021 real literal 1.e-6 missing kind suffix
+  128:3  S221 Function missing result() specifier
+  128:13 C022 real has implicit kind
+  130:5  S201 'implicit none' set on the enclosing module
+  132:5  C022 real has implicit kind
+  151:17 C021 real literal 271.15 missing kind suffix
+  153:20 C021 real literal 271.15 missing kind suffix
+  153:40 C021 real literal 273.15 missing kind suffix
+  154:12 C021 real literal 8. missing kind suffix
+  154:20 C021 real literal 279.15 missing kind suffix
+  157:36 C021 real literal 6.0 missing kind suffix
+  158:20 C021 real literal 6.0 missing kind suffix
+
+fprettify-ccpp-framework/mp_tempo.F90:
+  137:35 C021 real literal 1.0e-10 missing kind suffix
+  151:12 C021 real literal 1.0 missing kind suffix
+  162:28 C021 real literal 1000.0 missing kind suffix
+  163:20 C021 real literal 0.8 missing kind suffix
+  164:32 C021 real literal 2500.0 missing kind suffix
+  165:20 C021 real literal 0.01 missing kind suffix
+  167:20 C021 real literal 0.8 missing kind suffix
+  167:42 C021 real literal 0.001 missing kind suffix
+  167:50 C021 real literal 1.0 missing kind suffix
+  169:21 C021 real literal 1.0 missing kind suffix
+  170:74 C021 real literal 1000. missing kind suffix
+  172:36 C021 real literal 0.000196 missing kind suffix
+  172:48 C021 real literal 50. missing kind suffix
+  174:76 C021 real literal 1000. missing kind suffix
+  191:38 C021 real literal 0.000196 missing kind suffix
+  191:50 C021 real literal 5. missing kind suffix
+  203:28 C021 real literal 1000.0 missing kind suffix
+  204:20 C021 real literal 0.8 missing kind suffix
+  205:32 C021 real literal 2500.0 missing kind suffix
+  206:20 C021 real literal 0.01 missing kind suffix
+  208:20 C021 real literal 0.8 missing kind suffix
+  208:42 C021 real literal 0.001 missing kind suffix
+  208:50 C021 real literal 1.0 missing kind suffix
+  210:20 C021 real literal 1.0 missing kind suffix
+  211:72 C021 real literal 1000. missing kind suffix
+  214:74 C021 real literal 1000. missing kind suffix
+  230:22 C021 real literal 0.0 missing kind suffix
+  231:22 C021 real literal 0.0 missing kind suffix
+  231:42 C021 real literal 0.01 missing kind suffix
+  366:16 C081 'itimestep' is initialised in its declaration and has no explicit `save` or `parameter` attribute
+  510:23 C021 real literal 0.0 missing kind suffix
+  511:26 C021 real literal 0.0 missing kind suffix
+  512:26 C021 real literal 0.0 missing kind suffix
+  513:31 C021 real literal 0.0 missing kind suffix
+  514:25 C021 real literal 0.0 missing kind suffix
+  515:26 C021 real literal 0.0 missing kind suffix
+  516:26 C021 real literal 0.0 missing kind suffix
+  517:26 C021 real literal 0.0 missing kind suffix
+  518:26 C021 real literal 0.0 missing kind suffix
+
+fprettify-ccpp-framework/mp_tempo_condensation.F90:
+   98:34 C021 real literal 1.e-10 missing kind suffix
+  103:45 C021 real literal 0.608 missing kind suffix
+  103:73 C021 real literal 1. missing kind suffix
+  131:32 C021 real literal 1. missing kind suffix
+  133:21 C021 real literal 2.5e6 missing kind suffix
+  133:30 C021 real literal 2106.0 missing kind suffix
+  133:39 C021 real literal 4218.0 missing kind suffix
+  134:23 C021 real literal 5.69 missing kind suffix
+  134:30 C021 real literal 0.0168 missing kind suffix
+  134:63 C021 real literal 1.0e-5 missing kind suffix
+  134:72 C021 real literal 418.936 missing kind suffix
+  135:22 C021 real literal 2.11e-5 missing kind suffix
+  135:54 C021 real literal 1.94 missing kind suffix
+  135:62 C021 real literal 101325. missing kind suffix
+  136:20 C021 real literal 1. missing kind suffix
+  136:30 C021 real literal 1. missing kind suffix
+  136:33 C021 real literal 0.887 missing kind suffix
+  137:51 C021 real literal 1. missing kind suffix
+  137:61 C021 real literal 1. missing kind suffix
+  137:82 C021 real literal 1. missing kind suffix
+  140:20 C021 real literal 1. missing kind suffix
+  141:52 C021 real literal 1. missing kind suffix
+  144:69 C021 real literal 1. missing kind suffix
+  152:45 C021 real literal 1.e-6 missing kind suffix
+  153:54 C021 real literal 0.99 missing kind suffix
+  175:34 C021 real literal 1.e-10 missing kind suffix
+  175:78 C021 real literal 1. missing kind suffix
+  177:74 C021 real literal 1. missing kind suffix
+  178:45 C021 real literal 0.608 missing kind suffix
+  178:73 C021 real literal 1. missing kind suffix
+
+fprettify-ccpp-framework/mp_tempo_post.F90:
+   22:5  S201 'implicit none' set on the enclosing module
+   57:5  S201 'implicit none' set on the enclosing module
+  106:18 C032 Magic unit '0' in IO statement
+  117:14 C032 Magic unit '0' in IO statement
+  129:5  S201 'implicit none' set on the enclosing module
+
+fprettify-ccpp-framework/tempo_v3/module_mp_tempo_cfgs.F90:
+  40:3  S061 end statement should be named.
+  48:3  S061 end statement should be named.
+  52:3  S221 Function missing result() specifier
+  52:3  C022 real has implicit kind
+  56:5  C022 real has implicit kind
+  66:43 C183 'iostat' used without 'iomsg'.
+
+fprettify-ccpp-framework/tempo_v3/module_mp_tempo_diags.F90:
+   51:20 C021 real literal 0.1 missing kind suffix
+  403:45 C021 real literal 0.0005 missing kind suffix
+  418:40 C142 'exit' statement in unlabelled 'do' loop
+
+fprettify-ccpp-framework/tempo_v3/module_mp_tempo_driver.F90:
+   35:3  S061 end statement should be named.
+  567:26 C183 'iostat' used without 'iomsg'.
+  596:26 C183 'iostat' used without 'iomsg'.
+  630:26 C183 'iostat' used without 'iomsg'.
+  660:26 C183 'iostat' used without 'iomsg'.
+  742:53 MOD011 Array literal uses old-style syntax: prefer `[...]`
+  743:53 MOD011 Array literal uses old-style syntax: prefer `[...]`
+
+fprettify-ccpp-framework/tempo_v3/module_mp_tempo_main.F90:
+    44:3  S061 end statement should be named.
+    63:3  S061 end statement should be named.
+   361:20 C021 real literal 0.1 missing kind suffix
+   512:20 C021 real literal 0.1 missing kind suffix
+   786:20 C021 real literal 0.1 missing kind suffix
+  1460:14 C021 real literal 1. missing kind suffix
+  2103:41 C021 real literal 0.5 missing kind suffix
+  2112:46 C021 real literal 0.99 missing kind suffix
+  2250:30 C021 real literal 0.15 missing kind suffix
+  2252:30 C021 real literal 0.15 missing kind suffix
+  2399:59 C021 real literal 2. missing kind suffix
+  2533:12 C021 real literal 1. missing kind suffix
+  2565:12 C021 real literal 1. missing kind suffix
+  2858:25 C021 real literal 2. missing kind suffix
+  2907:56 C021 real literal 1. missing kind suffix
+  2939:56 C021 real literal 1. missing kind suffix
+  2941:18 C021 real literal 1. missing kind suffix
+  2957:50 C021 real literal 0.1 missing kind suffix
+  3055:20 C021 real literal 1. missing kind suffix
+
+fprettify-ccpp-framework/tempo_v3/module_mp_tempo_params.F90:
+   18:3  C132 module 'module_mp_tempo_params' has default `public` accessibility
+   56:33 C021 real literal 1493.9 missing kind suffix
+  577:24 C021 real literal 2. missing kind suffix
+  817:5  C152 Line continuation in inline if-statement is misleading
+
+fprettify-ccpp-framework/tempo_v3/module_mp_tempo_tables.F90:
+  118:5  C043 file opened without action specifier
+  119:11 C183 'iostat' used without 'iomsg'.
+  225:37 MOD011 Array literal uses old-style syntax: prefer `[...]`
+  226:37 MOD011 Array literal uses old-style syntax: prefer `[...]`
+  227:37 MOD011 Array literal uses old-style syntax: prefer `[...]`
+  228:37 MOD011 Array literal uses old-style syntax: prefer `[...]`
+  229:37 MOD011 Array literal uses old-style syntax: prefer `[...]`
+  230:37 MOD011 Array literal uses old-style syntax: prefer `[...]`
+  231:37 MOD011 Array literal uses old-style syntax: prefer `[...]`
+  232:37 MOD011 Array literal uses old-style syntax: prefer `[...]`
+  233:37 MOD011 Array literal uses old-style syntax: prefer `[...]`
+  234:37 MOD011 Array literal uses old-style syntax: prefer `[...]`
+  235:37 MOD011 Array literal uses old-style syntax: prefer `[...]`
+  236:37 MOD011 Array literal uses old-style syntax: prefer `[...]`
+  239:43 MOD011 Array literal uses old-style syntax: prefer `[...]`
+  240:43 MOD011 Array literal uses old-style syntax: prefer `[...]`
+  241:43 MOD011 Array literal uses old-style syntax: prefer `[...]`
+  242:43 MOD011 Array literal uses old-style syntax: prefer `[...]`
+  243:43 MOD011 Array literal uses old-style syntax: prefer `[...]`
+  244:43 MOD011 Array literal uses old-style syntax: prefer `[...]`
+  245:43 MOD011 Array literal uses old-style syntax: prefer `[...]`
+  246:43 MOD011 Array literal uses old-style syntax: prefer `[...]`
+  247:43 MOD011 Array literal uses old-style syntax: prefer `[...]`
+  248:43 MOD011 Array literal uses old-style syntax: prefer `[...]`
+  249:43 MOD011 Array literal uses old-style syntax: prefer `[...]`
+  250:43 MOD011 Array literal uses old-style syntax: prefer `[...]`
+  293:5  C043 file opened without action specifier
+  294:11 C183 'iostat' used without 'iomsg'.
+  386:36 MOD011 Array literal uses old-style syntax: prefer `[...]`
+  387:36 MOD011 Array literal uses old-style syntax: prefer `[...]`
+  388:36 MOD011 Array literal uses old-style syntax: prefer `[...]`
+  389:36 MOD011 Array literal uses old-style syntax: prefer `[...]`
+  390:36 MOD011 Array literal uses old-style syntax: prefer `[...]`
+  393:41 MOD011 Array literal uses old-style syntax: prefer `[...]`
+  394:41 MOD011 Array literal uses old-style syntax: prefer `[...]`
+  395:41 MOD011 Array literal uses old-style syntax: prefer `[...]`
+  396:41 MOD011 Array literal uses old-style syntax: prefer `[...]`
+  397:41 MOD011 Array literal uses old-style syntax: prefer `[...]`
+  432:5  C043 file opened without action specifier
+  433:11 C183 'iostat' used without 'iomsg'.
+  571:29 C021 real literal 1.5 missing kind suffix
+  772:44 C142 'exit' statement in unlabelled 'do' loop
+  794:35 C142 'exit' statement in unlabelled 'do' loop
+
+fprettify-ccpp-framework/tempo_v3/module_mp_tempo_utils.F90:
+  200:10 C021 real literal 10.0 missing kind suffix
+  210:10 C021 real literal 10.0 missing kind suffix
+  232:10 C021 real literal 10.0 missing kind suffix
+  245:10 C021 real literal 10.0 missing kind suffix
+  258:10 C021 real literal 10.0 missing kind suffix
+  271:10 C021 real literal 10.0 missing kind suffix
+  297:24 C021 real literal 0.15 missing kind suffix
+  303:12 C021 real literal .622 missing kind suffix
+  323:24 C021 real literal 0.15 missing kind suffix
+  324:12 C021 real literal .622 missing kind suffix
+  386:45 C021 real literal 1. missing kind suffix
+  386:54 C021 real literal 1. missing kind suffix
+  416:51 C021 real literal 9. missing kind suffix
+  425:45 C021 real literal 1. missing kind suffix
+  425:54 C021 real literal 1. missing kind suffix
+  453:34 C021 real literal 1. missing kind suffix
+  457:38 C021 real literal 5. missing kind suffix
+  467:52 C021 real literal 2.0 missing kind suffix
+
+fortitude: 15 files scanned.
+Number of errors: 451
+
+For more information about specific rules, run:
+
+    fortitude explain X001,Y002,...
+
+
+=== fortitude.toml: statistics ===
+warning: Syntax errors detected in file: fprettify-ccpp-framework/tempo_v3/module_mp_tempo_driver.F90. Discarding subsequent violations from the AST and all fixes.
+warning: Syntax errors detected in file: fprettify-ccpp-framework/tempo_v3/module_mp_tempo_tables.F90. Discarding subsequent violations from the AST and all fixes.
+943	S263   	bad-array-declaration
+ 74	C101   	missing-default-pointer-initalisation
+ 40	S231   	keywords-missing-space
+ 13	C031   	magic-number-in-array-size
+ 12	C072   	assumed-size-character-intent
+ 12	S902   	too-many-arguments
+ 10	S901   	too-complex
+  6	S241   	bad-quote-string
+  5	C121   	use-all
+  3	MOD001 	double-precision
+  3	S001   	line-too-long
+  3	S251   	useless-return
+  3	S252   	superfluous-else-return
+  3	S254   	superfluous-else-exit
+  2	C181   	unchecked-stat
+  2	E001   	syntax-error
+  2	MOD002 	double-precision-literal
+  2	OB031  	specific-name
+  2	PORT001	non-portable-io-unit
+  1	C011   	missing-default-case
+  1	C122   	missing-intrinsic
+  1	C131   	missing-accessibility-statement
+fortitude: 15 files scanned.
+Number of errors: 1143
+
+For more information about specific rules, run:
+
+    fortitude explain X001,Y002,...
+
+
+=== fortitude.toml: violations ===
+warning: Syntax errors detected in file: fprettify-ccpp-framework/tempo_v3/module_mp_tempo_tables.F90. Discarding subsequent violations from the AST and all fixes.
+warning: Syntax errors detected in file: fprettify-ccpp-framework/tempo_v3/module_mp_tempo_driver.F90. Discarding subsequent violations from the AST and all fixes.
+fprettify-ccpp-framework/module_mp_tempo.F90:
+     3:1  C131 module 'module_mp_tempo' missing default accessibility statement
+     6:3  C121 'use' statement missing 'only' clause
+    11:3  C121 'use' statement missing 'only' clause
+    19:3  S901 cyclomatic complexity of 141, exceeds maximum 20
+    28:19 C072 character 'errmsg' has assumed size but does not have `intent(in)`
+   578:3  S901 cyclomatic complexity of 140, exceeds maximum 20
+   578:36 S902 Too many arguments in procedure `tempo_3d_to_1d_driver` (118 > 20)
+   625:7  S263 Bad declaration of array
+   625:11 S263 Bad declaration of array
+   625:15 S263 Bad declaration of array
+   625:19 S263 Bad declaration of array
+   625:23 S263 Bad declaration of array
+   625:27 S263 Bad declaration of array
+   625:31 S263 Bad declaration of array
+   625:35 S263 Bad declaration of array
+   627:7  S263 Bad declaration of array
+   627:11 S263 Bad declaration of array
+   629:7  S263 Bad declaration of array
+   631:7  S263 Bad declaration of array
+   631:11 S263 Bad declaration of array
+   631:17 S263 Bad declaration of array
+   631:23 S263 Bad declaration of array
+   631:27 S263 Bad declaration of array
+   632:68 S263 Bad declaration of array
+   632:76 S263 Bad declaration of array
+   633:57 S263 Bad declaration of array
+   635:7  S263 Bad declaration of array
+   635:17 S263 Bad declaration of array
+   635:25 S263 Bad declaration of array
+   636:70 S263 Bad declaration of array
+   636:77 S263 Bad declaration of array
+   638:56 S263 Bad declaration of array
+   639:53 S263 Bad declaration of array
+   640:53 S263 Bad declaration of array
+   641:62 S263 Bad declaration of array
+   645:7  S263 Bad declaration of array
+   645:10 S263 Bad declaration of array
+   645:13 S263 Bad declaration of array
+   647:7  S263 Bad declaration of array
+   647:15 S263 Bad declaration of array
+   647:24 S263 Bad declaration of array
+   649:7  S263 Bad declaration of array
+   649:15 S263 Bad declaration of array
+   650:7  S263 Bad declaration of array
+   650:14 S263 Bad declaration of array
+   651:7  S263 Bad declaration of array
+   651:18 S263 Bad declaration of array
+   653:7  S263 Bad declaration of array
+   655:7  S263 Bad declaration of array
+   657:7  S263 Bad declaration of array
+   670:7  S263 Bad declaration of array
+   671:7  S263 Bad declaration of array
+   671:17 S263 Bad declaration of array
+   671:27 S263 Bad declaration of array
+   672:7  S263 Bad declaration of array
+   672:19 S263 Bad declaration of array
+   673:7  S263 Bad declaration of array
+   673:19 S263 Bad declaration of array
+   673:31 S263 Bad declaration of array
+   674:7  S263 Bad declaration of array
+   674:19 S263 Bad declaration of array
+   674:29 S263 Bad declaration of array
+   675:7  S263 Bad declaration of array
+   675:17 S263 Bad declaration of array
+   675:27 S263 Bad declaration of array
+   675:37 S263 Bad declaration of array
+   676:7  S263 Bad declaration of array
+   676:17 S263 Bad declaration of array
+   677:7  S263 Bad declaration of array
+   677:17 S263 Bad declaration of array
+   678:7  S263 Bad declaration of array
+   678:19 S263 Bad declaration of array
+   678:31 S263 Bad declaration of array
+   679:7  S263 Bad declaration of array
+   679:17 S263 Bad declaration of array
+   680:7  S263 Bad declaration of array
+   680:17 S263 Bad declaration of array
+   680:27 S263 Bad declaration of array
+   680:34 S263 Bad declaration of array
+   681:7  S263 Bad declaration of array
+   681:15 S263 Bad declaration of array
+   681:23 S263 Bad declaration of array
+   681:31 S263 Bad declaration of array
+   681:39 S263 Bad declaration of array
+   682:7  S263 Bad declaration of array
+   682:15 S263 Bad declaration of array
+   682:23 S263 Bad declaration of array
+   686:7  S263 Bad declaration of array
+   686:13 S263 Bad declaration of array
+   686:19 S263 Bad declaration of array
+   686:25 S263 Bad declaration of array
+   686:31 S263 Bad declaration of array
+   686:37 S263 Bad declaration of array
+   686:43 S263 Bad declaration of array
+   687:7  S263 Bad declaration of array
+   687:13 S263 Bad declaration of array
+   687:19 S263 Bad declaration of array
+   687:25 S263 Bad declaration of array
+   687:31 S263 Bad declaration of array
+   687:39 S263 Bad declaration of array
+   688:7  S263 Bad declaration of array
+   688:12 S263 Bad declaration of array
+   688:17 S263 Bad declaration of array
+   688:22 S263 Bad declaration of array
+   688:28 S263 Bad declaration of array
+   688:33 S263 Bad declaration of array
+   688:38 S263 Bad declaration of array
+   688:45 S263 Bad declaration of array
+   692:7  S263 Bad declaration of array
+   693:7  S263 Bad declaration of array
+   693:18 S263 Bad declaration of array
+   693:29 S263 Bad declaration of array
+   694:7  S263 Bad declaration of array
+   694:20 S263 Bad declaration of array
+   695:7  S263 Bad declaration of array
+   695:20 S263 Bad declaration of array
+   695:33 S263 Bad declaration of array
+   696:7  S263 Bad declaration of array
+   696:20 S263 Bad declaration of array
+   696:31 S263 Bad declaration of array
+   697:7  S263 Bad declaration of array
+   697:18 S263 Bad declaration of array
+   697:29 S263 Bad declaration of array
+   697:40 S263 Bad declaration of array
+   698:7  S263 Bad declaration of array
+   698:18 S263 Bad declaration of array
+   699:7  S263 Bad declaration of array
+   699:18 S263 Bad declaration of array
+   700:7  S263 Bad declaration of array
+   700:20 S263 Bad declaration of array
+   700:33 S263 Bad declaration of array
+   701:7  S263 Bad declaration of array
+   701:18 S263 Bad declaration of array
+   702:7  S263 Bad declaration of array
+   702:18 S263 Bad declaration of array
+   702:29 S263 Bad declaration of array
+   702:36 S263 Bad declaration of array
+   703:7  S263 Bad declaration of array
+   703:15 S263 Bad declaration of array
+   703:23 S263 Bad declaration of array
+   703:31 S263 Bad declaration of array
+   703:39 S263 Bad declaration of array
+   704:7  S263 Bad declaration of array
+   704:15 S263 Bad declaration of array
+   704:23 S263 Bad declaration of array
+   706:37 S263 Bad declaration of array
+   706:46 S263 Bad declaration of array
+   706:55 S263 Bad declaration of array
+   708:46 S263 Bad declaration of array
+   708:54 S263 Bad declaration of array
+   708:62 S263 Bad declaration of array
+   708:70 S263 Bad declaration of array
+   726:19 C072 character 'errmsg' has assumed size but does not have `intent(in)`
+   742:11 S252 Unnecessary else after `return` statement
+   758:11 S252 Unnecessary else after `return` statement
+   771:11 S252 Unnecessary else after `return` statement
+   902:9  C011 Missing default case may not handle all values
+  1203:13 S231 Missing space in 'elseif'
+  1212:13 S231 Missing space in 'elseif'
+  1221:13 S231 Missing space in 'elseif'
+  1230:13 S231 Missing space in 'elseif'
+  1239:13 S231 Missing space in 'elseif'
+  1248:13 S231 Missing space in 'elseif'
+  1257:13 S231 Missing space in 'elseif'
+  1465:3  S901 cyclomatic complexity of 33, exceeds maximum 20
+
+fprettify-ccpp-framework/module_mp_tempo_utils_v2.F90:
+   25:5  MOD001 Use of 'double precision' is discouraged
+   34:21 C031 Magic number in array size, consider replacing 95 with named `parameter`
+   34:39 S263 Bad declaration of array
+   91:5  S251 useless `return` statement`
+  101:21 C031 Magic number in array size, consider replacing 15 with named `parameter`
+  101:39 S263 Bad declaration of array
+  103:5  MOD001 Use of 'double precision' is discouraged
+  120:15 MOD002 Use of 'd' exponentiation in '4.0d0' is discouraged
+  124:5  S251 useless `return` statement`
+  133:5  MOD001 Use of 'double precision' is discouraged
+  153:5  S231 Missing space in 'elseif'
+  161:5  S251 useless `return` statement`
+
+fprettify-ccpp-framework/mp_tempo.F90:
+    8:3   C121 'use' statement missing 'only' clause
+   30:3   S901 cyclomatic complexity of 39, exceeds maximum 20
+   30:28  S902 Too many arguments in procedure `mp_tempo_init` (34 > 20)
+   72:19  C072 character 'errmsg' has assumed size but does not have `intent(in)`
+  100:32  S241 String uses double quotes but single quotes preferred
+  114:133 S001 line length of 146, exceeds maximum 132
+  126:133 S001 line length of 183, exceeds maximum 132
+  164:11  S231 Missing space in 'elseif'
+  169:27  OB031 deprecated type-specific function 'ALOG'
+  205:11  S231 Missing space in 'elseif'
+  210:26  OB031 deprecated type-specific function 'ALOG'
+  250:27  S902 Too many arguments in procedure `mp_tempo_run` (57 > 20)
+  326:19  C072 character 'errmsg' has assumed size but does not have `intent(in)`
+  585:19  C072 character 'errmsg' has assumed size but does not have `intent(in)`
+
+fprettify-ccpp-framework/mp_tempo_condensation.F90:
+    8:3  C121 'use' statement missing 'only' clause
+   29:19 C072 character 'errmsg' has assumed size but does not have `intent(in)`
+   39:40 S902 Too many arguments in procedure `mp_tempo_condensation_run` (27 > 20)
+   79:19 C072 character 'errmsg' has assumed size but does not have `intent(in)`
+  190:19 C072 character 'errmsg' has assumed size but does not have `intent(in)`
+
+fprettify-ccpp-framework/mp_tempo_post.F90:
+   28:19 C072 character 'errmsg' has assumed size but does not have `intent(in)`
+   62:53 S263 Bad declaration of array
+   63:56 S263 Bad declaration of array
+   64:53 S263 Bad declaration of array
+   70:19 C072 character 'errmsg' has assumed size but does not have `intent(in)`
+   74:51 S263 Bad declaration of array
+  106:18 PORT001 Non-portable unit '0' in 'write' statement
+  106:39 S241 String uses double quotes but single quotes preferred
+  117:14 PORT001 Non-portable unit '0' in 'write' statement
+  117:37 S241 String uses double quotes but single quotes preferred
+  117:85 S241 String uses double quotes but single quotes preferred
+  118:35 S241 String uses double quotes but single quotes preferred
+  132:19 C072 character 'errmsg' has assumed size but does not have `intent(in)`
+
+fprettify-ccpp-framework/tempo_v3/module_mp_tempo_aerosols.F90:
+   18:43 S263 Bad declaration of array
+   19:46 S263 Bad declaration of array
+   32:5  S231 Missing space in 'elseif'
+   48:43 S263 Bad declaration of array
+   49:46 S263 Bad declaration of array
+   50:44 S263 Bad declaration of array
+   62:5  S231 Missing space in 'elseif'
+   96:5  S231 Missing space in 'elseif'
+  100:5  S231 Missing space in 'elseif'
+
+fprettify-ccpp-framework/tempo_v3/module_mp_tempo_cfgs.F90:
+  27:133 S001 line length of 206, exceeds maximum 132
+
+fprettify-ccpp-framework/tempo_v3/module_mp_tempo_diags.F90:
+   20:43 S263 Bad declaration of array
+   20:49 S263 Bad declaration of array
+   20:53 S263 Bad declaration of array
+   21:43 S263 Bad declaration of array
+   21:50 S263 Bad declaration of array
+   22:42 S263 Bad declaration of array
+   22:48 S263 Bad declaration of array
+   22:54 S263 Bad declaration of array
+   23:44 S263 Bad declaration of array
+   23:51 S263 Bad declaration of array
+   23:58 S263 Bad declaration of array
+   24:25 C031 Magic number in array size, consider replacing 15 with named `parameter`
+   24:43 S263 Bad declaration of array
+   69:42 S263 Bad declaration of array
+   69:48 S263 Bad declaration of array
+   69:54 S263 Bad declaration of array
+   70:43 S263 Bad declaration of array
+   70:49 S263 Bad declaration of array
+   70:53 S263 Bad declaration of array
+   70:57 S263 Bad declaration of array
+   70:61 S263 Bad declaration of array
+   70:65 S263 Bad declaration of array
+   71:43 S263 Bad declaration of array
+   71:50 S263 Bad declaration of array
+   71:56 S263 Bad declaration of array
+   71:62 S263 Bad declaration of array
+   71:68 S263 Bad declaration of array
+   72:42 S263 Bad declaration of array
+   73:44 S263 Bad declaration of array
+  126:43 S263 Bad declaration of array
+  127:42 S263 Bad declaration of array
+  127:48 S263 Bad declaration of array
+  127:54 S263 Bad declaration of array
+  154:27 MOD002 Use of 'd' exponentiation in '0.02164740d0' is discouraged
+  212:44 S263 Bad declaration of array
+  213:42 S263 Bad declaration of array
+  261:44 S263 Bad declaration of array
+  262:42 S263 Bad declaration of array
+  397:43 S263 Bad declaration of array
+  397:48 S263 Bad declaration of array
+  397:52 S263 Bad declaration of array
+  398:43 S263 Bad declaration of array
+  399:42 S263 Bad declaration of array
+  400:44 S263 Bad declaration of array
+  423:9  S231 Missing space in 'elseif'
+
+fprettify-ccpp-framework/tempo_v3/module_mp_tempo_driver.F90:
+   20:47 S263 Bad declaration of array
+   21:47 S263 Bad declaration of array
+   22:47 S263 Bad declaration of array
+   23:47 S263 Bad declaration of array
+   24:47 S263 Bad declaration of array
+   25:47 S263 Bad declaration of array
+   26:47 S263 Bad declaration of array
+   27:47 S263 Bad declaration of array
+   28:50 S263 Bad declaration of array
+   29:50 S263 Bad declaration of array
+   30:50 S263 Bad declaration of array
+   31:50 S263 Bad declaration of array
+   32:50 S263 Bad declaration of array
+   33:50 S263 Bad declaration of array
+   34:50 S263 Bad declaration of array
+   43:3  S901 cyclomatic complexity of 30, exceeds maximum 20
+  193:3  S901 cyclomatic complexity of 82, exceeds maximum 20
+  193:24 S902 Too many arguments in procedure `tempo_run` (52 > 20)
+  213:80 S263 Bad declaration of array
+  214:80 S263 Bad declaration of array
+  216:67 S263 Bad declaration of array
+  217:67 S263 Bad declaration of array
+  218:67 S263 Bad declaration of array
+  219:77 S263 Bad declaration of array
+  221:70 S263 Bad declaration of array
+  223:70 S263 Bad declaration of array
+  225:70 S263 Bad declaration of array
+  227:70 S263 Bad declaration of array
+  229:70 S263 Bad declaration of array
+  230:70 S263 Bad declaration of array
+  232:70 S263 Bad declaration of array
+  234:70 S263 Bad declaration of array
+  237:80 S263 Bad declaration of array
+  239:80 S263 Bad declaration of array
+  241:80 S263 Bad declaration of array
+  243:80 S263 Bad declaration of array
+  245:80 S263 Bad declaration of array
+  247:67 S263 Bad declaration of array
+  251:80 S263 Bad declaration of array
+  252:80 S263 Bad declaration of array
+  253:77 S263 Bad declaration of array
+  254:77 S263 Bad declaration of array
+  255:77 S263 Bad declaration of array
+  256:77 S263 Bad declaration of array
+  257:77 S263 Bad declaration of array
+  258:77 S263 Bad declaration of array
+  259:77 S263 Bad declaration of array
+  260:77 S263 Bad declaration of array
+  263:37 S263 Bad declaration of array
+  264:37 S263 Bad declaration of array
+  265:37 S263 Bad declaration of array
+  266:37 S263 Bad declaration of array
+  267:37 S263 Bad declaration of array
+  268:37 S263 Bad declaration of array
+  269:37 S263 Bad declaration of array
+  270:37 S263 Bad declaration of array
+  271:37 S263 Bad declaration of array
+  272:37 S263 Bad declaration of array
+  273:37 S263 Bad declaration of array
+  274:37 S263 Bad declaration of array
+  276:44 S263 Bad declaration of array
+  277:44 S263 Bad declaration of array
+  279:44 S263 Bad declaration of array
+  281:44 S263 Bad declaration of array
+  282:44 S263 Bad declaration of array
+  285:44 S263 Bad declaration of array
+  286:44 S263 Bad declaration of array
+  287:44 S263 Bad declaration of array
+  288:44 S263 Bad declaration of array
+  289:44 S263 Bad declaration of array
+  290:44 S263 Bad declaration of array
+  291:44 S263 Bad declaration of array
+  292:44 S263 Bad declaration of array
+  293:44 S263 Bad declaration of array
+  294:44 S263 Bad declaration of array
+  412:5  S231 Missing space in 'elseif'
+  542:70 S263 Bad declaration of array
+  543:58 S263 Bad declaration of array
+  567:26 C181 iostat argument 'istat' is not checked in this scope.
+  568:1  E001 Syntax error
+  724:45 S263 Bad declaration of array
+
+fprettify-ccpp-framework/tempo_v3/module_mp_tempo_main.F90:
+    36:44 S263 Bad declaration of array
+    37:44 S263 Bad declaration of array
+    38:44 S263 Bad declaration of array
+    39:44 S263 Bad declaration of array
+    40:44 S263 Bad declaration of array
+    41:44 S263 Bad declaration of array
+    42:44 S263 Bad declaration of array
+    43:44 S263 Bad declaration of array
+    48:7  C101 pointer component 'prr_wau' does not have a default initialiser
+    48:16 C101 pointer component 'pnr_wau' does not have a default initialiser
+    48:25 C101 pointer component 'pnc_wau' does not have a default initialiser
+    48:34 C101 pointer component 'prr_rcw' does not have a default initialiser
+    48:43 C101 pointer component 'pnc_rcw' does not have a default initialiser
+    48:52 C101 pointer component 'pnr_rcr' does not have a default initialiser
+    49:7  C101 pointer component 'prs_scw' does not have a default initialiser
+    49:16 C101 pointer component 'pnc_scw' does not have a default initialiser
+    49:25 C101 pointer component 'png_scw' does not have a default initialiser
+    49:34 C101 pointer component 'pbg_scw' does not have a default initialiser
+    49:43 C101 pointer component 'prg_gcw' does not have a default initialiser
+    49:52 C101 pointer component 'pnc_gcw' does not have a default initialiser
+    49:61 C101 pointer component 'pbg_gcw' does not have a default initialiser
+    50:7  C101 pointer component 'pri_ihm' does not have a default initialiser
+    50:16 C101 pointer component 'pni_ihm' does not have a default initialiser
+    50:25 C101 pointer component 'prs_ihm' does not have a default initialiser
+    50:34 C101 pointer component 'prg_ihm' does not have a default initialiser
+    50:43 C101 pointer component 'prg_scw' does not have a default initialiser
+    51:7  C101 pointer component 'prr_rcs' does not have a default initialiser
+    51:16 C101 pointer component 'pnr_rcs' does not have a default initialiser
+    51:25 C101 pointer component 'prg_rcs' does not have a default initialiser
+    51:34 C101 pointer component 'png_rcs' does not have a default initialiser
+    51:43 C101 pointer component 'prs_rcs' does not have a default initialiser
+    51:52 C101 pointer component 'pbg_rcs' does not have a default initialiser
+    52:7  C101 pointer component 'prr_rcg' does not have a default initialiser
+    52:16 C101 pointer component 'pnr_rcg' does not have a default initialiser
+    52:25 C101 pointer component 'prg_rcg' does not have a default initialiser
+    52:34 C101 pointer component 'png_rcg' does not have a default initialiser
+    52:43 C101 pointer component 'pbg_rcg' does not have a default initialiser
+    53:7  C101 pointer component 'pri_inu' does not have a default initialiser
+    53:16 C101 pointer component 'pni_inu' does not have a default initialiser
+    53:25 C101 pointer component 'pri_iha' does not have a default initialiser
+    53:34 C101 pointer component 'pni_iha' does not have a default initialiser
+    54:7  C101 pointer component 'pri_wfz' does not have a default initialiser
+    54:16 C101 pointer component 'pni_wfz' does not have a default initialiser
+    55:7  C101 pointer component 'prg_rfz' does not have a default initialiser
+    55:16 C101 pointer component 'png_rfz' does not have a default initialiser
+    55:25 C101 pointer component 'pnr_rfz' does not have a default initialiser
+    55:34 C101 pointer component 'pri_rfz' does not have a default initialiser
+    55:43 C101 pointer component 'pni_rfz' does not have a default initialiser
+    55:52 C101 pointer component 'pbg_rfz' does not have a default initialiser
+    56:7  C101 pointer component 'prs_sde' does not have a default initialiser
+    56:16 C101 pointer component 'pri_ide' does not have a default initialiser
+    56:25 C101 pointer component 'pni_ide' does not have a default initialiser
+    56:34 C101 pointer component 'prs_ide' does not have a default initialiser
+    56:43 C101 pointer component 'prg_gde' does not have a default initialiser
+    56:52 C101 pointer component 'png_gde' does not have a default initialiser
+    57:7  C101 pointer component 'pni_iau' does not have a default initialiser
+    57:16 C101 pointer component 'prs_iau' does not have a default initialiser
+    58:7  C101 pointer component 'prr_sml' does not have a default initialiser
+    58:16 C101 pointer component 'prr_gml' does not have a default initialiser
+    58:25 C101 pointer component 'pbg_sml' does not have a default initialiser
+    58:34 C101 pointer component 'pbg_gml' does not have a default initialiser
+    58:43 C101 pointer component 'pnr_sml' does not have a default initialiser
+    58:52 C101 pointer component 'pnr_gml' does not have a default initialiser
+    59:7  C101 pointer component 'prr_rci' does not have a default initialiser
+    59:16 C101 pointer component 'pnr_rci' does not have a default initialiser
+    59:25 C101 pointer component 'pri_rci' does not have a default initialiser
+    59:34 C101 pointer component 'pni_rci' does not have a default initialiser
+    59:43 C101 pointer component 'prg_rci' does not have a default initialiser
+    59:52 C101 pointer component 'png_rci' does not have a default initialiser
+    59:61 C101 pointer component 'pbg_rci' does not have a default initialiser
+    60:7  C101 pointer component 'pni_sci' does not have a default initialiser
+    60:16 C101 pointer component 'prs_sci' does not have a default initialiser
+    61:7  C101 pointer component 'prw_vcd' does not have a default initialiser
+    61:16 C101 pointer component 'pnc_wcd' does not have a default initialiser
+    61:25 C101 pointer component 'prv_rev' does not have a default initialiser
+    61:34 C101 pointer component 'pnr_rev' does not have a default initialiser
+    62:7  C101 pointer component 'pna_rca' does not have a default initialiser
+    62:16 C101 pointer component 'pna_sca' does not have a default initialiser
+    62:25 C101 pointer component 'pna_gca' does not have a default initialiser
+    62:34 C101 pointer component 'pnd_rcd' does not have a default initialiser
+    62:43 C101 pointer component 'pnd_scd' does not have a default initialiser
+    62:52 C101 pointer component 'pnd_gcd' does not have a default initialiser
+    72:3  S901 cyclomatic complexity of 115, exceeds maximum 20
+    72:25 S902 Too many arguments in procedure `tempo_main` (36 > 20)
+    88:52 S263 Bad declaration of array
+    89:49 S263 Bad declaration of array
+    90:52 S263 Bad declaration of array
+    91:52 S263 Bad declaration of array
+    92:52 S263 Bad declaration of array
+    93:52 S263 Bad declaration of array
+    94:52 S263 Bad declaration of array
+    95:52 S263 Bad declaration of array
+    96:52 S263 Bad declaration of array
+    97:52 S263 Bad declaration of array
+    98:56 S263 Bad declaration of array
+    99:56 S263 Bad declaration of array
+   101:56 S263 Bad declaration of array
+   103:56 S263 Bad declaration of array
+   104:56 S263 Bad declaration of array
+   105:49 S263 Bad declaration of array
+   106:49 S263 Bad declaration of array
+   110:56 S263 Bad declaration of array
+   111:56 S263 Bad declaration of array
+   112:53 S263 Bad declaration of array
+   113:53 S263 Bad declaration of array
+   114:53 S263 Bad declaration of array
+   116:53 S263 Bad declaration of array
+   118:53 S263 Bad declaration of array
+   120:53 S263 Bad declaration of array
+   121:53 S263 Bad declaration of array
+   123:53 S263 Bad declaration of array
+   126:37 S263 Bad declaration of array
+   126:43 S263 Bad declaration of array
+   126:50 S263 Bad declaration of array
+   126:57 S263 Bad declaration of array
+   126:64 S263 Bad declaration of array
+   126:71 S263 Bad declaration of array
+   127:37 S263 Bad declaration of array
+   127:44 S263 Bad declaration of array
+   127:51 S263 Bad declaration of array
+   127:58 S263 Bad declaration of array
+   127:65 S263 Bad declaration of array
+   127:72 S263 Bad declaration of array
+   127:79 S263 Bad declaration of array
+   127:88 S263 Bad declaration of array
+   129:36 S263 Bad declaration of array
+   129:42 S263 Bad declaration of array
+   129:48 S263 Bad declaration of array
+   129:54 S263 Bad declaration of array
+   129:60 S263 Bad declaration of array
+   130:36 S263 Bad declaration of array
+   133:37 S263 Bad declaration of array
+   133:43 S263 Bad declaration of array
+   133:49 S263 Bad declaration of array
+   134:37 S263 Bad declaration of array
+   134:42 S263 Bad declaration of array
+   134:48 S263 Bad declaration of array
+   135:37 S263 Bad declaration of array
+   135:42 S263 Bad declaration of array
+   135:48 S263 Bad declaration of array
+   136:37 S263 Bad declaration of array
+   136:43 S263 Bad declaration of array
+   136:49 S263 Bad declaration of array
+   136:56 S263 Bad declaration of array
+   137:37 S263 Bad declaration of array
+   137:44 S263 Bad declaration of array
+   137:51 S263 Bad declaration of array
+   137:57 S263 Bad declaration of array
+   137:64 S263 Bad declaration of array
+   137:70 S263 Bad declaration of array
+   137:75 S263 Bad declaration of array
+   139:37 S263 Bad declaration of array
+   139:41 S263 Bad declaration of array
+   139:45 S263 Bad declaration of array
+   139:49 S263 Bad declaration of array
+   139:53 S263 Bad declaration of array
+   139:57 S263 Bad declaration of array
+   140:37 S263 Bad declaration of array
+   140:41 S263 Bad declaration of array
+   140:45 S263 Bad declaration of array
+   140:49 S263 Bad declaration of array
+   140:53 S263 Bad declaration of array
+   140:59 S263 Bad declaration of array
+   142:37 S263 Bad declaration of array
+   142:44 S263 Bad declaration of array
+   142:51 S263 Bad declaration of array
+   142:58 S263 Bad declaration of array
+   143:37 S263 Bad declaration of array
+   143:44 S263 Bad declaration of array
+   143:51 S263 Bad declaration of array
+   144:37 S263 Bad declaration of array
+   144:43 S263 Bad declaration of array
+   144:49 S263 Bad declaration of array
+   144:55 S263 Bad declaration of array
+   144:61 S263 Bad declaration of array
+   144:67 S263 Bad declaration of array
+   144:73 S263 Bad declaration of array
+   144:79 S263 Bad declaration of array
+   144:85 S263 Bad declaration of array
+   144:89 S263 Bad declaration of array
+   146:37 S263 Bad declaration of array
+   146:42 S263 Bad declaration of array
+   147:44 S263 Bad declaration of array
+   147:50 S263 Bad declaration of array
+   147:56 S263 Bad declaration of array
+   147:62 S263 Bad declaration of array
+   149:41 S263 Bad declaration of array
+   149:47 S263 Bad declaration of array
+   149:53 S263 Bad declaration of array
+   149:59 S263 Bad declaration of array
+   149:65 S263 Bad declaration of array
+   149:71 S263 Bad declaration of array
+   149:77 S263 Bad declaration of array
+   149:83 S263 Bad declaration of array
+   149:89 S263 Bad declaration of array
+   150:37 S263 Bad declaration of array
+   154:42 C031 Magic number in array size, consider replacing 74 with named `parameter`
+   154:49 S263 Bad declaration of array
+   885:43 S263 Bad declaration of array
+   886:46 S263 Bad declaration of array
+   886:52 S263 Bad declaration of array
+   886:58 S263 Bad declaration of array
+   886:67 S263 Bad declaration of array
+   887:56 S263 Bad declaration of array
+   887:64 S263 Bad declaration of array
+   910:43 S263 Bad declaration of array
+   911:46 S263 Bad declaration of array
+   911:52 S263 Bad declaration of array
+   911:59 S263 Bad declaration of array
+   911:66 S263 Bad declaration of array
+   911:70 S263 Bad declaration of array
+   912:44 S263 Bad declaration of array
+   913:44 S263 Bad declaration of array
+   914:56 S263 Bad declaration of array
+   914:62 S263 Bad declaration of array
+   915:45 S263 Bad declaration of array
+   950:11 S231 Missing space in 'elseif'
+   994:43 S263 Bad declaration of array
+   995:46 S263 Bad declaration of array
+   995:52 S263 Bad declaration of array
+   995:58 S263 Bad declaration of array
+   995:65 S263 Bad declaration of array
+   995:72 S263 Bad declaration of array
+   995:76 S263 Bad declaration of array
+   996:44 S263 Bad declaration of array
+   997:44 S263 Bad declaration of array
+   998:45 S263 Bad declaration of array
+  1031:9  S231 Missing space in 'elseif'
+  1062:43 S263 Bad declaration of array
+  1063:46 S263 Bad declaration of array
+  1063:52 S263 Bad declaration of array
+  1063:58 S263 Bad declaration of array
+  1063:65 S263 Bad declaration of array
+  1063:72 S263 Bad declaration of array
+  1063:76 S263 Bad declaration of array
+  1064:44 S263 Bad declaration of array
+  1065:45 S263 Bad declaration of array
+  1096:9  S231 Missing space in 'elseif'
+  1124:43 S263 Bad declaration of array
+  1125:46 S263 Bad declaration of array
+  1125:52 S263 Bad declaration of array
+  1125:56 S263 Bad declaration of array
+  1126:45 S263 Bad declaration of array
+  1153:43 S263 Bad declaration of array
+  1154:46 S263 Bad declaration of array
+  1154:52 S263 Bad declaration of array
+  1154:59 S263 Bad declaration of array
+  1154:63 S263 Bad declaration of array
+  1154:67 S263 Bad declaration of array
+  1154:71 S263 Bad declaration of array
+  1154:78 S263 Bad declaration of array
+  1155:56 S263 Bad declaration of array
+  1155:62 S263 Bad declaration of array
+  1156:44 S263 Bad declaration of array
+  1157:44 S263 Bad declaration of array
+  1158:45 S263 Bad declaration of array
+  1159:45 S263 Bad declaration of array
+  1197:11 S231 Missing space in 'elseif'
+  1247:43 S263 Bad declaration of array
+  1248:43 S263 Bad declaration of array
+  1249:46 S263 Bad declaration of array
+  1249:52 S263 Bad declaration of array
+  1269:26 S902 Too many arguments in procedure `thermo_vars` (21 > 20)
+  1275:43 S263 Bad declaration of array
+  1275:47 S263 Bad declaration of array
+  1275:53 S263 Bad declaration of array
+  1275:59 S263 Bad declaration of array
+  1276:44 S263 Bad declaration of array
+  1276:50 S263 Bad declaration of array
+  1276:57 S263 Bad declaration of array
+  1277:44 S263 Bad declaration of array
+  1277:52 S263 Bad declaration of array
+  1277:58 S263 Bad declaration of array
+  1277:64 S263 Bad declaration of array
+  1277:70 S263 Bad declaration of array
+  1277:77 S263 Bad declaration of array
+  1277:84 S263 Bad declaration of array
+  1277:91 S263 Bad declaration of array
+  1277:98 S263 Bad declaration of array
+  1278:44 S263 Bad declaration of array
+  1278:49 S263 Bad declaration of array
+  1278:55 S263 Bad declaration of array
+  1278:62 S263 Bad declaration of array
+  1326:42 S263 Bad declaration of array
+  1326:48 S263 Bad declaration of array
+  1326:54 S263 Bad declaration of array
+  1326:60 S263 Bad declaration of array
+  1326:66 S263 Bad declaration of array
+  1327:43 S263 Bad declaration of array
+  1327:48 S263 Bad declaration of array
+  1327:54 S263 Bad declaration of array
+  1327:60 S263 Bad declaration of array
+  1327:64 S263 Bad declaration of array
+  1327:68 S263 Bad declaration of array
+  1327:72 S263 Bad declaration of array
+  1327:76 S263 Bad declaration of array
+  1327:80 S263 Bad declaration of array
+  1451:43 S263 Bad declaration of array
+  1451:48 S263 Bad declaration of array
+  1451:54 S263 Bad declaration of array
+  1451:60 S263 Bad declaration of array
+  1452:42 S263 Bad declaration of array
+  1453:46 S263 Bad declaration of array
+  1453:53 S263 Bad declaration of array
+  1453:60 S263 Bad declaration of array
+  1453:67 S263 Bad declaration of array
+  1453:74 S263 Bad declaration of array
+  1454:46 S263 Bad declaration of array
+  1454:53 S263 Bad declaration of array
+  1454:60 S263 Bad declaration of array
+  1454:67 S263 Bad declaration of array
+  1454:74 S263 Bad declaration of array
+  1454:81 S263 Bad declaration of array
+  1454:88 S263 Bad declaration of array
+  1528:46 S263 Bad declaration of array
+  1528:50 S263 Bad declaration of array
+  1529:43 S263 Bad declaration of array
+  1529:49 S263 Bad declaration of array
+  1530:43 S263 Bad declaration of array
+  1534:44 S263 Bad declaration of array
+  1565:3  S901 cyclomatic complexity of 33, exceeds maximum 20
+  1575:43 S263 Bad declaration of array
+  1575:49 S263 Bad declaration of array
+  1576:46 S263 Bad declaration of array
+  1576:50 S263 Bad declaration of array
+  1577:43 S263 Bad declaration of array
+  1580:44 S263 Bad declaration of array
+  1580:48 S263 Bad declaration of array
+  1580:52 S263 Bad declaration of array
+  1580:56 S263 Bad declaration of array
+  1580:61 S263 Bad declaration of array
+  1580:65 S263 Bad declaration of array
+  1580:70 S263 Bad declaration of array
+  1580:75 S263 Bad declaration of array
+  1580:84 S263 Bad declaration of array
+  1580:96 S263 Bad declaration of array
+  1670:9  S254 Unnecessary else after `exit` statement
+  1675:13 S254 Unnecessary else after `exit` statement
+  1683:13 S254 Unnecessary else after `exit` statement
+  1700:9  S231 Missing space in 'elseif'
+  1733:7  S231 Missing space in 'elseif'
+  1760:43 S263 Bad declaration of array
+  1760:49 S263 Bad declaration of array
+  1760:55 S263 Bad declaration of array
+  1761:43 S263 Bad declaration of array
+  1762:42 S263 Bad declaration of array
+  1763:46 S263 Bad declaration of array
+  1763:50 S263 Bad declaration of array
+  1802:43 S263 Bad declaration of array
+  1802:49 S263 Bad declaration of array
+  1802:54 S263 Bad declaration of array
+  1802:61 S263 Bad declaration of array
+  1802:67 S263 Bad declaration of array
+  1802:71 S263 Bad declaration of array
+  1803:53 S263 Bad declaration of array
+  1804:43 S263 Bad declaration of array
+  1805:42 S263 Bad declaration of array
+  1806:42 S263 Bad declaration of array
+  1807:46 S263 Bad declaration of array
+  1807:50 S263 Bad declaration of array
+  1859:43 S263 Bad declaration of array
+  1859:49 S263 Bad declaration of array
+  1859:55 S263 Bad declaration of array
+  1859:59 S263 Bad declaration of array
+  1859:63 S263 Bad declaration of array
+  1860:43 S263 Bad declaration of array
+  1861:42 S263 Bad declaration of array
+  1862:46 S263 Bad declaration of array
+  1863:43 S263 Bad declaration of array
+  1863:49 S263 Bad declaration of array
+  1863:55 S263 Bad declaration of array
+  1915:43 S263 Bad declaration of array
+  1915:49 S263 Bad declaration of array
+  1915:55 S263 Bad declaration of array
+  1916:43 S263 Bad declaration of array
+  1917:42 S263 Bad declaration of array
+  1918:46 S263 Bad declaration of array
+  1918:50 S263 Bad declaration of array
+  1949:43 S263 Bad declaration of array
+  1949:49 S263 Bad declaration of array
+  1949:54 S263 Bad declaration of array
+  1949:60 S263 Bad declaration of array
+  1949:64 S263 Bad declaration of array
+  1950:43 S263 Bad declaration of array
+  1951:42 S263 Bad declaration of array
+  1952:46 S263 Bad declaration of array
+  1952:50 S263 Bad declaration of array
+  1985:43 S263 Bad declaration of array
+  1985:48 S263 Bad declaration of array
+  1985:54 S263 Bad declaration of array
+  1985:59 S263 Bad declaration of array
+  1985:66 S263 Bad declaration of array
+  1985:72 S263 Bad declaration of array
+  1985:79 S263 Bad declaration of array
+  1985:86 S263 Bad declaration of array
+  1986:43 S263 Bad declaration of array
+  1986:49 S263 Bad declaration of array
+  1986:53 S263 Bad declaration of array
+  1986:58 S263 Bad declaration of array
+  1986:62 S263 Bad declaration of array
+  1987:53 S263 Bad declaration of array
+  1987:61 S263 Bad declaration of array
+  1988:42 S263 Bad declaration of array
+  2015:11 S231 Missing space in 'elseif'
+  2021:9  S231 Missing space in 'elseif'
+  2064:43 S263 Bad declaration of array
+  2064:48 S263 Bad declaration of array
+  2064:54 S263 Bad declaration of array
+  2064:61 S263 Bad declaration of array
+  2064:67 S263 Bad declaration of array
+  2064:74 S263 Bad declaration of array
+  2064:81 S263 Bad declaration of array
+  2064:87 S263 Bad declaration of array
+  2065:43 S263 Bad declaration of array
+  2065:47 S263 Bad declaration of array
+  2065:52 S263 Bad declaration of array
+  2065:56 S263 Bad declaration of array
+  2066:42 S263 Bad declaration of array
+  2067:43 S263 Bad declaration of array
+  2125:43 S263 Bad declaration of array
+  2125:49 S263 Bad declaration of array
+  2125:54 S263 Bad declaration of array
+  2125:59 S263 Bad declaration of array
+  2125:65 S263 Bad declaration of array
+  2125:71 S263 Bad declaration of array
+  2125:77 S263 Bad declaration of array
+  2126:46 S263 Bad declaration of array
+  2126:53 S263 Bad declaration of array
+  2126:60 S263 Bad declaration of array
+  2126:67 S263 Bad declaration of array
+  2126:74 S263 Bad declaration of array
+  2127:53 S263 Bad declaration of array
+  2127:59 S263 Bad declaration of array
+  2148:9  S231 Missing space in 'elseif'
+  2208:5  S231 Missing space in 'elseif'
+  2222:5  S231 Missing space in 'elseif'
+  2249:7  S231 Missing space in 'elseif'
+  2278:43 S263 Bad declaration of array
+  2278:49 S263 Bad declaration of array
+  2278:56 S263 Bad declaration of array
+  2278:63 S263 Bad declaration of array
+  2278:67 S263 Bad declaration of array
+  2278:71 S263 Bad declaration of array
+  2278:75 S263 Bad declaration of array
+  2279:43 S263 Bad declaration of array
+  2280:42 S263 Bad declaration of array
+  2280:48 S263 Bad declaration of array
+  2349:3  S901 cyclomatic complexity of 28, exceeds maximum 20
+  2349:21 S902 Too many arguments in procedure `riming` (22 > 20)
+  2359:43 S263 Bad declaration of array
+  2359:49 S263 Bad declaration of array
+  2359:56 S263 Bad declaration of array
+  2359:62 S263 Bad declaration of array
+  2359:66 S263 Bad declaration of array
+  2359:70 S263 Bad declaration of array
+  2359:74 S263 Bad declaration of array
+  2359:78 S263 Bad declaration of array
+  2360:43 S263 Bad declaration of array
+  2361:43 S263 Bad declaration of array
+  2361:49 S263 Bad declaration of array
+  2361:55 S263 Bad declaration of array
+  2361:61 S263 Bad declaration of array
+  2361:67 S263 Bad declaration of array
+  2361:74 S263 Bad declaration of array
+  2362:42 S263 Bad declaration of array
+  2362:48 S263 Bad declaration of array
+  2362:54 S263 Bad declaration of array
+  2363:42 S263 Bad declaration of array
+  2364:44 S263 Bad declaration of array
+  2439:13 S231 Missing space in 'elseif'
+  2441:13 S231 Missing space in 'elseif'
+  2466:17 S231 Missing space in 'elseif'
+  2632:43 S263 Bad declaration of array
+  2632:49 S263 Bad declaration of array
+  2632:53 S263 Bad declaration of array
+  2632:57 S263 Bad declaration of array
+  2632:61 S263 Bad declaration of array
+  2632:65 S263 Bad declaration of array
+  2633:43 S263 Bad declaration of array
+  2633:50 S263 Bad declaration of array
+  2634:42 S263 Bad declaration of array
+  2634:48 S263 Bad declaration of array
+  2634:54 S263 Bad declaration of array
+  2635:42 S263 Bad declaration of array
+  2713:29 S902 Too many arguments in procedure `ice_nucleation` (21 > 20)
+  2723:43 S263 Bad declaration of array
+  2723:47 S263 Bad declaration of array
+  2723:53 S263 Bad declaration of array
+  2723:58 S263 Bad declaration of array
+  2723:64 S263 Bad declaration of array
+  2723:68 S263 Bad declaration of array
+  2723:72 S263 Bad declaration of array
+  2723:76 S263 Bad declaration of array
+  2723:80 S263 Bad declaration of array
+  2724:43 S263 Bad declaration of array
+  2724:50 S263 Bad declaration of array
+  2724:57 S263 Bad declaration of array
+  2724:61 S263 Bad declaration of array
+  2724:67 S263 Bad declaration of array
+  2725:43 S263 Bad declaration of array
+  2725:50 S263 Bad declaration of array
+  2726:53 S263 Bad declaration of array
+  2726:61 S263 Bad declaration of array
+  2758:9  S231 Missing space in 'elseif'
+  2771:9  S231 Missing space in 'elseif'
+  2847:43 S263 Bad declaration of array
+  2847:48 S263 Bad declaration of array
+  2847:54 S263 Bad declaration of array
+  2847:60 S263 Bad declaration of array
+  2847:67 S263 Bad declaration of array
+  2847:74 S263 Bad declaration of array
+  2849:44 S263 Bad declaration of array
+  2870:28 S902 Too many arguments in procedure `ice_processes` (31 > 20)
+  2884:42 S263 Bad declaration of array
+  2884:48 S263 Bad declaration of array
+  2884:54 S263 Bad declaration of array
+  2885:43 S263 Bad declaration of array
+  2885:49 S263 Bad declaration of array
+  2885:56 S263 Bad declaration of array
+  2885:61 S263 Bad declaration of array
+  2885:66 S263 Bad declaration of array
+  2885:70 S263 Bad declaration of array
+  2885:74 S263 Bad declaration of array
+  2885:78 S263 Bad declaration of array
+  2885:82 S263 Bad declaration of array
+  2886:43 S263 Bad declaration of array
+  2886:49 S263 Bad declaration of array
+  2886:53 S263 Bad declaration of array
+  2886:59 S263 Bad declaration of array
+  2886:66 S263 Bad declaration of array
+  2886:73 S263 Bad declaration of array
+  2886:80 S263 Bad declaration of array
+  2886:86 S263 Bad declaration of array
+  2886:93 S263 Bad declaration of array
+  2886:97 S263 Bad declaration of array
+  2887:43 S263 Bad declaration of array
+  2887:50 S263 Bad declaration of array
+  2887:56 S263 Bad declaration of array
+  2887:62 S263 Bad declaration of array
+  2887:68 S263 Bad declaration of array
+  2887:75 S263 Bad declaration of array
+  2888:42 S263 Bad declaration of array
+  2892:44 S263 Bad declaration of array
+  2927:11 S231 Missing space in 'elseif'
+  2999:22 S902 Too many arguments in procedure `melting` (22 > 20)
+  3009:42 S263 Bad declaration of array
+  3009:48 S263 Bad declaration of array
+  3010:43 S263 Bad declaration of array
+  3010:50 S263 Bad declaration of array
+  3010:55 S263 Bad declaration of array
+  3011:43 S263 Bad declaration of array
+  3011:49 S263 Bad declaration of array
+  3011:55 S263 Bad declaration of array
+  3011:62 S263 Bad declaration of array
+  3011:69 S263 Bad declaration of array
+  3011:76 S263 Bad declaration of array
+  3011:84 S263 Bad declaration of array
+  3011:90 S263 Bad declaration of array
+  3011:94 S263 Bad declaration of array
+  3012:43 S263 Bad declaration of array
+  3012:49 S263 Bad declaration of array
+  3012:55 S263 Bad declaration of array
+  3012:61 S263 Bad declaration of array
+  3013:42 S263 Bad declaration of array
+  3017:44 S263 Bad declaration of array
+  3099:33 S902 Too many arguments in procedure `aerosol_scavenging` (22 > 20)
+  3107:43 S263 Bad declaration of array
+  3107:49 S263 Bad declaration of array
+  3107:54 S263 Bad declaration of array
+  3107:60 S263 Bad declaration of array
+  3107:67 S263 Bad declaration of array
+  3107:71 S263 Bad declaration of array
+  3108:43 S263 Bad declaration of array
+  3108:49 S263 Bad declaration of array
+  3108:55 S263 Bad declaration of array
+  3108:59 S263 Bad declaration of array
+  3108:63 S263 Bad declaration of array
+  3109:43 S263 Bad declaration of array
+  3109:49 S263 Bad declaration of array
+  3109:55 S263 Bad declaration of array
+  3109:61 S263 Bad declaration of array
+  3109:68 S263 Bad declaration of array
+  3110:42 S263 Bad declaration of array
+  3111:42 S263 Bad declaration of array
+  3111:48 S263 Bad declaration of array
+  3111:54 S263 Bad declaration of array
+
+fprettify-ccpp-framework/tempo_v3/module_mp_tempo_ml.F90:
+   19:44 S263 Bad declaration of array
+   20:44 S263 Bad declaration of array
+   21:47 S263 Bad declaration of array
+   22:44 S263 Bad declaration of array
+   23:47 S263 Bad declaration of array
+   24:44 S263 Bad declaration of array
+   33:5  S263 Bad declaration of array
+   37:5  S263 Bad declaration of array
+   42:5  S263 Bad declaration of array
+   71:5  S263 Bad declaration of array
+   76:5  S263 Bad declaration of array
+   81:5  S263 Bad declaration of array
+   89:67 S263 Bad declaration of array
+   90:68 S263 Bad declaration of array
+   91:51 S263 Bad declaration of array
+  107:43 S263 Bad declaration of array
+  107:47 S263 Bad declaration of array
+  107:51 S263 Bad declaration of array
+  107:55 S263 Bad declaration of array
+  107:59 S263 Bad declaration of array
+  107:65 S263 Bad declaration of array
+  107:71 S263 Bad declaration of array
+  108:46 S263 Bad declaration of array
+  110:45 S263 Bad declaration of array
+  178:46 S263 Bad declaration of array
+  179:43 S263 Bad declaration of array
+  179:49 S263 Bad declaration of array
+  180:47 S263 Bad declaration of array
+  191:46 S263 Bad declaration of array
+  192:47 S263 Bad declaration of array
+
+fprettify-ccpp-framework/tempo_v3/module_mp_tempo_params.F90:
+   14:3   C122 'use' for intrinsic module missing 'intrinsic' modifier
+  152:43  S263 Bad declaration of array
+  205:5   S263 Bad declaration of array
+  212:5   S263 Bad declaration of array
+  223:5   S263 Bad declaration of array
+  230:5   S263 Bad declaration of array
+  237:5   S263 Bad declaration of array
+  244:5   S263 Bad declaration of array
+  251:5   S263 Bad declaration of array
+  258:5   S263 Bad declaration of array
+  267:5   S263 Bad declaration of array
+  276:5   S263 Bad declaration of array
+  279:5   S263 Bad declaration of array
+  282:5   S263 Bad declaration of array
+  285:5   S263 Bad declaration of array
+  287:5   S263 Bad declaration of array
+  289:23  C031 Magic number in array size, consider replacing 10 with named `parameter`
+  290:5   S263 Bad declaration of array
+  293:23  C031 Magic number in array size, consider replacing 10 with named `parameter`
+  294:5   S263 Bad declaration of array
+  299:5   S263 Bad declaration of array
+  310:43  S263 Bad declaration of array
+  313:43  S263 Bad declaration of array
+  320:43  S263 Bad declaration of array
+  333:43  S263 Bad declaration of array
+  334:43  S263 Bad declaration of array
+  338:34  C031 Magic number in array size, consider replacing 5 with named `parameter`
+  338:37  C031 Magic number in array size, consider replacing 15 with named `parameter`
+  338:44  S263 Bad declaration of array
+  338:49  S263 Bad declaration of array
+  339:34  C031 Magic number in array size, consider replacing 15 with named `parameter`
+  339:41  S263 Bad declaration of array
+  339:47  S263 Bad declaration of array
+  340:34  C031 Magic number in array size, consider replacing 7 with named `parameter`
+  340:40  S263 Bad declaration of array
+  340:45  S263 Bad declaration of array
+  342:34  C031 Magic number in array size, consider replacing 13 with named `parameter`
+  342:41  S263 Bad declaration of array
+  342:46  S263 Bad declaration of array
+  344:34  C031 Magic number in array size, consider replacing 17 with named `parameter`
+  344:41  S263 Bad declaration of array
+  344:46  S263 Bad declaration of array
+  345:34  C031 Magic number in array size, consider replacing 12 with named `parameter`
+  345:47  S263 Bad declaration of array
+  345:52  S263 Bad declaration of array
+  365:42  S263 Bad declaration of array
+  365:46  S263 Bad declaration of array
+  366:42  S263 Bad declaration of array
+  366:46  S263 Bad declaration of array
+  367:42  S263 Bad declaration of array
+  367:46  S263 Bad declaration of array
+  368:42  S263 Bad declaration of array
+  368:46  S263 Bad declaration of array
+  369:42  S263 Bad declaration of array
+  369:46  S263 Bad declaration of array
+  370:42  S263 Bad declaration of array
+  373:53  S263 Bad declaration of array
+  373:60  S263 Bad declaration of array
+  376:53  S263 Bad declaration of array
+  376:66  S263 Bad declaration of array
+  378:53  S263 Bad declaration of array
+  378:66  S263 Bad declaration of array
+  382:45  S263 Bad declaration of array
+  382:53  S263 Bad declaration of array
+  383:48  S263 Bad declaration of array
+  383:57  S263 Bad declaration of array
+  384:60  S263 Bad declaration of array
+  385:60  S263 Bad declaration of array
+  385:70  S263 Bad declaration of array
+  385:80  S263 Bad declaration of array
+  386:60  S263 Bad declaration of array
+  386:70  S263 Bad declaration of array
+  387:57  S263 Bad declaration of array
+  387:68  S263 Bad declaration of array
+  387:79  S263 Bad declaration of array
+  388:57  S263 Bad declaration of array
+  388:68  S263 Bad declaration of array
+  388:79  S263 Bad declaration of array
+  388:90  S263 Bad declaration of array
+  388:101 S263 Bad declaration of array
+  389:57  S263 Bad declaration of array
+  389:68  S263 Bad declaration of array
+  389:79  S263 Bad declaration of array
+  389:90  S263 Bad declaration of array
+  391:57  S263 Bad declaration of array
+  391:67  S263 Bad declaration of array
+  392:57  S263 Bad declaration of array
+  392:67  S263 Bad declaration of array
+  392:77  S263 Bad declaration of array
+  392:87  S263 Bad declaration of array
+  394:45  S263 Bad declaration of array
+  394:55  S263 Bad declaration of array
+  394:65  S263 Bad declaration of array
+  405:19  C072 character 'version' has assumed size but does not have `intent(in)`
+  713:44  S263 Bad declaration of array
+  714:54  S263 Bad declaration of array
+  717:41  S263 Bad declaration of array
+  761:3   S901 cyclomatic complexity of 26, exceeds maximum 20
+
+fprettify-ccpp-framework/tempo_v3/module_mp_tempo_tables.F90:
+   10:3   C121 'use' statement missing 'only' clause
+  119:11  C181 iostat argument 'istat' is not checked in this scope.
+  120:1   E001 Syntax error
+  147:43  S263 Bad declaration of array
+  147:55  S263 Bad declaration of array
+  148:50  S263 Bad declaration of array
+  148:66  S263 Bad declaration of array
+  149:50  S263 Bad declaration of array
+  149:66  S263 Bad declaration of array
+  149:82  S263 Bad declaration of array
+  149:98  S263 Bad declaration of array
+  150:50  S263 Bad declaration of array
+  150:66  S263 Bad declaration of array
+  150:82  S263 Bad declaration of array
+  150:98  S263 Bad declaration of array
+  151:50  S263 Bad declaration of array
+  151:66  S263 Bad declaration of array
+  152:59  S263 Bad declaration of array
+  152:71  S263 Bad declaration of array
+  153:59  S263 Bad declaration of array
+  153:71  S263 Bad declaration of array
+  153:83  S263 Bad declaration of array
+  153:95  S263 Bad declaration of array
+  153:107 S263 Bad declaration of array
+  154:59  S263 Bad declaration of array
+  154:71  S263 Bad declaration of array
+  154:83  S263 Bad declaration of array
+  154:95  S263 Bad declaration of array
+  154:107 S263 Bad declaration of array
+  327:43  S263 Bad declaration of array
+  327:55  S263 Bad declaration of array
+  328:50  S263 Bad declaration of array
+  328:65  S263 Bad declaration of array
+  329:50  S263 Bad declaration of array
+  329:65  S263 Bad declaration of array
+  329:80  S263 Bad declaration of array
+  330:62  S263 Bad declaration of array
+  331:62  S263 Bad declaration of array
+  331:73  S263 Bad declaration of array
+  331:84  S263 Bad declaration of array
+  331:95  S263 Bad declaration of array
+  451:49  S263 Bad declaration of array
+  452:50  S263 Bad declaration of array
+  454:42  S263 Bad declaration of array
+  454:54  S263 Bad declaration of array
+  505:7   S263 Bad declaration of array
+  505:19  S263 Bad declaration of array
+  505:31  S263 Bad declaration of array
+  505:43  S263 Bad declaration of array
+  506:7   S263 Bad declaration of array
+  506:19  S263 Bad declaration of array
+  506:31  S263 Bad declaration of array
+  506:43  S263 Bad declaration of array
+  507:7   S263 Bad declaration of array
+  507:19  S263 Bad declaration of array
+  507:31  S263 Bad declaration of array
+  507:43  S263 Bad declaration of array
+  510:33  S263 Bad declaration of array
+  510:37  S263 Bad declaration of array
+  510:41  S263 Bad declaration of array
+  511:33  S263 Bad declaration of array
+  511:37  S263 Bad declaration of array
+  633:7   S263 Bad declaration of array
+  633:18  S263 Bad declaration of array
+  633:29  S263 Bad declaration of array
+  633:40  S263 Bad declaration of array
+  633:51  S263 Bad declaration of array
+  636:33  S263 Bad declaration of array
+  637:39  S263 Bad declaration of array
+  638:33  S263 Bad declaration of array
+  638:37  S263 Bad declaration of array
+  726:33  S263 Bad declaration of array
+  727:33  S263 Bad declaration of array
+
+fprettify-ccpp-framework/tempo_v3/module_mp_tempo_utils.F90:
+   18:44 S263 Bad declaration of array
+   37:20 S241 String uses double quotes but single quotes preferred
+  358:9  S231 Missing space in 'elseif'
+  362:11 S231 Missing space in 'elseif'
+  364:11 S231 Missing space in 'elseif'
+  367:11 S231 Missing space in 'elseif'
+  369:11 S231 Missing space in 'elseif'
+  446:33 S263 Bad declaration of array
+  461:9  S231 Missing space in 'elseif'
+  490:33 S263 Bad declaration of array
+  490:38 S263 Bad declaration of array
+
+fortitude: 15 files scanned.
+Number of errors: 1143
+
+For more information about specific rules, run:
+
+    fortitude explain X001,Y002,...
+
+
